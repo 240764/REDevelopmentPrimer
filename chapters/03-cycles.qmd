@@ -1,0 +1,508 @@
+# Booms, Busts, Bubbles and Building Cycles
+
+::: {.content-visible when-format="html"}
+![](../images/ch3/cover.png){.chapter-cover fig-alt="Cover page for Booms, Busts, Bubbles and Building Cycles"}
+:::
+
+## Introduction
+
+Development activity often rises and falls more sharply than the economy as a whole. Sometimes this manifests itself as a surge and collapse in construction activity, sometimes as a rapid increase and fall in prices, and sometimes as both. The form and scale of these oscillations can differ a great deal between markets, real estate sectors and over time.
+
+In 1685, Nicholas Barbon, a London builder and early economist, argued that developers could not systematically overbuild:
+
+> \"\...there are no more Houses built every year than are occasion for\... For the Builders will do as other Traders, who, when the Market is overstocked with their Commodities\... forbear to make any more\... And when they find they cannot lett those already built, they will desist from building, and need no Act of Parliament to hinder them.\" (Barbon, 1685)
+
+Barbon\'s position is, implicitly, that the development market corrects itself as developers observe unlet stock and stop or slow down building. The difficulty is that the history of real estate markets since then is punctuated by episodes in which developers appear to have kept building when markets are falling, and in which the surplus took years to absorb.
+
+But Barbon was not entirely wrong. Developers usually do stop building when they cannot let or sell what they have built. The problem is often timing. A decision to build is typically taken two to five years before the building reaches the market, and once construction has started it is sometimes difficult to stop. Developers may therefore respond late to market signals and keep responding after those signals have reversed.
+
+The underlying analysis of this chapter is that these episodes are too varied for any single theory to explain. Ireland in the 2000s saw a credit-fuelled boom in both residential prices and building, followed by one of the deepest busts in modern European history. Over the same period, London and much of the South East of England saw large price rises with comparatively little additional building, while parts of the US Sunbelt, where land was plentiful and planning permissive, built at a rapid rate. Australia and Canada have experienced long price booms without, so far, a comparable bust. China\'s construction boom was driven at least as much by the finances of local government as by market expectations. These do not seem to be variations on one phenomenon with one cause. They are better understood as different combinations of a fairly small number of causes, operating in different institutional settings.
+
+At the time of writing, huge capital is being committed globally to the development of data centres to support AI. Developers, investors and occupiers are competing for sites, power supplies and specialist construction resources. Yet many of these investments will not be completed for several years, future demand remains uncertain, and the regulatory environment continues to evolve. Decisions about electricity consumption, carbon emissions, water use and planning controls may all affect the viability of many of these projects. The central challenge is not unique to data centres. Real estate developers have always been required to make large and often irreversible commitments of capital long before future conditions in the underlying investment, user and construction markets can be observed.
+
+The chapter therefore treats the main theories less as competing explanations and more as a set of potential mechanisms. Some mechanisms explain where a boom comes from e.g., a loosening of credit, a fall in interest rates, a tax incentive, a technological shift or a wave of international capital. Others such as construction lags, extrapolative expectations, the feedback between real estate values and bank lending explain how a boom is amplified and turned into a cycle. Which mechanisms are at work, and how strongly, depends on local conditions such as land supply, the planning system, the mortgage market and the role of the state. Explaining any particular episode usually means trying to identify and assess the relative contribution of individual phenomena to the combination at work.
+
+The chapter connects to earlier ones in two ways. The explanations map loosely onto the models covered in the chapter on developers and the development process. Equilibrium models emphasise lags and prices, while behavioural and institutional models emphasise expectations, incentives and power. And much of what is discussed here could be thought of as systematic, or market, risk, which is covered in the chapter on risk. It is worth noting at the outset that this is a field where explanations are plentiful and robust evidence is comparatively thin. Parts of the chapter may also read a little like a history lesson. This is hard to avoid: major development booms and busts are long and relatively infrequent, so past episodes are the main evidence we have about how they start, unfold and end.
+
+**Core Content**
+
+Having read this chapter, hopefully you should have a better understanding of:
+
+-   the differences between booms, busts, bubbles and building cycles, and why it matters whether a market\'s volatility manifests itself in prices, in construction, or in both;
+
+-   how development activity tends to move with, and often amplify, the wider economic cycle;
+
+-   the distinction between the shocks that start booms and busts and the mechanisms that propagate them, and why similar outcomes can have different causes;
+
+-   the main mechanisms behind cyclical behaviour in development: supply lags, expectations, incentives and credit, the state, and strategic behaviour;
+
+-   why the form and amplitude of booms and busts vary between places and sectors.
+
+## 2. Booms, busts, bubbles and building cycles
+
+### 2.1 Four terms
+
+The terms used in this field are often treated as interchangeable, but they describe different things. It may help to separate them before looking at explanations.
+
+-   *Booms* and *busts* are often characterised as episodes involving periods of unusually rapid expansion or contraction. They may involve prices, quantities (construction, transactions, lending), or both. Nothing in the terms implies that they recur regularly or that they were unjustified.
+
+-   A *bubble* is typically a claim about prices such that they have risen further than fundamentals such as rents can justify. Often it is an interpretation of an episode rather than something that can be observed directly.
+
+-   A *building cycle* is about quantities involving recurring fluctuations in development starts, completions and expenditure. The term implies some regularity, and often some mechanism within the market that generates it.
+
+-   A *property cycle* is the broader term used in the industry. The RICS glossary defines it as \"a logical sequence of recurrent events reflected in factors such as fluctuating prices, vacancies, rentals and demand in the property market\", and notes that business and economic cycles \"influence property cycles in different sectors\" (RICS, 2018). A development cycle is the part of this sequence that concerns new supply.
+
+The idea of a building cycle has a long history. Hoyt (1933) traced a recurring land and building cycle of around 18 years in Chicago over the nineteenth and early twentieth centuries, and economists in the mid-twentieth century identified \"long swings\" of 15 to 25 years in construction in the US and UK. Barras (2009) offers a longer-run view in which major development booms tend to coincide with periods of credit expansion and structural change in the economy and recur less frequently than ordinary business cycles.
+
+However, the word \"cycle\" can potentially mislead. It suggests a regular, predictable rhythm. In practice, cycles can vary considerably in length and amplitude between markets and over time. For the UK, the IPD (1999) study of property cycles since 1921 found durations ranging from about 4 to 12 years, averaging roughly eight. Jadevicius and Huston (2017) also point to a cycle of around eight years for UK commercial real estate. Jadevicius et al. (2017) review a century of research across countries.
+
+### 2.2 Prices and quantities
+
+Booms and busts can show up mainly in prices, mainly in quantities, or in both. This is one of the clearest ways in which episodes differ from one another, and different explanations are better at accounting for different combinations. Table 1 sets out some stylised examples. They are simplifications, and Section 9 looks at several of them in slightly more detail.
+
+**Table 1.** Stylised patterns of booms and busts in prices and quantities
+
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Pattern                                                Examples                                                                          Typical conditions
+  ------------------------------------------------------ --------------------------------------------------------------------------------- --------------------------------------------------------------------------------
+  Building boom with more modest price rises             Many fast-growing US Sunbelt metropolitan areas, 1990s--2000s                     Plentiful land, permissive planning, elastic supply
+
+  Price boom with limited building                       London and the South East of England, San Francisco and other coastal US cities   Constrained land and planning. Inelastic supply
+
+  Boom in both prices and building, followed by a bust   Ireland and Spain, 2000s                                                          Rapid credit expansion, tax incentives or permissive land policy in some areas
+
+  Long price boom without, so far, a comparable bust     Australia and Canada since the late 1990s                                         Population growth, supply constraints in major cities, deep mortgage markets
+
+  Construction boom driven largely by the state          China, 2000s--2020s                                                               Local government reliance on land sales, policy-directed credit
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+The first row needs some qualification. Several elastic markets, such as Las Vegas and Phoenix, did see large price rises late in the US boom of the 2000s, followed by large falls (Glaeser et al., 2008). But overall, elastic supply seems to make price booms shorter and smaller on average, rather than to rule them out.
+
+### 2.3 Cycles and bubbles
+
+A cycle and a bubble are not the same thing. A bubble is usually defined as a rise in asset prices that is not warranted by fundamentals and is driven by exuberant behaviour, followed by a sharp fall when buyers at the elevated price run out. Perhaps adding some colour, Weber (2015) describes asset bubbles as occurring when the market for space \"comes unhinged\" from underlying economic activity, so that prices bear little resemblance to operating incomes.
+
+Cycles often occur without a bubble. A rapid change in fundamentals, such as a rise in interest rates, can produce a boom and bust in which prices were broadly justified at each point given what was known. In principle the distinction between a boom and bubble is clear. In practice, it can be subjective, and it is often only judged robustly with hindsight.
+
+A further difficulty is that a bubble can only be identified by comparing prices with an estimate of fundamental value, and that estimate depends on assumptions about future rents, interest rates and risk premiums. Fama (2014) argues that there is little reliable evidence that bubbles can be identified in advance, since apparent bubbles are not reliably followed by predictable falls. Shiller (2015), by contrast, has long argued that measures such as price-to-rent and price-to-income ratios do give useful warning signs. The practical implication is that a bubble is best treated as a contested interpretation of an episode rather than a separate kind of event. It is usually more useful to ask how far price rises were supported by credit, expectations and supply conditions than to ask whether they were \"a bubble\".
+
+One common way of dividing a cycle is into four stages: boom (broadly healthy growth), peak (when prices may run ahead of fundamentals, sometimes described as a bubble), bust, and recovery. Grover and Grover (2013) provide a fuller discussion of phases.
+
+### 2.4 Three linked cycles
+
+It is useful to separate three cycles that are related but not always aligned:
+
+-   the occupier (user or space) market cycle measured in take-up, vacancy and rental growth rates and driven mainly by employment, output and household formation;
+
+-   the investment (asset) market cycle measured by shifts in yields and capital values and driven by rents but also by interest rates, the performance of competing asset classes, credit availability and investor appetite;
+
+-   the development cycle measured in starts, completions and development expenditure and driven by the gap between capital values and the cost of producing new space.
+
+The development cycle sits at the end of this chain. A developer typically responds to capital values, which reflect both rents and yields, and the resulting supply then feeds back into vacancy and rents in the occupier market some years later. Table 2 sets out how these markets might typically behave at different stages. Again, it is a stylised picture. Actual cycles can be messier, and the stages often overlap.
+
+**Table 2.** Stylised behaviour of the occupier, investment and development markets through the cycle
+
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Stage      Occupier market                                                                            Investment market                                                                  Development activity
+  ---------- ------------------------------------------------------------------------------------------ ---------------------------------------------------------------------------------- ------------------------------------------------------------------------------------
+  Recovery   Vacancy falling from a high level. Rents flat or starting to rise                          Yields stable or starting to fall. Investors cautious                              Low. Little speculative development. Finance hard to obtain
+
+  Boom       Low vacancy. Rents rising strongly                                                         Yields falling. Capital values rising faster than rents                            Starts rising sharply. Finance becomes easier
+
+  Peak       Rental growth slowing as demand eases                                                      Yields at or near cyclical lows. Values may be running ahead of rents              Starts at or near peak. Completions still rising from earlier starts
+
+  Bust       Vacancy rising as completions arrive into weak demand. Rents falling. Incentives growing   Yields rising sharply. Capital values falling. Some borrowers in negative equity   Starts collapse. Projects mothballed or abandoned. Completions continue for a time
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+## 3. Development and the wider economy
+
+Development activity tends to move with the economy, but with much larger swings. Figure 1 shows that private housebuilding in the UK fell in or around each recession since 1971, often by far more than output. Completions also took years to recover: after the global financial crisis (GFC) they did not return to their 2007 level for more than a decade.
+
+![](../images/ch3/image2.png){width="6.512646544181977in" height="3.3873840769903762in"}
+
+**Figure 1.** UK private enterprise housing completions and GDP growth, 1971--2021 · data from McAllister (n.d.), Real estate development cycles
+
+The pattern is broadly similar in other countries, although its amplitude varies a lot. Annual series for five countries, running from the late 1960s or 1970s to 2021 (completions for the UK and US, starts for Canada and Australia, and registrations for Ireland), suggest that year-on-year changes in housebuilding were roughly four to eight times as volatile as GDP growth. The UK was at the lower end of this range. Ireland was particularly volatile with new housing registrations rising roughly ninefold between 1987 and 2006 and then fell by about 99% by 2012, although registrations are an imperfect measure of building activity.
+
+The relationship between the economy and development can be, at least, two-way. Development can affect the economy as well as respond to it, through construction employment and through bank lending. The occupier and investment cycles are not always aligned with the business cycle. Yields may fall because of low interest rates and abundant capital even when rental growth is weak. And the timing of the relationship varies between places and sectors.
+
+Over the long run, there are also reasons to think that real estate booms and busts have become more closely tied to the financial system. Jordà, Schularick and Taylor (2016) show that, across advanced economies, lending secured on housing has grown from a modest share of bank lending in the early twentieth century to more than half of it, and that mortgage booms have become an increasingly important source of financial instability.
+
+The UK office market illustrates the lag between market signals and development. In Figure 2, office rental growth peaked in 1988, but development expenditure peaked in 1989 and remained high in 1990, by which time rental growth had all but stopped. A similar pattern appears in the 2000s, when spending was still close to its peak in 2008 although rents had started to fall. Development spending then collapsed in 2009.
+
+![](../images/ch3/image3.png){width="6.5in" height="3.8303576115485565in"}
+
+**Figure 2.** UK office development expenditure and rental value growth, 1981--2017 · MSCI UK office index data from McAllister (n.d.), Real estate development cycles
+
+## 4. Impulses, propagation and multiple causes
+
+### 4.1 Impulses and propagation
+
+A distinction first made by Frisch (1933) in the study of business cycles may be helpful here. He separated *impulses*, the shocks that disturb an economic system, from *propagation mechanisms*, the features of the system that determine how it responds. Applied to real estate, impulses are the things that start a boom or a bust. Changes in interest rates and credit conditions, shifts in occupier demand, demographic change, tax incentives, flows of international capital, or a sudden change in regulation. Potential propagation mechanisms are the features of real estate markets that amplify and prolong the response. These include construction lags, durable stock, extrapolative expectations, herding, the link between real estate values and bank lending, and the option-like character of development land.
+
+The distinction is not always clearcut. For instance, credit is an impulse when lending standards are relaxed, and a propagation mechanism when rising values increase collateral and support further lending.
+
+### 4.2 Multiple causes
+
+A second organising idea is that similar outcomes can have different causes and that causes often operate in combination. A further complication is the \"causes of causes\" problem. Credit conditions may be shaped by monetary policy, regulation and banking competition. Expectations may be shaped by narratives, incentives and recent experience. Any explanation therefore has to stop somewhere, and where it stops may be a matter of disciplinary judgement.
+
+Two forms are worth distinguishing:
+
+-   *Different routes to the same outcome*. A bust can follow from a reversal in credit supply, from a wave of completions arriving into a weakening market, from an external shock to demand, or from a change in policy. Observing a bust does not by itself tell us which of these was at work.
+
+-   *Causes that operate in combination*. The effect of one cause may depend on the presence of others. A loosening of mortgage credit is likely to produce rapid price inflation where supply is constrained, and a building boom where land is plentiful and planning permissive. Glaeser et al. (2008) show that in the US, price booms have generally been larger and longer in supply-constrained areas, while more elastic areas saw more building.
+
+These ideas matter for how evidence is read. If causes combine in this way, a study that finds a weak average effect of, say, credit growth on construction across many markets may be averaging together strong effects in some places and none in others. The finding by Fuerst and McAllister (2010), discussed below, that European office markets showed very different supply responses to similar signals is consistent with this. It also suggests that a small number of mechanisms may be enough to generate very different outcomes, depending on local conditions. This is a more defensible position than either expecting one model to fit every market or concluding that every episode is unique.
+
+## 5. Supply lags and elasticity
+
+### 5.1 The hog cycle analogy
+
+The standard economic explanation of cyclicality draws an analogy with the \"hog cycle\" in agricultural economics, formalised as the cobweb model. Pig farmers decide how many pigs to breed on the basis of today\'s prices, but the pigs reach the market months later. If prices are high today, many farmers breed more pigs, the market is oversupplied when they arrive, prices fall, farmers cut back, and the cycle repeats.
+
+Office buildings particularly share the key feature of a long production lag. The sequence can run as follows:
+
+1.  Demand for space rises with economic growth. Because the stock is fixed in the short run, rents rise. Investors become more optimistic about future rental growth and may accept lower yields, so capital values rise faster than rents.
+
+2.  Development becomes profitable as capital values move above the cost of producing new space and starts increase as a result. Other developers see the same opportunity and also start building.
+
+3.  The pipeline of new supply grows beyond what demand turns out to require, partly because each developer's decision is taken without full knowledge of what others are building.
+
+4.  Completions arrive two to five years later, often as the economy is slowing. Vacancy rises and rents fall. Investors revise down their expectations of rental growth and demand higher yields, so capital values fall faster than rents.
+
+5.  Developers left with partly let buildings may struggle to service or refinance their debt as values fall below loan amounts, which can depress values further. New starts collapse.
+
+6.  The surplus is gradually absorbed, rents recover, yields stabilise, and the sequence may start again.
+
+In this explanation the lag is the main causal mechanism.
+
+### 5.2 Short-run and long-run supply
+
+The economic logic basically rests on the difference between short-run and long-run supply elasticity. In the short run, supply is close to perfectly inelastic. The stock is fixed because of the time taken to build new stock. A rise in demand therefore produces a relatively large rise in rents. Over time, new construction responds and rents may fall back towards a long-run level. If long-run supply is very elastic, rents may return almost to where they started. If long-run supply is constrained, for example by planning or land availability, rents remain higher. Fuerst and McAllister (2010) illustrate this with short-run, medium-run and long-run supply curves: a demand shock first pushes rents up sharply and they then fall back in stages as new supply is delivered.
+
+This matters for cycles because prices are likely to overshoot in the short run. Developers who base their decisions on the short-run rent level may be responding to a price that is not going to last. There is a bit of a paradox here. Developers' response to high prices is what returns the market towards equilibrium, as new supply brings rents and values back towards the cost of building. But because that response is lagged, and because developers act without knowing what others are building, the same corrective force can overshoot. The more responsive supply is, the faster shortages are corrected, but the greater the risk of oversupply.
+
+DiPasquale and Wheaton (1996) bring these elements together in their \"four-quadrant\" model, which links the market for space, the asset market and construction in a single diagram. It is a useful way of seeing how a shock in one market, such as a fall in interest rates, passes through to capital values and then to new building, and how the resulting change in the stock feeds back to rents.
+
+### 5.3 Wheaton\'s stock-flow model
+
+Wheaton (1999) is a widely cited paper on this topic. Using a stock-flow model in which developer expectations, the development lag, the durability of buildings and the elasticities of supply and demand can all vary, he shows that the behaviour of a market can change sharply depending on these factors. His main findings are that:
+
+-   forward-looking (rational) expectations tend to produce stability, while myopic expectations promote oscillations;
+
+-   oscillations are much more likely when supply is more elastic than demand, when development lags are long, and when asset durability is low;
+
+-   different property types may have quite different cyclical properties for these reasons, and he shows empirically that US property types do behave differently.
+
+An important implication is that some markets may generate cycles internally, even without repeated economic shocks, while others simply respond, in a fairly stable way, to shocks from outside. In the terms of Section 4, Wheaton\'s model is mainly about propagation in that it shows how the same shock can produce very different paths depending on the structure of the local market.
+
+### 5.4 Elastic and inelastic supply
+
+There is an apparent tension in the literature that is worth drawing out. Wheaton\'s model suggests that elastic supply, combined with lags and myopia, encourages oscillations in construction. Malpezzi and Wachter (2005), working mainly on housing, find that volatility in prices is strongly related to supply conditions, and that markets with inelastic supply (because of regulation or geography) tend to show larger price swings and more speculative behaviour.
+
+One way to reconcile these is to distinguish between oscillations in quantities and oscillations in prices. Where supply is elastic, a demand shock may show up mainly as a surge and then a collapse in construction volumes. Where supply is inelastic, the same shock is more likely to show up in prices, with relatively stable construction activity. Which kind of volatility a market displays is likely to depend on its regulation, its land supply and its sector.
+
+As well as a construction lag, supply elasticity is shaped by land availability, infrastructure capacity, credit conditions and, above all, the planning system. Because these differ from place to place, the same national shock can produce a price boom in one city and a building boom in another.
+
+## 6. Expectations
+
+### 6.1 Forming a view of the future
+
+A developer starting a scheme today has to form a view about demand, rents and yields sometimes several years in the future. As discussed in the chapter on risk, this is closer to radical uncertainty than to calculable risk. There is usually no single \"rational\" way of quantifying probabilities. Keynes\'s well-known remark is relevant:
+
+> \"Most, probably, of our decisions to do something positive, the full consequences of which will be drawn out over many days to come, can only be taken as a result of animal spirits --- of a spontaneous urge to action rather than inaction, and not as the outcome of a weighted average of quantitative benefits multiplied by quantitative probabilities.\" (Keynes, 1936)
+
+The literature tends to contrast two ways in which developers might form expectations.
+
+-   Myopic (adaptive) expectations, where developers assume that current or recent conditions will persist, and so respond to today\'s rents and values. If many developers behave this way, they are likely to start building at the peak and stop at the trough, which is what the cobweb model predicts.
+
+-   Rational expectations, where developers\' forecasts are, on average, unbiased. They make mistakes, but not systematically in one direction, and they anticipate the supply that others are bringing forward.
+
+It is worth stressing that, in practice, developers are rarely naive about 'the cycle'. Their risk assessments usually discuss market conditions at completion and the danger of delivering into a downturn, and lenders typically expect them to consider these risks. Their difficulty often lies less in recognising cyclical risk than in judging timing under uncertainty. As Keynes suggests, decisions may in the end rest on judgement and confidence. So, an awareness of risk of cyclical downturns may not by itself prevent overbuilding.
+
+There's a joke that *sometimes* tends to raise wry smiles in the real estate development community. It seemed to be first told after the bust in London offices in the early 1990s...A recently graduated real estate professional spots an unbelievably cheap flight from London to New York and books it right away. He gets chatting to an older guy in the queue who has also spotted the same great deal and who works in real estate development. Having checked in and had some airline coffee, the graduate wakes up in a rowing boat somewhere in the Atlantic. Sitting opposite him in the boat is the older developer, pulling on an oar. \"What's bloody going on?\" the graduate asks in shock. The older developer shakes his head wistfully. \"I've been unlucky,\" he says. \"Exactly the same thing happened last year.\" This leads us rather clunkily towards developer expectations.
+
+### 6.2 Evidence on developers\' expectations
+
+The direct evidence is more mixed than a textbook (or joke) account might suggest. Fuerst and McAllister (2010) examined supply and demand in 19 European office markets between 1991 and 2006 to test whether developers display myopic or rational expectations. Their main findings were that:
+
+-   About half of the markets showed the expected positive relationship between earlier rental growth and later supply. This group included the Dutch markets and most German markets.
+
+-   In the other half, which included the Spanish and Italian cities, Paris and London\'s West End, increases in supply tended to follow *falls* in rents. The authors suggest this could reflect strategic building to pre-empt competitors, the replacement or refurbishment of obsolete stock, or simply data problems.
+
+-   In 1998--99, several markets (Paris, Milan, Rome, Madrid and Barcelona) showed only a muted supply response to very strong demand signals. Since those rental rises were later reversed, this looks more like rational than myopic behaviour;
+
+-   Larger markets tended to show lower supply elasticity, perhaps because land is scarcer, regulation more complex, or simply because a given amount of new space is a smaller share of a large stock.
+
+Their overall conclusion was that, while there is some evidence of myopic behaviour in some markets, there is little to support the idea that developers *systematically* display myopic expectations. The diversity of responses was surprising, and idiosyncratic local factors may dominate. The economic, institutional and capital market influences on European office markets seem too numerous for any single model of developer behaviour to explain. This is the kind of heterogeneity that later sections suggest that we should expect.
+
+It is also worth asking whether cycles or oscillations would disappear if developers did have perfect foresight. They probably would not. Economies would still be hit by shocks, and with long lags supply would still adjust slowly. However, Wheaton (1999) suggests that forward-looking behaviour would make markets respond to shocks in a more stable way, rather than generating oscillations of their own.
+
+### 6.3 Herd behaviour
+
+Expectations are also formed socially. Keynes compared investment to a beauty contest in which the aim is to guess what others will think is beautiful, not to judge beauty oneself. Individual decisions are likely to conform to those of the group for two main reasons. First, individuals may think the group is right. Second, they may think the group is wrong but go along with it anyway, because it is usually safer to be wrong as part of a group than wrong on one\'s own. Nelson and Katzenstein (2014) argue that this kind of conventional behaviour under uncertainty was a factor in the GFC.
+
+Herding may be particularly common in real estate development because decisions are often taken under time pressure with limited information, because the industry relies heavily on informal networks and social interaction, and because many of its decision-makers share similar backgrounds and training. \"They\'re all like sheep, these fund managers,\" as one company director told Fainstein (2001).
+
+### 6.4 Psychological biases
+
+There is a large body of psychological evidence that people systematically overestimate their own abilities. In a boom, this may take the form of each developer believing that their scheme will let even if others do not. One consultant told Fainstein (2001) that in the late 1980s there was \"optimism that \'my project was best\' along with an explosion of available cash\". A related idea is the \"greater fool\" belief that a poorly performing building could always be sold on to someone else. Fainstein (2001) also suggests that some of the large projects in London and New York were driven by individual egos seeking expression in tall buildings, a reminder that development decisions are not always purely financial.
+
+There may also be a more general bias towards action. Careers in development can be built on schemes delivered, but few people tend to get rewarded for the projects that they decided not to pursue. In the context of large projects, Flyvbjerg (2008) finds that forecasts are systematically optimistic, partly because the people preparing them have an interest in seeing them approved. Basically, not building is rarely prominent enough to make a reputation.
+
+### 6.5 Narratives
+
+Weber (2015, 2016) adds a more sociological explanation. Studying the Chicago office market in the 2000s, she found that new supply was being added although the number of office jobs was not growing. Developers relied on new buildings pulling tenants out of existing ones. Brokers, appraisers and planners used a narrative of obsolescence to stigmatise older buildings, many of which functioned adequately, and to persuade tenants that they needed to move. However, Weber's account can be criticised for portraying occupiers as easily persuaded. Large tenants typically have their own real estate teams and advisers, and often have sound reasons for moving. A more modest reading is that brokers and developers shape the options tenants consider, rather than creating demand from nothing.
+
+Shiller's work offers a broader, more convincing framework. In *Irrational Exuberance* (2015), he argues that booms are sustained by feedback loops in which rising prices generate enthusiasm, which draws in further buyers and pushes prices higher still. Irrational exuberance has become shorthand for this kind of self-reinforcing optimism. Shiller (2019) later emphasised the role of popular stories that spread rather like epidemics, such as the belief that house prices only go up, or that "they are not making any more land". Narratives of this kind can start a boom as well as sustain one.
+
+## 7. Incentives, credit and the state
+
+A third group of explanations focuses less on what developers believe and more on what the people involved in development are rewarded for. Many of the actors in the development process may have incentives to keep building even when they suspect the market is turning.
+
+### 7.1 Developers
+
+\"There is a belief that bankers finance what builders build. In fact, the opposite is true. Money is the sine qua non. If you have money, you will build.\" This remark by a major 1980s London developer (quoted in Fainstein, 2001) captures the argument that the availability of finance, rather than demand, may drive development. Another put it more bluntly: \"Every property man loves to build. They forget the risk. They\'re not using their own money. It\'s lovely building with other people\'s money.\"
+
+Several incentives may push developers to keep building:
+
+-   Developers are in the business of developing, and a firm that stops may lose staff, networks and pipeline. This links to the discussion of firm capabilities in the chapter on the structure of the development sector.
+
+-   Where developers contribute little equity, they share in the upside but much of the downside falls on lenders and investors. The developer\'s position then resembles a call option, and greater uncertainty can increase its value. As discussed in the chapters covering risk and debt funding, non-recourse lending and special purpose vehicles may reinforce this incentive.
+
+-   Forecasts of demand produced to secure finance are likely to be optimistic.
+
+Our former colleague at Reading, the esteemed Professor Charles Ward, proposed the second argument in one of his many papers that seemed to somehow not get submitted to a journal. His related explanation focused on developers' incentives and lenders' contractual commitments. Development projects often require the early commitment of all of the equity allocated by the developer to land acquisition, planning and pre-development activities before any loan can be drawn down. If market conditions subsequently deteriorate, abandoning the project forces the developer to crystallise losses, while completion could still offer some prospect of recovering deployed capital. Continuing may therefore be the most attractive option for a developer in these circumstances. The incentives of lenders may also matter here. Once loan facilities have been agreed, lenders may be contractually obliged to continue funding provided borrowers satisfy agreed conditions. Consequently, projects may continue after market conditions have weakened, not necessarily because participants are optimistic about its future success but because previous commitments have locked them into the project.
+
+### 7.2 Lenders and investors
+
+Following on from the previous point, lenders and investors face their own pressures. A director of a large UK property company described being on a \"public company treadmill\" with analysts accusing the firm of being \"too dozy\" when it did not expand (Fainstein, 2001). Banks may compete for deals rather than assess the market as a whole. Weber (2015: 86) reports that lenders from outside Chicago asked brokers not \"How\'s the Chicago region doing?\" but \"What are my competitors offering in terms of interest rates?\" Deregulation may intensify this competition, and brokers paid by commission have an interest in deals closing.
+
+### 7.3 Credit as an amplifier
+
+Credit is probably the most important link between development cycles and the wider economy. Development is usually heavily debt-financed, and real estate is the main form of collateral for much bank and non-bank lending. This creates a feedback loop. Rising values increase collateral and lenders\' willingness to lend. Easier credit supports higher prices and more development. In a downturn the same process works in reverse, as falling values reduce collateral, lenders withdraw, and schemes that were financially feasible may no longer be worth undertaking.
+
+Minsky (1986) argued that this dynamic is built into financial systems. During a long period of stability, lenders and borrowers become more confident and move from conservative \"hedge\" finance, where income covers both interest and repayment, towards \"speculative\" and finally \"Ponzi\" finance, which depends on rising asset prices to repay. Kindleberger and Aliber (2005) use this sequence to describe a recurring pattern of manias, panics and crashes over several centuries, many of which involved land and real estate. Ryan-Collins et al. (2017) describe a similar feedback loop between land values and bank lending in the UK.
+
+Credit can also be the impulse, not only the amplifier. In the US housing boom of the 2000s, Mian and Sufi (2009) show that mortgage lending grew fastest in areas with a high share of borrowers who had previously been refused credit, despite the fact that incomes there were growing slowly. This suggests that an expansion in the supply of credit, rather than in the demand for housing, was a central cause of the boom.
+
+One mechanism that may matter here is the basis of valuation for lending. If loans are secured on current market value, lending capacity rises at the top of the market, when values may be least sustainable. Crosby and colleagues at Reading have argued that longer-term measures such as investment value could flag overheating in UK commercial real estate well before the 1990 and 2007 downturns, and the Bank of England has drawn on this work in its approach to commercial real estate and financial stability (University of Reading, 2025).
+
+### 7.4 The state
+
+Governments also face incentives that may amplify cycles. Development is a visible source of growth, jobs and tax revenue, so governments may loosen regulation, supply land and infrastructure, or offer subsidies and tax breaks during a boom (Weber, 2016). Local authorities may compete with one another for investment. In 1980s London, some also rejected the idea that they should try to guide the market. As one councillor put it: \"The choice of whether to build is one of the owner, not the planner\... Planners should not predict the marketplace; they are not qualified to make the judgment\" (Fainstein, 2001).
+
+The state can also be an impulse in its own right, not only a regulator that dampens or amplifies market forces. Real estate tax incentives are a clear example. Reliefs that can be set against income or rents earned elsewhere create demand from investors with little connection to the local market, so that building may respond to the tax system rather than to local need. And because such schemes usually have closing dates, they can concentrate starts in the period before the deadline, with completions arriving afterwards, whatever the state of the market. Ireland\'s area-based renewal schemes, discussed below, illustrate both effects.
+
+In China, the role of the state has been larger still. Local governments have relied heavily on revenue from selling land-use rights to developers, which gave them a strong interest in rising land values and continued construction. Rogoff and Yang (2021) estimate that real estate and related activity accounted for close to 30% of Chinese GDP in the late 2010s, an unusually high share by international standards. When the central government tightened lending to heavily indebted developers from 2020, several large developers, including Evergrande, defaulted, and land sales revenue fell sharply. Both the boom and the bust were shaped by policy as much as by market expectations.
+
+## 8. Strategic behaviour, options and flexibility
+
+### 8.1 Development as an option
+
+The chapter on risk introduces the idea that a site with development potential can be thought of as a real option: the owner has the right, but not the obligation, to build (Titman, 1985). Two implications are relevant to cycles. First, the value of waiting tends to rise with uncertainty, so when the outlook is unclear landowners and developers may rationally hold back even if a scheme appears worth undertaking on paper. Second, when uncertainty falls or values rise, many options may be exercised at once. This could help to explain why development often appears to arrive in waves rather than smoothly.
+
+### 8.2 Building to pre-empt competitors
+
+Grenadier (1996) adds competition to the option framework. Where a few developers compete for the same pool of tenants, each may fear that a rival will build first and capture the demand. In some conditions this can produce \"development cascades\" and even what he calls a \"panic\" equilibrium in which development takes place during a market downturn. This offers one possible explanation for the negative supply elasticity that Fuerst and McAllister (2010) found in some European office markets, where supply increased after rents fell.
+
+It also suggests that overbuilding is not necessarily irrational for the individual developer. If rivals are building, holding back means losing tenants to them, so each developer has a reason to build and secure rents first, even if all would be better off if fewer did. The result is a co-ordination problem rather than myopic expectations. Securing a tenant first can protect income but not capital value. As oversupply pushes down rents and pushes up yields across the market, values are likely to fall generally, if unevenly, with fully let buildings faring better than empty ones. However, the race is not always so clear-cut. Tenants are able to observe the development pipeline, and where plenty of space is coming forward they may wait for the right building at the right price. Pre-emption is likely to matter most where a few large occupiers have fixed lease expiries and limited time to wait.
+
+The 'race' can also be between markets. A good illustration is provided by the London office boom of the 1980s. The emergence of Canary Wharf presented a credible challenge to the dominance of the City of London as the principal location for financial services. Concerned about the potential loss of occupiers and investment, the City of London Corporation became more receptive to large-scale office development. The result was not a simple relocation of development activity from one location to another. Instead, both the City and Canary Wharf expanded rapidly, generating a pronounced increase in office supply across central London. This example highlights the potential importance of jurisdictional competition, whereby competing local authorities seek to attract investment by facilitating development. In such circumstances, competition between places can amplify rather than moderate development cycles, as multiple jurisdictions simultaneously encourage new construction in response to competition.
+
+### 8.3 Flexibility
+
+Geltner and de Neufville (2018) emphasise that development projects differ in how much flexibility they offer to delay, pause, phase or change a scheme once it is under way. Flexibility has value to the developer. This also matters for cycles, because it changes the effective lag between a decision to build and the arrival of new space, and the lag is central to the explanations in Section 5. The main forms of flexibility, and their likely effects on cyclicality, are:
+
+-   *Timing and phasing*. A large housing estate can usually be built out in phases, and housebuilders typically adjust the pace of construction to the rate at which homes are selling (as Barbon effectively argued). This shortens the effective lag and limits the build-up of unsold stock, but it means that completions, and construction employment, fall quickly in a downturn. On the other hand, a high-rise office or apartment block is, in effect, a single indivisible unit: once the frame is going up there is little choice but to finish it, so supply committed in a boom tends to be delivered into whatever market exists on completion. Markets dominated by large, indivisible schemes are therefore more prone to oversupply.
+
+-   *Specification*. Even in tall buildings, some decisions can be deferred. Office space can be built to shell and core, or to a basic grade, with the final fit-out left until a tenant is secured. The building still has to be delivered, so this does little to prevent oversupply of space. But it reduces the capital committed before letting and lets the developer match the final product to demand at completion.
+
+-   *Contractual*. Most standard construction contracts allow the employer to postpone work, and some provide for agreed acceleration. Schemes can also be let in sections, or with options to instruct later phases. These provisions allow the pace of delivery to be adjusted to the market after work has started, although slowing down usually carries a cost, since the contractor will typically be compensated for delay.
+
+-   *Exit and tenure*. Residential developers have traditionally depended on selling homes one at a time to owner-occupiers, so their output has been closely tied to the sales market and to mortgage availability. The growth of build-to-rent has given them further options: forward-funding or selling blocks to institutional investors, selling to housing associations, or holding and letting units themselves. Where these buyers are less sensitive to the sales market than individual purchasers, this may help to sustain output in a downturn. Whether it does so when interest rates rise sharply is less clear.
+
+Taken together, flexibility is likely to reduce the risk of oversupply by shortening effective lags and tying output more closely to demand. In Wheaton's terms, it should make markets less prone to generating oscillations of their own. But it does not remove volatility. Some forms shift it from vacancy and prices to construction volumes and employment, as output is cut quickly when the market turns. Others shift risk to contractors, investors or tenants rather than eliminating it. There is also a possibility that flexibility encourages more starts in a boom. If developers believe they can slow down or change course later, a scheme may look less risky at the outset than it turns out to be. These differences are one reason why the timing and amplitude of cycles are likely to vary between sectors, which is one of the subjects of the next section.
+
+## 9. Why outcomes differ
+
+### 9.1 Mediating factors
+
+Section 3 argued that development cycles can differ greatly in amplitude between markets and sectors, and Fuerst and McAllister (2010) found wide variation even between office markets within Europe. Several mediating factors are likely to shape how volatile a particular market is, and whether its volatility manifests itself mainly in prices or in construction volumes. They are summarised in Table 3. Most of them are hypothesised rather than firmly established.
+
+**Table 3.** Factors that may mediate the amplitude and form of development cycles
+
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Factor                               How it may affect cyclicality
+  ------------------------------------ --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  *Supply side*                        
+
+  Development finance                  Where development is more debt-financed and lending is more liberalised, activity is likely to be more sensitive to interest rates and credit conditions.
+
+  Planning and regulation              Ambiguous. Planning may dampen cycles if the state co-ordinates supply with better foresight than the market, but may amplify them if it lengthens lags or releases land in a boom. Restrictive regimes may shift volatility from construction volumes to prices (Section 5.4).
+
+  Land supply                          Where land is scarce or hard to assemble, supply is likely to be less elastic. This tends to matter more for residential than commercial development.
+
+  Development times                    Longer lags between decision and completion are likely to widen the mismatch between supply and demand.
+
+  Flexibility of the product           Phased, divisible schemes such as estate housing are usually easier to slow down than towers. Some uses are easier to convert than others.
+
+  Market size and maturity             Larger, more mature markets showed lower supply elasticity in Fuerst and McAllister (2010), possibly because of land scarcity, complex regulation, or more refurbishment relative to new build.
+
+  *Demand side*                        
+
+  Sensitivity to the wider economy     Local occupier demand moves with the national and global cycle to different degrees, depending largely on industry mix. Markets dominated by cyclical sectors such as financial services are likely to have a high "beta". Those dominated by public sector or other stable employment are likely to have a lower one.
+
+  Economic diversity                   Diverse local economies are likely to be more resilient to shocks affecting a single sector or employer. Specialised economies are more exposed to local busts unrelated to the wider cycle, as Aberdeen's office market was after the 2014 fall in oil prices. Amaral et al. (2021) find lower house price volatility in large, diverse "superstar" cities.
+
+  *Behavioural and institutional*      
+
+  Expectations and culture             Developer behaviour may differ between markets. Fuerst and McAllister (2010) found that cities within the same country (Dutch, Spanish, Italian) tended to follow similar paths, suggesting national institutions or business cultures matter.
+
+  Capital flows                        Markets that attract international capital may see larger swings as that capital arrives and leaves.
+
+  Fiscal incentives and land finance   Tax reliefs, and public revenues that depend on land sales or transactions, can create demand unrelated to local need and give the state an interest in continued building (Section 7.4).
+
+  Mortgage and tenure regime           High loan-to-value lending, variable rates and high home ownership are likely to strengthen the link between credit and prices. Long fixed-rate mortgages, conservative lending valuations and a large rented sector may weaken it.
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Two broader points follow. First, there is no reason to expect a single model of the development cycle to fit all markets. Second, as discussed above, the factors interact. The same national impulse can therefore produce quite different outcomes in different places. The cases below illustrate this.
+
+### 9.2 Brief case studies
+
+Case studies can be a useful way of seeing how a mechanism works, because different cases share some causes and differ in others. The cases below are brief and stylised, and each could be the subject of (at least) a chapter in its own right.
+
+**Dublin and the Upper Shannon: one national boom, different local forms.** Ireland\'s boom of the late 1990s and 2000s had a clear national impulse. Membership of the euro brought low real interest rates, Irish banks funded rapid mortgage growth by borrowing on wholesale markets, and fiscal policy was pro-cyclical, with tax revenue increasingly dependent on real estate transactions and construction. Lyons (2022) argues that the main driver of price inflation was a dramatic loosening of mortgage lending as first-time buyers went from needing deposits of around 25% to around 5%. He also challenges the common narrative of national overbuilding, arguing that the stock of complete but empty homes in unfinished estates was small relative to the total stock, and that supply and household demand grew at broadly similar rates in 2001--07.
+
+The local picture was more varied. In Dublin, where need was greatest, supply was constrained and the boom showed up mainly in prices. Elsewhere, tax reliefs drew building towards places with weak underlying demand (Lyons, 2022). The Upper Shannon Rural Renewal Scheme, introduced in 1998, covered all of counties Leitrim and Longford and parts of Cavan, Roscommon and Sligo. Among other reliefs, buyers or builders of a new house in the area could write off 5% of its cost each year for ten years against their taxable income (Irish Times, 2000). Investors in rented housing could claim \"Section 23\" relief, which could be set against rental income from real estate elsewhere in Ireland. Local authorities, keen to reverse decades of population decline, were generally supportive.
+
+The result was building well in excess of local need. Kitchin et al. (2010) report that the five counties built 30,695 houses between 1996 and 2006 while the number of households grew by 18,896, and that Leitrim and Longford were building \"approximately twice what would have been required\". By 2006, excluding holiday homes, around a fifth of the housing stock in both counties was vacant (21.5% in Leitrim and 20.6% in Longford). The scheme\'s deadlines also mattered: new planning permissions qualified only until 2004, with qualifying expenditure allowed until 2008, and more than 10,000 units were estimated to be in the pipeline when the scheme closed (Kitchin et al., 2010). This is a policy-made version of the lag mechanism. Building was bunched by tax deadlines and delivered into a market that was about to turn.
+
+The effects lasted. In 2025 it was reported that only one private housing estate had been built in Leitrim since the crash, and none in Longford (Irish Times, 2025). Most models of the cycle assume that markets eventually recover. However, where a boom was driven by incentives rather than local demand, the bust may leave a legacy of vacancy, damaged lender confidence and low values that lasts for a generation.
+
+The pair shows the value of separating impulse from propagation. The national credit boom explains why there was a boom everywhere. Local supply conditions and tax incentives explain why it took the form of rising prices in one place and empty houses in another. It also shows that the debate between \"overbuilding\" and \"credit\" explanations of the Irish crisis may partly be a question of scale. Credit conditions dominated the national experience, while overbuilding is a key part of some local ones.
+
+**Ireland and Spain: similar credit booms, different land regimes.** Spain shared many of Ireland\'s national conditions in the 2000s: euro membership, low real interest rates, rapid credit growth and strong in-migration. Both experienced large booms in building and prices followed by banking crises. But the Spanish boom was more strongly shaped by land policy and coastal second-home development. A 1998 land law sought to make most land available for development unless specifically protected, local authorities relied heavily on revenue from land reclassification and development, and much of the lending was concentrated in regional savings banks. The Spanish case therefore combined credit expansion with an unusually elastic, and in places speculative, supply of land.
+
+**The US Sunbelt and coastal cities: the same credit shock, different supply.** In the US housing boom of the 2000s, the expansion of mortgage credit was national (Mian and Sufi, 2009). In supply-constrained coastal metropolitan areas, it showed up mainly in prices. In many fast-growing Sunbelt areas, with plentiful land and permissive planning, it showed up more in construction. Glaeser et al. (2008) show that price booms were generally more muted in elastic markets, although some, such as Las Vegas and Phoenix, still saw sharp price rises late in the boom, and the subsequent busts were severe in both kinds of market.
+
+**China: a state-led building boom.** China, described in Section 7.4, differs from the other cases because the main impulse came from the fiscal and political incentives of local government rather than from private credit or expectations alone. It shows how familiar propagation mechanisms, including long construction lags, developers\' reliance on pre-sales for finance and extrapolative expectations among households, can operate within a very different institutional setting.
+
+### 9.3 Comparisons with other industries
+
+It may help to compare real estate with other industries that combine long production lags, durable output and volatile demand. Shipping is a well-known example. New ships take years to build, ordering tends to peak when freight rates are high, and the fleet is often oversupplied by the time the ships are delivered. Semiconductors and commodities such as copper show similar patterns of investment surges followed by gluts. What distinguishes real estate is its spatial fixity. An oversupplied office market cannot ship its surplus elsewhere.
+
+## 10. Key points
+
+-   Booms, busts, bubbles and building cycles are related but distinct. Booms and busts are episodes. A bubble is a claim that prices have run ahead of fundamentals. A building cycle concerns recurring fluctuations in construction.
+
+-   Development activity is usually more volatile than the economy as a whole, although the form and amplitude of booms and busts differ a great deal between countries, cities and sectors. Volatility may show up mainly in prices, mainly in construction, or in both.
+
+-   A real estate cycle is best treated as a metaphor for a recurrent sequence of events rather than a regular or predictable rhythm. Bubbles are hard to identify in advance and are better treated as a contested interpretation than as a separate kind of event.
+
+-   The occupier, investment and development cycles are linked but not always aligned. Development tends to respond to capital values and feed back into vacancy and rents some years later.
+
+-   It helps to separate impulses, which start booms and busts, from propagation mechanisms, which amplify and prolong them. Many apparently competing theories provide answers to different parts of this question.
+
+-   Booms and busts can have multiple causes. Different causes can lead to similar outcomes, and causes often work only in combination with local conditions such as land supply, planning, mortgage markets and the role of the state.
+
+-   The standard economic explanation emphasises production lags: supply responds late to demand and keeps arriving after demand has turned. Wheaton\'s work suggests myopic expectations, long lags and elastic supply relative to demand make oscillations more likely.
+
+-   Elastic supply may produce volatility mainly in construction volumes. Inelastic supply may produce it mainly in prices. Supply elasticity is itself partly produced by land ownership and planning.
+
+-   The evidence that developers systematically display myopic expectations is weaker than often assumed. Behaviour appears to vary between markets.
+
+-   Herding, overconfidence and narratives may also drive development, and may help explain why building continues when demand is static.
+
+-   Many actors have incentives to keep building, including developers using other people\'s money, lenders competing for business, and governments seeking growth.
+
+-   Credit is probably the main amplifier, and the main link to the wider financial system. It can also be the original impulse.
+
+-   The state can be an impulse in its own right, through tax incentives, land finance and planning. Political economy perspectives emphasise this, along with the roles of finance and land.
+
+-   Options, competition and flexibility can matter. The value of waiting, fear of pre-emption, and the ease with which schemes can be paused, phased or converted all shape how supply responds to demand.
+
+-   Predicting the timing of booms and busts is unlikely to be possible. Diagnosing vulnerability, by reading credit, prices, the development pipeline and leverage together, is more realistic.
+
+## References
+
+Amaral, F., Dohmen, M., Kohl, S. and Schularick, M. (2021) Superstar returns? Spatial heterogeneity in returns to housing. Working paper, SSRN 3992670.
+
+Barbon, N. (1685) *An Apology for the Builder: or a Discourse Shewing the Cause and Effects of the Increase of Building*. London.
+
+Barras, R. (2009) *Building Cycles: Growth and Instability*. Oxford: Wiley-Blackwell.
+
+DiPasquale, D. and Wheaton, W.C. (1996) *Urban Economics and Real Estate Markets*. Englewood Cliffs, NJ: Prentice Hall.
+
+Fainstein, S.S. (2001) *The City Builders: Property Development in New York and London, 1980--2000*. 2nd edn. Lawrence: University Press of Kansas.
+
+Fama, E.F. (2014) Two pillars of asset pricing. *American Economic Review*, 104(6), 1467--1485.
+
+Flyvbjerg, B. (2008) Curbing optimism bias and strategic misrepresentation in planning: reference class forecasting in practice. *European Planning Studies*, 16(1), 3--21.
+
+Frisch, R. (1933) Propagation problems and impulse problems in dynamic economics. In *Economic Essays in Honour of Gustav Cassel*. London: Allen & Unwin, 171--205.
+
+Fuerst, F. and McAllister, P. (2010) Supply elasticities and developers\' expectations: a study of European office markets. *Journal of European Real Estate Research*, 3(1), 5--23.
+
+Geltner, D. and de Neufville, R. (2018) *Flexibility and Real Estate Valuation under Uncertainty: A Practical Guide for Developers*. Chichester: Wiley.
+
+Glaeser, E.L., Gyourko, J. and Saiz, A. (2008) Housing supply and housing bubbles. *Journal of Urban Economics*, 64(2), 198--217.
+
+Grenadier, S.R. (1996) The strategic exercise of options: development cascades and overbuilding in real estate markets. *Journal of Finance*, 51(5), 1653--1679.
+
+Grover, R. and Grover, C. (2013) Property cycles. *Journal of Property Investment & Finance*, 31(5), 502--516.
+
+Hoyt, H. (1933) *One Hundred Years of Land Values in Chicago*. Chicago: University of Chicago Press.
+
+IPD (1999) *The UK Property Cycle: A History from 1921 to 1997*. London: RICS.
+
+Irish Times (2000) Developers offered major incentives. *The Irish Times*, 7 July.
+
+Irish Times (2025) How rural Ireland is turning to vacant property grants for development. *The Irish Times*, 30 June.
+
+Jadevicius, A. and Huston, S.H. (2017) How long is UK property cycle? *Journal of Property Investment & Finance*, 35(4), 410--426.
+
+Jadevicius, A., Sloan, B. and Brown, A. (2017) Century of research on property cycles: a literature review. *International Journal of Strategic Property Management*, 21(2), 129--143.
+
+Jordà, Ò., Schularick, M. and Taylor, A.M. (2016) The great mortgaging: housing finance, crises and business cycles. *Economic Policy*, 31(85), 107--152.
+
+Keynes, J.M. (1936) *The General Theory of Employment, Interest and Money*. London: Macmillan.
+
+Kindleberger, C.P. and Aliber, R.Z. (2005) *Manias, Panics and Crashes: A History of Financial Crises*. 5th edn. Hoboken, NJ: John Wiley & Sons.
+
+Kitchin, R., Gleeson, J., Keaveney, K. and O\'Callaghan, C. (2010) *A Haunted Landscape: Housing and Ghost Estates in Post-Celtic Tiger Ireland*. NIRSA Working Paper 59. Maynooth: National Institute for Regional and Spatial Analysis.
+
+Lyons, R. (2022) Why Ireland\'s housing bubble burst. *Works in Progress*, Issue 6.
+
+Malpezzi, S. and Wachter, S. (2005) The role of speculation in real estate cycles. *Journal of Real Estate Literature*, 13(2), 141--164.
+
+McAllister, P. (n.d.) *Real estate development cycles*. Lecture slides, University of Reading.
+
+Mian, A. and Sufi, A. (2009) The consequences of mortgage credit expansion: evidence from the U.S. mortgage default crisis. *Quarterly Journal of Economics*, 124(4), 1449--1496.
+
+Minsky, H.P. (1986) *Stabilizing an Unstable Economy*. New Haven: Yale University Press.
+
+Nelson, S.C. and Katzenstein, P.J. (2014) Uncertainty, risk and the financial crisis of 2008. *International Organization*, 68(2), 361--392.
+
+RICS (2018) Glossary definition: property cycle. London: Royal Institution of Chartered Surveyors.
+
+Rogoff, K. and Yang, Y. (2021) Has China\'s housing production peaked? *China & World Economy*, 29(1), 1--31.
+
+Ryan-Collins, J., Lloyd, T. and Macfarlane, L. (2017) *Rethinking the Economics of Land and Housing*. London: Zed Books.
+
+Shiller, R.J. (2015) *Irrational Exuberance*. 3rd edn. Princeton: Princeton University Press.
+
+Shiller, R.J. (2019) *Narrative Economics: How Stories Go Viral and Drive Major Economic Events*. Princeton: Princeton University Press.
+
+Titman, S. (1985) Urban land prices under uncertainty. *American Economic Review*, 75(3), 505--514.
+
+University of Reading (2025) Dodging disaster: breaking the link between commercial real estate lending and global financial crises. Research impact case study.
+
+Weber, R. (2015) *From Boom to Bubble: How Finance Built the New Chicago*. Chicago: University of Chicago Press.
+
+Weber, R. (2016) Performing property cycles. *Journal of Cultural Economy*, 9(6), 587--603.
+
+Wheaton, W.C. (1999) Real estate \"cycles\": some fundamentals. *Real Estate Economics*, 27(2), 209--230.

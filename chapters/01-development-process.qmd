@@ -1,0 +1,547 @@
+# Development, Developers and Models of the Development Process
+
+::: {.content-visible when-format="html"}
+![](../images/ch1/cover.png){.chapter-cover fig-alt="Cover page for Development, Developers and Models of the Development Process"}
+:::
+
+## 1. Introduction
+
+Real estate development seems to be easy to recognise but can be surprisingly hard to define, and so are the organisations that carry it out. This chapter looks at what counts as development, who counts as a developer, and how different theoretical models try to make sense of, what can be, a complex, messy process.
+
+Most of us can point to a crane on a skyline and see that development is happening. Defining exactly what development is, where it starts and stops, and who is responsible for it can be harder in some circumstances. Is a landowner who secures planning permission a developer? Is a pension fund that finances a scheme and takes most of the risk? Is a refurbishment that keeps only a building\'s frame \'development\' in the same sense as a new tower?
+
+These questions matter for three reasons. First, they can shape what we measure. Data on development activity depend on what, and whom, is counted. Second, they can shape how we explain outcomes. Whether development is seen as a response to market signals, a sequence of events, the product of negotiation between actors, or an expression of wider economic forces leads to very different explanations of why we have the buildings that we have. Third, they can shape policy. Interventions aimed at \'developers\' can miss their target if the other key decision-makers are elsewhere in the chain.
+
+By the end of this chapter, you should have a better understanding of:
+
+-   what is meant by real estate development, and why its boundaries are hard to draw;
+
+-   the characteristics that distinguish development from other kinds of production;
+
+-   the range of organisations that act as developers, and why attributing a project to a single \'developer\' can mislead;
+
+-   what models of the development process are for, and their limitations;
+
+-   the main types of model -- equilibrium, event-sequence, agency and structure -- and institutional approaches that try to combine them;
+
+-   the relative strengths and weaknesses of each approach.
+
+## 2. Defining real estate development
+
+### 2.1 Unpacking the term
+
+The phrase \'property development process\' combines three words, each with a range of meanings (OUP, 2015).
+
+-   **Property** refers to land and structures, their qualities, and the ownership rights attached to them and their transfer.
+
+-   **Development** refers to converting land to a new purpose by constructing buildings or making use of its resources. It covers new buildings, the reuse of existing buildings and land, and changes in the use and qualities of land and property.
+
+-   **Process** implies a passage through time involving a series of purposive actions towards an objective, driven by agents and agencies, as opposed to \'natural\' or unplanned change.
+
+Put together, development is then about changing land and buildings, their rights and their value, through deliberate action over time.
+
+### 2.2 Two influential definitions
+
+Healey (1991) offered a definition that captures much of this complexity. The definition is dense, but each element matters.
+
+> *"It is taken to be the transformation of the physical form, bundle of rights, and material and symbolic value of land and buildings from one state to another, through the effort of agents with interests and purposes in acquiring and using resources, operating rules and applying and developing ideas and values."* (Healey, 1991,36)
+
+Guy and Henneberry (2002, 5) emphasise that what we see is only a small part of the whole.
+
+> \"\[Urban\] development is a complex process which entails the orchestration of finance, materials, labour and expertise by many actors within a wider, social, economic and political environment. The physical building is the tip of the iceberg...\"
+
+### 2.3 A working definition
+
+The central example of private sector development in a market economy can be characterised as the investment of capital in a building or site to change it physically and/or to change its regulatory or legal status (Sherrin, McAllister and Nanda, 2015). The emphasis on investment to change status as well as form is important. It means that activities which produce no new building can still count as development.
+
+### 2.4 Where are the boundaries?
+
+There are no definitively correct answers to where development begins and ends -- only more or less well-informed views. Some common boundary cases are set out below.
+
+  ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Activity or actor                                                Is it development?
+  ---------------------------------------------------------------- -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Promoting a site through the planning system to obtain consent   Most would say yes. Investment is being made to add value to the land -- this is **land development**.
+
+  Levelling or preparing a site                                    Yes -- again, land development.
+
+  Installing infrastructure on a site                              Yes -- land development.
+
+  Refurbishing a building                                          Yes. Investment is being made in the building to add value to it.
+
+  A capital partner in a joint venture                             Less clear-cut. Investors in development projects provide capital, take on development risk and usually have some control, so arguably they are a developer, or at least a co-producer.
+
+  A lender                                                         Most would say no, although lenders are exposed to development risk, provide capital and like to have some control over operations.
+
+  The construction contractor                                      Normally no. Contractors are usually service providers, like the design team and other consultants -- although some firms are contractor-developers.
+  ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+The test that emerges is broadly one of investment and risk to add value, combined with some control over decisions. Firms that provide services for a fee without bearing development risk are usually not regarded as developers. However, capital partners in joint ventures may be legitimately labelled as co-developers, particularly where they share decision-making authority, development risk and financial returns.
+
+### 2.5 Refurbishment or new build?
+
+In established urban areas, development often does not mean building from scratch. Research on the London office market found that recent development activity was split roughly evenly between new buildings and renovations. Office refurbishment can cover a wide spectrum of works such as
+
+-   strip-to-frame refurbishment, retaining the structure while replacing all internal systems;
+
+-   cut-and-carve remodelling, involving intrusive structural alteration;
+
+-   full functional and aesthetic overhaul;
+
+-   systems-focused modernisation of mechanical, electrical, plumbing and digital infrastructure;
+
+-   new office specification behind retained heritage façades.
+
+The Shard at London Bridge, which replaced an earlier office tower on the same site, is also a reminder that much \'new\' development is in fact the redevelopment of previously developed land. Development is also an ongoing process. It does not end when a structure is built, because buildings are later refurbished, repurposed and redeveloped.
+
+## 3. Development as a production process
+
+One way to understand what is distinctive about development is to compare it with other kinds of production. Compared with manufacturing cars or pharmaceuticals, building houses or offices typically involves:
+
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Feature                 Manufacturing (e.g., cars)                                          Real estate development
+  ----------------------- ------------------------------------------------------------------- -----------------------------------------------------------------------------------------------------------------------------------------------
+  Product                 Standardised, repeated                                              Customised, often one-off and heterogeneous
+
+  Location                Mobile product, made anywhere                                       Spatially fixed, made where it will be used
+
+  Organisation            Regular, continuous production by firms with stable supply chains   Project-based, often with temporary networks of consultants, contractors and funders
+
+  Knowledge               Largely technical and transferable                                  Blended. Heavily dependent on local market knowledge and political networks for some stages but technical and transferable in delivery stage.
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+This combination of spatial fixity, bespoke products and a transitory, project-based way of working may be why commercial development markets have often been described as local phenomena, dominated by firms with privileged access to local knowledge and political networks (Sherrin, McAllister and Nanda, 2015). It also explains why developers entering a new market often seek well-connected local partners, and why incumbents enjoy advantages over newcomers.
+
+More generally, development tends to be:
+
+-   capital intensive and long-term, with capital committed sometimes well before any return;
+
+-   illiquid and heterogeneous, both in its inputs (land) and outputs (buildings);
+
+-   knowledge intensive, requiring market, planning, technical and financial expertise;
+
+-   competitive, especially for land and for occupiers;
+
+-   a source of both positive and negative externalities for neighbours and places;
+
+-   politicised, because it changes places people may care about and depends on public consent;
+
+-   risky, because profitability is linked to often volatile development costs and real estate values.
+
+How far these characteristics can be generalised is itself an open question. A small infill housing scheme and a city-centre office tower differ on almost every dimension.
+
+### 3.1 Residential and commercial development
+
+In the UK there is a longstanding division between commercial and residential developers (Adams, 2014). Most new housing is supplied by speculative housebuilders operating a land-led, build-to-sell model. They maintain land inventories, manage development and coordinate specialist subcontracted trades to produce relatively standardised homes on a continuous basis (McAllister, 2026). Economies of scale are therefore more attainable in housebuilding, and a small number of large firms account for a large share of output. The structure is discussed in much more detail in another chapter.
+
+Commercial development, by contrast, is more often project-based and bespoke, driven by occupier and investor demand for particular buildings in particular places. Scale economies are harder to capture, and local knowledge and networks seem to matter more. These differences are one reason why business models developed with one sector in mind may not always travel well to another.
+
+Land plays a quite different role in the two sectors. For housebuilders, land is the main raw material and has to be replenished continuously if output is to be maintained. Their land holdings are a key asset and a central concern of management. Annual reports typically give prominence to plots owned and controlled, years of supply, the conversion of strategic land and the margins expected on land acquired, and land is usually by far the largest part of their inventories, which are in turn their largest current asset (see the chapter on the development land market).
+
+Commercial developers, by contrast, usually acquire sites project by project, so land is an input to a particular scheme rather than a continuously managed stock. There are exceptions. Logistics developers and master developers may hold substantial land. Long-term portfolio owners such as the Great Estates and the large London REITs hold relatively little vacant land, but their own estates act as a pipeline. Much of their development comes from refurbishing or redeveloping buildings that they already own. For them, the equivalent of the housebuilder's land bank is an existing portfolio, managed for its redevelopment potential.
+
+## 4. Defining developers
+
+### 4.1 The prototype and its limits
+
+It is tempting to define a developer simply as an organisation that carries out development. But this is a tautology that sends us back to the question of what development is (Sherrin, McAllister and Nanda, 2015). A common mental picture is of a speculative, proactive, entrepreneurial firm that seeks opportunities, undertakes feasibility analyses, acquires sites and organises design, planning, financing, site preparation, construction, marketing and disposal. The literature has described this figure in various ways:
+
+-   \"the key co-ordinator and catalyst for development\" (Healey, 1992, 224);
+
+-   a film producer or orchestra conductor, directing architects, contractors, engineers, brokers and project managers (Fainstein, 2001);
+
+-   a combination of \"creator, promoter, negotiator, manager, leader, risk manager and investor\" (Miles et al., 2000, 8).
+
+These descriptions emphasise the breadth of the developer\'s role, but they understate how specialised development can be. Many organisations take part in only some stages of the process.
+
+### 4.2 Specialisation and different models of participation
+
+Sherrin, McAllister and Nanda (2015) distinguish several models of participation:
+
+-   **\'All-inclusive\' or 'end-to-end' developers**, who initiate and deliver most of the key events in the process.
+
+-   **Land developers**, sometimes called promoters or land consolidators, who specialise in creating \'clean, serviced and developable\' sites or parcels and selling them to other developers who build them out.
+
+-   **Development managers** -- \'fee developers\' in the US -- who implement a development on behalf of another organisation for a fixed-plus-performance fee, typically covering detailed design, approvals, procurement, project management, marketing and leasing.
+
+-   **Passive or \'silent\' developers**, usually real estate investors, who take on the risks and returns of development but outsource most of its implementation, through joint ventures or development managers.
+
+The same organisation may also play different roles on different projects. Henneberry and Parris (2013) go further, conceptualising the developer as a bundle of relations that are formed, dissolved and reconfigured through episodic project collaborations or chains of repeated cooperation. Ballard and Butcher (2020) similarly call for an \'exploded view\' of the developer (section 10.4).
+
+### 4.3 Why develop? Selling, holding and using
+
+Developers can also be distinguished by what they intend to do with the completed building. This shapes their time horizon, their appetite for risk, the kind of building they produce and how they are financed.
+
+**Developing to sell to investors.** In a commercial real estate context, this category of developer are often called trader or merchant developers. These firms develop in order to sell the completed, usually let, building to an investor such as a pension fund, insurer, REIT or investment manager. Their return is the development profit. Their skills lie in finding sites, securing planning consents, managing delivery and letting the building. They may agree a sale before or during construction through forward funding or forward commitment arrangements, which transfers much of the financial risk to the investor.
+
+**Developing to create investment products.** Investor developers develop in order to hold. REITs, specialist investment managers, the London Great Estates and build-to-rent and student housing platforms develop to create the assets their portfolios or funds prefer or need -- buildings with the location, specification, lease structure and environmental performance that investors want, and which may be scarce in the market. Albeit they take on development risks, developing rather than buying lets them capture the development profit as well as the long-term income, and control the quality of what they own. For investment managers, the \'product\' may be for one of their funds or investment vehicles into which third-party investors allocate capital, with development as one way of creating its assets.
+
+**Developing to occupy or operate.** Some organisations develop buildings for their own use. They include businesses building headquarters, factories, data centres or distribution centres; public sector bodies such as NHS trusts, universities, schools and local authorities; and not-for-profit organisations such as charities, professional bodies and registered providers of social housing. Their motives are mainly operational. They develop a building that meets specific requirements, provides long-term control and has acceptable occupancy costs. However, where the operation is itself a real estate business such as hotels, student housing, build-to-rent, care homes, the line between occupier, operator and investor can be blurred.
+
+**Turnkey and fee developers.** Two further arrangements sit between these types.
+
+-   A **turnkey developer** delivers a completed building to a client -- typically an occupier or an investor -- who has committed to take it at an agreed price. The developer usually takes on the design, construction and delivery risk, including cost overruns, and hands over the building ready for use (hence \'turn the key\'). Its return is the profit margin on the agreed price.
+
+-   A **fee developer** or development manager (section 4.2) manages the process on behalf of a client for a fee, usually with a performance-related incentive. The client typically owns the site and bears most of the development risk.
+
+#### Speculative and pre-committed development
+
+Development is conventionally described as speculative when the developer commits to build without a confirmed occupier or buyer, and pre-committed (pre-let, pre-sold or built to order) when one is in place. In practice, the boundary is unclear, and it is better to think of a spectrum of market risk:
+
+-   A **forward-funded office with no tenants** is speculative as regards letting, but not as regards sale. The developer has already sold the building, and the letting risk now sits mainly with the investor.
+
+-   A **partially pre-let scheme** is part-speculative, part-committed.
+
+-   **Speculative housebuilders** sometimes build without buyers in place, but phase construction to match the rate at which homes sell, and often sell off-plan before completion.
+
+-   **Build-to-rent** schemes are sometimes built for a known investor or operator, but remain speculative with respect to the tenants who will rent the homes.
+
+The useful question may therefore be not simply \'is this speculative?\' but who bears the risk that the building cannot be let or sold at the expected price, and at what stage is that risk transferred?
+
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Business model                         Who takes the completed building                Main source of return                                         Where market risk mainly sits
+  -------------------------------------- ----------------------------------------------- ------------------------------------------------------------- --------------------------------------------------------------------
+  Develop to sell (trader developer)     An investor, on completion or by forward sale   Development profit                                            With the developer until sale; with the investor if forward-funded
+
+  Develop to hold (investor developer)   The developer\'s own portfolio or fund          Development profit plus long-term income and capital growth   With the developer-investor
+
+  Develop to occupy or operate           The developer itself                            Operational benefits; long-term control of space              With the occupier, as operational rather than market risk
+
+  Turnkey developer                      A committed client, at an agreed price          Margin on the agreed price                                    Delivery risk with the developer; market risk with the client
+
+  Fee developer                          The client who commissioned it                  Fee, usually with a performance incentive                     With the client
+
+  Speculative housebuilder               Individual home buyers                          Development profit, including any land value gains            With the housebuilder, managed by phasing to sales rates
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+### 4.4 Types of development organisation
+
+Research on the London office market illustrates the diversity of organisations that act as developers in this city specifically.
+
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Type                                         Characteristics
+  -------------------------------------------- --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Great Estates                                Legacy landed estates such as Portman Estate. Mainly long-term asset owners, but can act as developers, especially of complex heritage refurbishments, or partner with others.
+
+  Listed real estate companies (REITs)         Operate at institutional scale with transparent reporting; some concentrate heavily on London.
+
+  Private real estate firms                    The most varied group, from large vertically integrated developers to firms with a single project; owned by founders through to sovereign wealth funds.
+
+  Specialist real estate investment managers   From boutique firms to the investment arms of global advisory firms and very large alternative asset managers.
+
+  Multi-asset class investment managers        Mainly invest in bonds and equities; may develop on behalf of clients or for their own funds.
+
+  Contractor-developers                        Contracting groups with development subsidiaries, and a smaller number of genuine hybrids.
+
+  Occupier-developers                          Businesses developing premises for their own use.
+
+  Public sector and charitable bodies          Heterogeneous; united by the absence of profit-maximising objectives.
+
+  Residential developers                       Housebuilders acting as \'ancillary\' office developers within mixed-use schemes.
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+In residential development, the main supplier types are the large, listed volume housebuilders, independently (often family) owned housebuilders, housebuilders owned by private equity and alternative asset managers, build-to-rent and purpose-built student accommodation operators, registered providers of social housing, SME builders, and custom and self-builders (McAllister, 2026). In build-to-rent and student housing especially, integrated \'platforms\' combine investment management, development and operation, blurring the distinction between developer, operator and owner.
+
+Any such classification should be read as a set of broad groupings rather than clear-cut categories. The variation *within* a category can be greater than the differences *between* categories, and firms change their business models, are acquired or merge over time.
+
+A common theme across these business models is increasing specialisation. Activities that were once often combined within a single development organisation may now be undertaken by different firms. Land assembly, planning promotion, development management, construction, operation and capital provision can be and are commonly separated and coordinated through contracts and partnerships. Understanding development therefore often requires understanding how these different functions are combined rather than focusing solely on the firm labelled \'the developer\'.
+
+The practical lesson is that the notion of \'the developer\' is a simplification. It is often a useful one, but it can hide heterogeneity and where capital, control and risk sit. The discussion so far has shown that development is difficult to define, involves diverse organisations, and may be organised through a wide variety of business models. How can such a varied process be described, analysed and explained? One response has been the development of (understandably) simplified models that focus attention on particular features of the development process.
+
+## 5. Models of the development process
+
+### 5.1 What is a model for?
+
+A model is \"a simplified description, especially a mathematical one, of a system or process, to assist calculations and predictions\" (OUP, 2015). Three ideas are packed into this definition: a model simplifies to aid understanding; it can be used to support calculation, informing decisions about risks and possibilities; and it can be used to help with prediction. As Drane (2013) puts it, \"a property development model creates a theoretical concept of property development practice that is able to be generalised\". So, it generalises, theorises and simplifies.
+
+Simplification often has a cost. As discussed, even the single word \'developer\' hides significant variety: institutional or independent, private or public, trading or investing, office or residential, local or global. Several thinkers offer useful warnings.
+
+-   William Blake: \"To generalize is to be an idiot\" -- perhaps a little harsh.
+
+-   George Box: all models are wrong, and a correct one cannot be reached by excessive elaboration; the ability to devise simple but evocative models is the mark of good science (Box, 1976).
+
+-   Karl Popper: theories are like searchlights, illuminating some aspects of the world but never all of them. Every model has blind spots.
+
+-   Alfred Korzybski: \"A map is not the territory it represents, but, if correct, it has a similar structure to the territory, which accounts for its usefulness\" (Korzybski, 2000, 58).
+
+The lesson is not to mistake the model for the actual process. Perhaps, the useful question is what a model reveals and what it hides. Much of the critique of the specific models of the development process tends to focus on simplification. This seems a little like criticising a car for only driving on roads. Simplification is what models are for. A model that included everything would be as complex as the process itself, and would explain little. The more useful questions are whether a model leaves out something that matters for the question being asked, and whether it is being used for a purpose it was not designed for. Rodrik (2015) argues that the skill lies in choosing the right model for the situation, rather than searching for a single model that fits every case.
+
+### 5.2 Types of model
+
+In an influential review, Healey (1991) identified four types of model of the development process. The typology recurs throughout the literature.
+
+1.  **Equilibrium models** -- development as a response to price signals.
+
+2.  **Event-sequence models** -- development as a sequence of stages and decisions.
+
+3.  **Agency models** -- development as the outcome of actors, their roles, interests and relationships.
+
+4.  **Structure models** -- development as shaped by wider economic and social forces.
+
+Institutional approaches, discussed in section 10, try to combine elements of these models.
+
+It is also worth noting that perspectives on development tend to differ according to the discipline and audience they come from. Broadly, two traditions can be distinguished.
+
+-   **Planning and critical perspectives** tend to be policy- and public-facing. Their central questions tend to concern the outcomes of development for places and people. What is built, where and for whom? Who gains and who loses? How the state can and should shape the process. They often emphasise power, inequality and the public interest.
+
+-   **Real estate and business perspectives** tend to be profit-, market- and business-facing. Their central questions tend to concern how development can be carried out successfully - how opportunities are identified, how risk is managed, how schemes are appraised and funded, and how returns are generated.
+
+The two often describe the same processes in different terms. The distinction can be one of emphasis, rather than a strict divide. Many authors draw on both, and the models discussed in this chapter span them. Equilibrium and event-sequence models sit closer to the business tradition, and structure and relational models closer to the critical one. Agency and institutional models seem to sit between the two. They are used to analyse how developers and investors make decisions, but also to ask how power is distributed among the actors involved and how the state shapes the rules within which they operate.
+
+## 6. "The Price is Right": equilibrium models
+
+Equilibrium models reflect the Econ 101 view of real estate development. Derived from neoclassical economics, they see development as structured by market signals - development occurs to balance supply and demand. Developers respond to rational expectations based on prices and costs, and successful development partially depends on interpretation of those signals. Whilst the efficient operation of 'the market' may be impeded by poor information or by supply-side blockages such as planning or restricted credit, the underlying logic is one of adjustment towards equilibrium.
+
+The idea is old. Writing in 1685, Nicholas Barbon argued that there was no need to restrict house building in London, because builders, like other traders, would stop building when they could no longer sell or let what they had built:
+
+> \"...there are no more Houses built every year than are occasion for... For the Builders will do as other Traders, who, when the Market is overstocked with their Commodities... forbear to make any more... And when they find they cannot lett those already built, they will desist from building, and need no Act of Parliament to hinder them.\" (Barbon, 1685)
+
+Derrington (2021) traces the origins of modern speculative development to seventeenth-century London, and argues that the practices established then still underpin contemporary development.
+
+A more formal example is the model of redevelopment timing in urban land economics (Harvey and Jowsey, 2004). The value of a cleared site equals the present value of its most profitable alternative use, less the costs of clearing and rebuilding. As an existing building ages, its value declines while the value of the cleared site rises. Redevelopment becomes economically rational once the value of the cleared site exceeds the value of the site with the existing building on it.
+
+The strength of equilibrium models is their clarity. They explain why development happens where and when it does in terms of prices and costs. Their weaknesses are that they tend to:
+
+-   treat the development process itself as frictionless, ignoring its complexity;
+
+-   model few of the roles and agencies involved; and
+
+-   ignore non-economic interests, such as public sector landowners pursuing regeneration.
+
+## 7. "Events, dear boy, events": event-sequence models
+
+Event-sequence models describe development as a series of events, decisions and decision-makers - \"this happens, then that happens\". Their focus is descriptive, which makes them quite helpful for grasping development as a process through time and for identifying the points at which schemes are delayed or fail.
+
+### 7.1 An early example
+
+Goodchild and Munton (1985) set out six alternative routes through the land development process. Each route combined the same key decisions -- planning allocation, planning permission, the purchase or sale of land, and the start of construction -- in a different order, and showed which actors (developer, planner, landowner) were involved in each decision. The model captures both sequence and the main roles, but says little about why actors make the decisions they do.
+
+### 7.2 The Barrett, Stewart and Underwood cycle
+
+The most widely used event-sequence model derives from Barrett, Stewart and Underwood (1978) and has been updated by Adams and Tiesdell (2013). It presents development as a cycle of three broad phases.
+
+**Development pressure and prospects.** External drivers -- economic, political, social and demographic, technological, cultural and environmental -- create unmet need or demand for space. Actors interpret these market signals as a mismatch between supply and demand for new floorspace, identify opportunities and search for sites. This leads to a development concept. Reading the signals well requires good interpretive skill.
+
+**Development feasibility.** The concept is tested against five potential constraints:
+
+-   ownership (property rights and willing owners),
+
+-   regulation (planning, highways, infrastructure, licences),
+
+-   physical suitability (ground conditions, cost and timing of remedial works),
+
+-   commercial feasibility (demand, competition, market position)
+
+-   and financial viability (cost and revenue forecasts, risk and funding).
+
+Design acts as a problem-solving activity. This is where risk management crystallises. All five constraints must be overcome. If any cannot be, the proposal is revised or abandoned and the process restarts.
+
+**Implementation.** Once the developer commits, development can begin: pre-construction works (detailed design, procurement, demolition, remediation and site preparation), construction, and marketing and disposal. The timing of marketing and disposal is crucial. The completed scheme joins the existing stock of real estate, which in turn shapes future development pressures.
+
+### 7.3 How realistic is the sequence?
+
+The main stages of a project might be listed as conceptualisation, planning promotion, land acquisition, site preparation, construction, external works, and marketing, sales and letting. In practice there is rarely a standard sequence:
+
+-   **Stages overlap and repeat.** Buildings can be marketed, pre-let or pre-sold before construction starts, and the concept -- design, density, mix of uses -- may change several times in response to market and regulatory conditions.
+
+-   **Not every project has every stage.** Some sites are already serviced, already have consent or permitted development rights, or are already owned. Development for own use involves no marketing, sales or letting. Refurbishments may skip several stages.
+
+-   **Land may change hands more than once.** Master developers may install infrastructure and then sell serviced land; sites can be bought and sold at several points in the process.
+
+-   **Different developers enter and exit at different stages.** Landowners, land promoters, master developers, fee developers and builder-developers can each specialise in particular stages (section 4).
+
+-   **Phased schemes repeat the cycle.** On large, phased projects, stages recur in an overlapping pattern.
+
+The main weakness of event-sequence models is that they are largely descriptive. They show *what* happens but not *why*: what development, which developer, and what drives actors\' decisions. For that, we need to look at agency.
+
+## 8. "It's who you know, not what you know": agency models
+
+Agency models shift attention from *what happens* to *who does what, and why*. They focus on actors, their roles and interests, and the relationships between them.
+
+### 8.1 Early agency models
+
+An early example is Bryant, Russwurm and McLellan\'s (1982) model of land markets on the urban fringe. It distinguishes primary actors -- pre-development owners such as farmers, intermediate actors such as builders, developers and investment companies, and final consumers such as householders, firms and institutions -- from secondary agents such as planners, politicians and lawyers. Pressures for change (population growth, new transport links) and public intervention act on these relationships, producing responses such as property transfers and changing expectations, and impacts such as land speculation and rising prices.
+
+### 8.2 Adams and Tiesdell: actors, interests and markets
+
+Adams and Tiesdell (2013) offer a fuller account. At its centre are four types of **development interest** -- not necessarily separate organisations:
+
+-   land developers;
+
+-   infrastructure providers;
+
+-   parcel developers;
+
+-   building contractors.
+
+These interests interact through seven socially constructed markets, which mediate the terms on which resources flow into and out of development:
+
+-   input markets: the land, labour, materials, financial and political markets;
+
+-   output markets: the investment property market and the occupier market.
+
+Around these markets sit groups of interests including landed interests (landowners); political interests (politicians, regulators, local communities, environmental groups and developer lobby organisations); financial interests (banks, investors and other funders); product suppliers (professional consultants, building workers, materials manufacturers); and customer interests (investors and occupiers).
+
+Two features stand out. First, a single actor can play several roles. A local authority may be landowner, developer and regulator on the same project. Second, the model invites questions about power: where does influence lie, and does it shift with the property and political cycles?
+
+### 8.3 Strengths and limits
+
+Agency models give a \'thicker\' description of the actors, their roles and relationships, and have more explanatory power than event-sequence models. But they raise their own questions. How free are actors in practice? What shapes their decisions and relations? Where is the time dimension, and how does development start? These questions point towards structural explanations.
+
+## 9. "Follow the money": structure models
+
+Structure models focus on the wider forces -- economic, social and political -- that shape the actions of individual actors. Structure models are grounded in Marxian political economy, and the literature is often dense and demanding. It is likely to be more familiar to students with a background in geography or planning than to those trained in business, economics or real estate, for whom some wider reading may be needed. Their starting point is that actors are not fully autonomous since their thinking and decisions are structured by forces over which they have little direct control, including the distribution of power and access to resources in society.
+
+A commonly used example is David Harvey\'s (1985) account of the circuits of capital.
+
+-   The primary circuit is the production of goods and services. Over time it tends towards over-accumulation as capital builds up faster than it can be profitably invested.
+
+-   The secondary circuit is investment in fixed capital, including the built environment -- land, buildings and infrastructure. When profitability in the primary circuit falls, capital is switched into real estate, which absorbs surplus capital and helps sustain profitability. This depends on financial institutions and credit, which turn fixed assets into money capital.
+
+-   The tertiary circuit is investment in science, technology and social expenditure that improves production and profitability in the other circuits.
+
+On this view, real estate acts as a \'spatial fix\'. It absorbs capital while reshaping cities, often in ways that reinforce inequality. The treatment of land and property as financial assets is at the heart of the process, and flows of capital into and out of property vary over time and space with the activities of finance capital.
+
+Harvey's account is probably best read as a macro-level framework. It says little about the micro-scale. Its focus is the aggregate flow of capital into and out of the built environment, across economies and over long periods. It draws attention to several features of development that project-level models tend to miss.
+
+-   Cycles. Development comes in waves, and booms tend to end in over-supply (see the chapter on cycles).
+
+-   Capital flows. The money that funds development comes largely from investors and lenders choosing between property and other assets, often across national borders. Shifts in those choices can drive development activity as much as changes in occupier demand.
+
+-   Real estate as a financial asset. Buildings and land are held for their income and capital value, not only for their use. This links development to the wider financial system.
+
+-   Uneven development. Capital concentrates in some places and withdraws from others, which helps to explain why some areas boom while others stagnate.
+
+Many of the features it emphasises -- cycles, credit, capital flows and the treatment of real estate as a financial asset -- are also recognised in mainstream real estate economics, and in the external pressures and financial interests of event-sequence and agency models. What is distinctive is the explanation. In Harvey's account these features arise from the dynamics of capital accumulation itself, crisis is built into the process rather than a departure from equilibrium, and the analysis asks whose interests the outcome serves.
+
+Like other structure models, it is criticised for being deterministic and hard to test. Its key concepts, such as over-accumulation, are difficult to measure, and rival explanations can predict similar patterns of investment. So, its value may lie less in prediction than in directing attention to the financial and cyclical forces that shape how much development takes place, and where.
+
+## 10. "Synthetico": institutional approaches and structures of provision
+
+### 10.1 Healey\'s institutional model
+
+Healey (1992) proposed an institutional model of the development process, designed to take account of \"the complexity of the events and agencies involved in the process and the diversity of forms the process may take under different conditions\". Building on earlier work with Barrett (Healey and Barrett, 1990), it tries to capture the interplay between structure and agency. Actors make choices, but within rules, resources and ideas that are themselves shaped by wider structures, and which their actions in turn reproduce or change. Adams and Tiesdell\'s model (section 8) can be read in the same spirit in that its markets are socially constructed.
+
+### 10.2 Structures of provision
+
+Ball\'s (1998) structure of provision approach argues that development and housing supply must be understood through the historically specific relations between developers, landowners, contractors, funders and the state in a given place and time, alongside broader theories of accumulation and market behaviour. The same product -- a new home, say -- can be produced through quite different structures of provision in different countries or periods.
+
+### 10.3 Networks and project ecologies
+
+Other perspectives treat development as a network. Doak and Karadimitriou (2007) reconceptualise it as a process of space transformation through the interaction of actor networks. Henneberry and Parris (2013) use the idea of project ecologies to examine how developers relate to the formal and informal organisations they must work with, treating the developer as a shifting bundle of relations (section 4.2).
+
+### 10.4 Relational approaches: the \'exploded view\' of the developer
+
+Recent work has taken institutional analysis further by looking inside \'the developer\' and at the relationships through which development is achieved.
+
+Introducing a comparative collection of studies, Ballard and Butcher (2020) call for an \'exploded view\' of the developer. This means disaggregating the developer into the many actors within the lead firm and beyond it -- partners, funders, consultants and contractors -- and examining their distinct roles, how they connect, and how these connections shift over time. The organisation of development varies from vertically integrated firms to consortia and heavily outsourced models. Ballard and Butcher also emphasise developers\' relational work of building and maintaining relationships with the state, finance and civil society, whose interests coexist, and sometimes conflict, with the developer\'s own.
+
+Work by Frances Brill, Mike Raco and colleagues, develops these approaches in several directions. These approaches share the institutionalist concern with rules and relationships, but put more weight on power, on who benefits from development, and on the relational work it requires. They are mostly qualitative and case-based, which can give rich insights but makes generalisation harder.
+
+### 10.5 Financialisation, asset managers and platforms
+
+More recent work has focused on the changing organisation of capital. Theories of financialisation, asset manager capitalism (Braun, 2021; Christophers, 2023), assetisation (Birch and Ward, 2024) and platformisation emphasise the growing role of global institutional investors, private equity and alternative asset managers, and of integrated platforms combining investment, development and operation.
+
+These perspectives mainly address how capital is organised in investment markets, rather than how development itself is organised. Reviewing two decades of change and continuity in the structure of the British residential development sector, McAllister (2026) finds substantial change in ownership, governance and investment, and new segments such as build-to-rent and student housing. Theories of financialisation and platformisation tend to be more persuasive as explanations of changing ownership and investment structures than of a fundamental reorganisation of production.
+
+## 11. Comparing the models
+
+Each type of model illuminates some aspects of the development process and neglects others. Their strengths and weaknesses are largely a matter of disciplinary emphasis.
+
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Type of model     Focus                                                                                                Strengths                                                                                        Weaknesses
+  ----------------- ---------------------------------------------------------------------------------------------------- ------------------------------------------------------------------------------------------------ --------------------------------------------------------------------------------------------------------
+  Equilibrium       Market signals of supply and demand                                                                  Clear and simple; explains the timing and location of development in terms of prices and costs   Treats the process as frictionless; few actors; ignores non-economic interests and risk
+
+  Event-sequence    Stages, events and decisions over time                                                               Good description of what happens when; identifies blockages and points of failure                Largely descriptive; says little about why actors decide as they do; process rarely as linear as shown
+
+  Agency            Actors, roles, interests and relationships                                                           Richer account of who is involved and how power and influence operate                            Can neglect time and the wider forces that constrain actors
+
+  Structure         Wider economic and social forces                                                                     Links development to capital accumulation, cycles and inequality                                 Deterministic; hard to test; little room for individual choice
+
+  Institutional     Interplay of structure and agency through rules, resources and ideas                                 Most comprehensive; sensitive to variation between places and periods                            Complex; hard to operationalise; risks losing the simplicity that makes a model useful
+
+  Relational        Networks, relational work, risk and power among developers, investors, the state and civil society   Looks inside \'the developer\'; reveals power, influence and who benefits                        Mostly qualitative and case-based; hard to generalise
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Adams and Tiesdell (2013) suggest that \"an ideal model would successfully combine these various perspectives\". Whether that is possible or even desirable is debatable as a complete and comprehensive model may no longer be a model at all. The practical approach may be to choose the model that suits the question -- for example, using an agency model to identify a specific part of the wider network of relations for closer analysis.
+
+## 12. Key points
+
+-   Real estate development is the transformation of the physical form, legal rights and value of land and buildings. It includes land development and refurbishment, not just new building.
+
+-   The boundaries of development are contested. A useful test is whether an organisation invests capital and bears risk to add value, with some control over decisions.
+
+-   Development is typically capital intensive, often long-term, heterogeneous, spatially fixed, knowledge intensive, politicised and risky, and is usually organised through temporary project networks.
+
+-   Speculative residential development and commercial development can be organised quite differently, which limits how far any single model applies to both.
+
+-   \'The developer\' can hide a lot of variety. Developers range from all-inclusive entrepreneurs to land developers, development managers and passive capital partners, and the real locus of capital and control can be hard to see. Developers also differ in whether they develop to sell, to hold as investments or to occupy, and the line between speculative and pre-committed development is blurred.
+
+-   Contemporary real estate development frequently involves the separation of land assembly, planning promotion, capital provision, development management, construction and ownership among different organisations. Understanding development therefore requires understanding how these functions are coordinated.
+
+-   Models simplify in order to explain. All have blind spots. Healey\'s typology -- equilibrium, event-sequence, agency and structure -- remains the standard way of classifying them.
+
+-   Institutional approaches try to combine structure and agency. Relational approaches look inside \'the developer\' at the networks, risks and power relations through which development happens, and at who benefits. Recent theories of financialisation and platforms help explain changes in ownership and investment, but the underlying structure of provision seems to have proved persistent.
+
+-   There is no standard development process. Models of the development process can be framed as tools for asking particular questions of varied and often messy practice.
+
+## References
+
+Adams, D. (2014) United Kingdom: growth, structure and priorities of the UK real estate development industry. In Squires, G. and Heurkens, E. (eds) *International Approaches to Real Estate Development*. Abingdon: Routledge.
+
+Adams, D. and Tiesdell, S. (2013) *Shaping Places: Urban Planning, Design and Development*. Abingdon: Routledge.
+
+Ball, M. (1998) Institutions in British property research: a review. *Urban Studies*, 35(9), 1501--1517.
+
+Ballard, R. and Butcher, S. (2020) Comparing the relational work of developers. *Environment and Planning A: Economy and Space*, 52(2), 266--276.
+
+Barbon, N. (1685) *An Apology for the Builder: or a Discourse Shewing the Cause and Effects of the Increase of Building*. London.
+
+Barrett, S.M., Stewart, M. and Underwood, J. (1978) *The Land Market and the Development Process: A Review of Research and Policy*. Occasional Paper No. 2, School for Advanced Urban Studies, University of Bristol.
+
+Birch, K. and Ward, C. (2024) Assetization and the \'new asset geographies\'. *Dialogues in Human Geography*.
+
+Box, G.E.P. (1976) Science and statistics. *Journal of the American Statistical Association*, 71(356), 791--799.
+
+Braun, B. (2021) Asset manager capitalism as a corporate governance regime. In Hacker, J.S. et al. (eds) *The American Political Economy*. Cambridge: Cambridge University Press.
+
+Bryant, C.R., Russwurm, L.H. and McLellan, A.G. (1982) *The City\'s Countryside*. London: Longman.
+
+Christophers, B. (2023) *Our Lives in Their Portfolios: Why Asset Managers Own the World*. London: Verso.
+
+Derrington, P. (2021) *Built Up: An Historical Perspective on the Contemporary Principles and Practices of Real Estate Development*. Abingdon: Routledge.
+
+Doak, J. and Karadimitriou, N. (2007) (Re)development, complexity and networks: a framework for research. *Urban Studies*, 44(2), 209--229.
+
+Drane, J. (2013) The state of contemporary property development theory. 19th Annual Pacific Rim Real Estate Society Conference, Melbourne, 13--16 January.
+
+Fainstein, S. (2001) *The City Builders: Property Development in New York and London, 1980--2000*. 2nd edn. Lawrence: University Press of Kansas.
+
+Goodchild, R. and Munton, R. (1985) *Development and the Landowner*. London: Allen and Unwin.
+
+Guy, S. and Henneberry, J. (eds) (2002) *Development and Developers: Perspectives on Property*. Oxford: Blackwell.
+
+Harvey, D. (1985) *The Urbanization of Capital*. Oxford: Blackwell.
+
+Harvey, J. and Jowsey, E. (2004) *Urban Land Economics*. 6th edn. Basingstoke: Palgrave Macmillan.
+
+Healey, P. (1991) Models of the development process: a review. *Journal of Property Research*, 8(3), 219--238.
+
+Healey, P. (1992) An institutional model of the development process. *Journal of Property Research*, 9(1), 33--44.
+
+Healey, P. and Barrett, S.M. (1990) Structure and agency in land and property development processes: some ideas for research. *Urban Studies*, 27(1), 89--104.
+
+Henneberry, J. and Parris, S. (2013) The embedded developer: using project ecologies to analyse local property development networks. *Town Planning Review*, 84(2), 227--249.
+
+Korzybski, A. (2000) *Science and Sanity*. 5th edn. New York: Institute of General Semantics.
+
+McAllister, P. (2026) Who built Britain\'s homes? The limits of transformation in the British residential development sector, 2005--2025. *Journal of Property Research*.
+
+Miles, M.E., Berens, G. and Weiss, M.A. (2000) *Real Estate Development: Principles and Process*. 3rd edn. Washington, DC: Urban Land Institute.
+
+Oxford University Press (2015) *Oxford Dictionaries*. Oxford: OUP.
+
+Rodrik, D. (2015) *Economics Rules: The Rights and Wrongs of the Dismal Science*. New York: W.W. Norton.
+
+Sherrin, C., McAllister, P. and Nanda, A. (2015) The persistence of distance: a macro-level perspective on European cross-border real estate development flows. *Journal of Financial Management of Property and Construction*, 20(2), 147--169.

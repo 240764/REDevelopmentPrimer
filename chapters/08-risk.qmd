@@ -1,0 +1,806 @@
+# Risk in Real Estate Development
+
+::: {.content-visible when-format="html"}
+![](../images/ch8/cover.png){.chapter-cover fig-alt="Cover page for Risk in Real Estate Development"}
+:::
+
+## 1 Introduction
+
+Real estate development is often a process saturated with risk. A development organisation usually commits capital, often some of which is borrowed, to a unique, illiquid and largely irreversible project. The product and linked revenues may arrive years later, in a market that may have changed. Along the way the project depends on landowners, planners, funders, contractors, tenants and buyers, many of whom the development organisation is unlikely to control.
+
+Because risk runs through every stage, it has already appeared in earlier chapters, mostly by implication. The land market chapter dealt with the uncertainty that surrounds land values and planning status. The chapter on developers showed how different types of development organisation choose which risks to carry. A fee developer typically carries little of the conventional development risks, whilst a speculative developer usually takes them on. The chapter on sector structure suggested that the capacity to absorb risk may help to explain why large housebuilders dominate.
+
+This chapter brings risk more into the open. It first sets out the concept of risk and the main ways of classifying it. It then follows the usual sequence of risk management: identifying risks, assessing and measuring them, pricing them and responding to them. Finally, it looks at political and regulatory risk, and then in more detail at planning risk, which has a particularly high profile in Britain's residential development sector. It then takes a dynamic view of how risk changes over the life of a project, and ends with case studies drawn from the annual reports of major housebuilders and property companies.
+
+Two cautions are worth stating at the outset. First, a general chapter can only go so far. Risk is probably best understood in the context of each part of the process, such as feasibility, land acquisition, partnerships, construction and letting, so it crops up in all chapters. Second, the subject is genuinely difficult and fragmented. The tools are imperfect, the evidence on how development organisations actually behave to deal with risk is thin, and much of what is called risk is arguably uncertainty that cannot be measured.
+
+**Core Content**
+
+After reading this chapter, hopefully you should have a better understanding of:
+
+-   how risk and uncertainty differ, and why the distinction is often blurred in development practice;
+
+-   the main sources of risk across the development process, how they change as a project moves from site acquisition to disposal, and the difference between systematic and specific risk;
+
+-   how development organisations identify, assess and measure risk, and the strengths and limits of the tools they use;
+
+-   how risk is reflected in required returns, land prices and developer\'s profit;
+
+-   the ways development organisations avoid, reduce, transfer, share and retain risk; and
+
+-   why \'planning risk\' is a contested idea, and how markets and policy have responded to it.
+
+## 2 The concept of risk
+
+### 2.1 Risk and uncertainty
+
+In economics, risk and uncertainty are usually treated as distinct (Knight, 1921):
+
+-   **Risk** applies where the probabilities of different outcomes can be estimated.
+
+-   **Uncertainty** applies where they cannot.
+
+    Keynes (1937) described uncertainty as a situation in which \"there is no scientific basis on which to form any calculable probability whatever. We simply do not know.\"
+
+Byrne (1996, 8), writing about property development, defines uncertainty as \"anything that is not known about the outcome of a venture at the time when a decision is made\". He defines risk as \"the measurement of a loss, identified as a possible outcome of a decision\".
+
+A useful refinement separates resolvable from radical uncertainty:
+
+-   **Resolvable uncertainty** can be reduced by gathering information, such as a ground survey, a market study or a pre-application meeting. In effect, it may be converted into risk.
+
+-   **Radical uncertainty** cannot be resolved. Kay and King (2020) argue that economists and financial modellers overstate what probabilistic models can do and pay too little attention to it.
+
+Much of the development process is likely to sit closer to radical uncertainty than the models imply. Each scheme is typically unique, outcomes depend on future markets and political decisions, and there is rarely a large set of comparable past projects from which to estimate probabilities.
+
+### 2.2 Risk in practice
+
+In practice the distinction is rarely made between risk and uncertainty. Professional guidance defines risk broadly as \"an uncertain event or circumstance that, if it occurs, will affect the outcome of a programme/project\" (RICS, 2015, 4). It includes both downside risk (potential loss) and upside risk (potential opportunity). When developers talk about risk, they are often really talking about uncertainty.
+
+This chapter follows practice. It uses \'risk\' to cover both risk and uncertainty, and it concentrates on downside risk. In this loose sense, risk involves four things:
+
+-   certain, generally adverse, events happening;
+
+-   uncertainty about whether they will happen;
+
+-   the size of their impact if they do;
+
+-   the effect of that uncertainty and impact on the project.
+
+Two further points matter. First, it is always worth asking \'risk to whom?\' A risk to the developer may be an opportunity for a land promoter or a cost to a neighbouring community. Second, risk can be seen in two ways.
+
+-   In a **rationalist view**, experts can identify, measure and control risk.
+
+-   In a **social constructivist view**, what counts as a risk, and how serious it seems, reflects the values and interests of those doing the assessing (Jasanoff, 1999; O\'Malley, 2004).
+
+The second view becomes important when we turn to planning risk.
+
+### 2.3 Systematic and specific risk
+
+Corporate finance divides risk into two types. The distinction runs through the rest of this chapter, so it is set out once here.
+
+-   **Systematic or market risk** affects all projects to some degree. It arises from the economy, interest rates, capital markets, government policy or natural events, and diversification cannot remove it.
+
+-   **Specific or idiosyncratic risk** belongs to a particular site, project or firm. An investor with enough capital can reduce it by spreading investment across many projects.
+
+The distinction matters in development for three reasons.
+
+-   It may help to explain firm size. A large housebuilder with hundreds of sites, at different stages of the planning process and in different markets, can diversify site-specific risks such as ground conditions or a single planning refusal, and so may need a lower premium for bearing them (section 6.4). A small firm with two or three sites usually cannot.
+
+-   It helps to explain why development is so exposed to the cycle. The biggest losses tend to come from systematic shocks such as a downturn, a rise in interest rates or a fall in investor demand. These tend to hit many projects at once, and diversification is likely to offer little protection.
+
+-   It reminds us that some risks the market prices are not the ones a single project can manage. The developer may be able to control a contractor, but it cannot control the base rate.
+
+Most of the risks discussed in this chapter have both elements (Table 1). As a broad rule, specific risks are managed mainly through due diligence, contracts and diversification. Systematic risks cannot be diversified away, so they are managed mainly through the timing of commitment, by transferring or sharing them with tenants, investors, lenders and partners, and through the price paid for land.
+
+## 3 Risk in the development process
+
+Risk changes in character as a project moves forward. Early on, the development organisation typically knows little about the likely outcome but has wide room for manoeuvre. The development organisation can often renegotiate, redesign or walk away at relatively modest cost. As the project proceeds, knowledge usually increases but flexibility decreases. Once land is bought and construction contracts are signed, most costs are typically sunk and the scope to respond is likely to be narrow. Much risk management is therefore about the timing of commitment and how long the development organisation can keep its options open before it has to commit capital.
+
+Table 1 groups the main types of development risk. Following section 2.3, it separates the systematic element of each risk from its specific element; most risks have both.
+
+**\
+
+**Table 1. Main types of development risk and their systematic and specific elements**
+
+  ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Type of risk**             **What can go wrong**                                                                           **Systematic element**                                        **Specific element**
+  ---------------------------- ----------------------------------------------------------------------------------------------- ------------------------------------------------------------- ---------------------------------------------------------------
+  Land and site                Overpaying for land; title, access or ransom strips; contamination or poor ground               Land prices rising at the top of the cycle                    Site condition, legal constraints, assembly problems
+
+  Planning                     Refusal, delay, a smaller or different consent, higher contributions or onerous conditions      Changes in national policy                                    Local politics, officer capacity, objections, judicial review
+
+  Construction                 Cost overruns, delay, defects, contractor insolvency                                            Inflation in materials and labour costs                       Technical problems, design changes, disputes
+
+  Finance                      Higher interest rates; loss of access to construction or refinancing                            Interest rates and credit conditions                          Lender relationships; covenant breaches
+
+  Market: letting and sales    Slower sales or lettings, lower rents or prices, longer voids                                   The property cycle and the wider economy                      Location, design and specification of the scheme
+
+  Investment and exit          Weaker investor demand; higher yields on sale                                                   Capital markets and investor sentiment                        Tenant covenant, lease terms, asset quality
+
+  Partners and relationships   A partner, funder or contractor fails or behaves opportunistically                              Correlated failures in a downturn                             The capability and incentives of particular parties
+
+  Political and regulatory     New taxes, levies, regulations or liabilities change costs, values or timing after commitment   National changes to tax, building regulations and liability   Regulatory approvals for a particular scheme; local politics
+  ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Several of these risks are linked. Delay is probably the clearest example. A slow planning decision on discharge of pre-commencement conditions or a construction hold-up usually adds interest costs, can push completion into a different stage of the cycle and may change both rents and yields. Time is therefore a risk in its own right, not just a cause of other risks.
+
+The relative importance of these risks varies by sector.
+
+-   **Commercial development.** Fisher and Robson (2006) surveyed 63 UK office development organisations about the risks they perceived at the feasibility stage. Letting and rental risk stood out. Once a scheme is let on satisfactory terms, many other risks may be resolved.
+
+-   **Residential development.** Here, as earlier chapters showed, land and planning tend to be more salient. Sales are typically spread over a long build-out, so sales rates and prices are likely to carry much of the market risk.
+
+-   **Investment risk.** This is likely to be higher for a developer who must sell the completed scheme than for an investor-developer who can hold it until conditions improve.
+
+The classification also varies by author. Thilini and Wickramaarachchi (2019) group commercial development risks into financial, land cost, construction, timing, sales and rental, and socio-economic risks. Lourgand and Murdy (2002) focus on construction, market and interest rate risk in apartment development. The labels differ, but the underlying list tends to be similar.
+
+## 4 Identifying risk
+
+The conventional sequence of risk management runs from identification to assessment, then monitoring and control, and finally response (Fisher and Robson, 2006). Identification comes first because a risk that has not been recognised cannot be priced or managed.
+
+In practice, development organisations identify risk in several ways.
+
+-   **Site appraisal and due diligence.** This typically covers title, ground conditions, contamination, access, services, planning history and policy.
+
+-   **Market research.** This typically covers demand, competing supply, achievable rents and prices, and likely buyers or tenants.
+
+-   **Professional advice.** Planning consultants, cost consultants, lawyers and agents can each bring knowledge of particular risks.
+
+-   **Experience and local knowledge.** Many development organisations concentrate on familiar places and sectors because their accumulated knowledge reduces what they do not know.
+
+-   **Structured techniques.** These include checklists, workshops, SWOT analysis and risk registers.
+
+A risk register is probably the most common formal tool. Typically, each risk is listed, given a likelihood and an impact, and assigned an owner and a response (RICS, 2015). Likelihood and impact are often multiplied to give a score, or placed in a simple grid (Table 2).
+
+**Table 2. A simple risk matrix**
+
+  -------------------------------------------------------------------------
+                          **Minor consequences**   **Major consequences**
+  ----------------------- ------------------------ ------------------------
+  Low probability         Low risk                 Moderate risk
+
+  High probability        Moderate risk            High risk
+  -------------------------------------------------------------------------
+
+Registers are useful for making risks visible and allocating responsibility. In practice, they are probably best regarded as qualitative, although they may appear precise. The probabilities (of risky events) and estimated impacts are usually subjective judgements rather than estimates from data. Multiplying likelihood by impact can also skew the ranking towards high-impact events.
+
+## 5 Measuring and analysing risk
+
+The development appraisal, or financial model, is central to almost every perspective on risk in this chapter.
+
+-   Risks that have been identified enter the model as inputs and assumptions.
+
+-   They are measured by testing those inputs through sensitivity, scenario or simulation analysis.
+
+-   They are priced in one of two broad ways. The first is by adjusting the cash flows, for example through a contingency or cautious inputs. Alternatively, or in addition, the second is by adjusting the required return, through the target profit or discount rate (section 6.5).
+
+-   Options and timing (sections 6.3 and 11) show up when cash flows fall.
+
+-   Transfers of risk show up as changes to the cash flows, such as a fixed construction price or a discounted forward sale.
+
+-   Governance decisions (section 7.4) are typically taken on the model\'s output.
+
+It follows that risk analysis is likely to be most useful when it concentrates on the few variables that typically drive most of the outcome:
+
+-   **Revenue:** sales values or rents, sales rates and exit yields.
+
+-   **Timing:** the planning period, construction programme, and letting or sales period.
+
+-   **Cost:** land, construction and finance.
+
+Small changes in these are likely to matter far more than refinements to minor cost lines.
+
+### 5.1 The sensitivity of appraisal outputs
+
+A development appraisal estimates profit and return, or the residual land value, as the difference between two large numbers: gross development value and total development cost. Because the result is often a small difference between large figures, it is likely to be highly geared to the inputs.
+
+Take a scheme with a value of 100 and costs of 80, giving a profit of 20. A 10% fall in value cuts profit by half, to 10. A 10% fall in value combined with a 5% rise in costs leaves a profit of 6, less than a third of the original. The same gearing applies to residual land values, which may help to explain why land prices can be volatile. Leverage typically magnifies the effect again on the developer\'s own equity.
+
+This is why risk analysis in development may be centred on the appraisal. The main techniques differ in how much they ask of the analyst and how much they reveal.
+
+### 5.2 Sensitivity analysis
+
+Sensitivity, or \'what-if\', analysis measures how a change in one or two inputs, such as sales prices, build costs, yield or the length of the development period, changes the output. It is probably the most widely used technique.
+
+Its strengths are practical.
+
+-   It is relatively simple to perform and depends on few additional assumptions.
+
+-   Its outputs are usually easy to understand and communicate.
+
+-   It quantifies how much the outcome changes when an input moves. The relative importance of inputs is often obvious from the size of the cost and revenue items, so this is the main benefit.
+
+-   It can identify break-even points, such as the fall in sales prices that would wipe out the profit.
+
+Its limitations are well known, although some criticisms carry more weight than others.
+
+-   It offers no decision rule for choosing between competing projects.
+
+-   It treats every outcome as implicitly equally likely and says nothing about probability.
+
+-   Usually only one or two variables can be varied at a time. Linked variables, such as fees expressed as a percentage of value, move together, which can complicate interpretation.
+
+-   It ignores correlation between variables, although tables that vary two inputs at once imply some combinations.
+
+-   The ranges tested are sometimes called arbitrary. In fact, they can be set to reflect the user\'s own expectations.
+
+-   Results are given only for the points tested, although values in between can be estimated by interpolation.
+
+### 5.3 Scenario analysis
+
+Scenario analysis builds internally consistent stories about the future and tests the appraisal against each one. A downside scenario for a residential scheme might combine lower prices, slower sales, higher build costs and a construction delay, because these tend to occur together in a downturn. Scenarios can capture correlation in a way that single-variable sensitivity analysis cannot. They are, however, only as good as the judgement used to build them, and they still say little about probability.
+
+### 5.4 Probabilistic analysis and simulation
+
+Monte Carlo simulation replaces point estimates with probability distributions for the main inputs. Each input needs a mean, a measure of dispersion and a distribution shape, together with any correlations between inputs. The model then calculates thousands of possible outcomes. The result is a distribution of profit or cost, from which the analyst can read statements such as \"a 90% probability that costs will not exceed £x\" (RICS, 2015, 13), and it can show which risks drive the outcome.
+
+Simulation has been available for decades and can be added to a spreadsheet, yet it does not seem to have been widely adopted in real estate development (Loizou and French, 2012; Gleißner and Wiegelmann, 2012). The main weakness is likely to be the inputs. For a unique project there is rarely the data to estimate distributions robustly, so the apparent precision of the output may be spurious. This is Kay and King\'s (2020) warning in practical form in that a probabilistic model can disguise radical uncertainty rather than measure it.
+
+Other approaches, such as the analytic network process, combine expert judgements on many interrelated risks into a structured score (Chen and Khumpaisal, 2009; Thilini and Wickramaarachchi, 2019). They may be more systematic than a register, but they still rest on subjective weights.
+
+### 5.5 Model risk
+
+Because so much depends on the appraisal, the appraisal model itself is a source of risk. This is a form of the operational risk discussed in section 7.4. It may take several forms.
+
+-   **Technical errors.** These include broken formulas or links, cash flows placed in the wrong period, and mistakes in calculating interest or fees. Studies of business spreadsheets more generally suggest that such errors are common (Panko, 1998).
+
+-   **Poor inputs.** Examples are out-of-date or unrepresentative comparables, optimistic sales rates or programmes, and the omission of costs such as abnormal site works.
+
+-   **Misuse.** A model may be worked backwards to justify a price that has already been decided, which links to the optimism bias discussed in section 7.4.
+
+Common safeguards include standard templates, independent review of models before key commitments, version control, and simple cross-checks against a back-of-the-envelope residual. None of these removes the deeper problem that the inputs are forecasts. They may, however, reduce the chance that a decision is driven by a spreadsheet error rather than a judgement.
+
+### 5.6 The limits of techniques
+
+None of these techniques removes risk. At best, they help a developer understand how exposed a project is, which variables matter most and how far things can go wrong before the scheme fails. That understanding then feeds into two decisions: what return to require (section 6) and how to manage the exposure (section 7).
+
+## 6 Pricing risk
+
+### 6.1 The required risk-adjusted return
+
+Risk that cannot be avoided or transferred usually has to be paid for. In finance, the required return on an investment is often expressed as the return on a risk-free asset plus a premium for the risk carried. Development broadly follows the same logic, but usually expresses it in its own conventions.
+
+The most familiar is the developer\'s profit. In a simple residual appraisal, it is usually treated as a cost based on a target percentage profit margin on cost or on gross development value. It can be seen as the developer\'s reward for taking on the risk of the project. So, the target margin is likely to vary with the risk of the scheme. It tends to be higher for speculative than for pre-let or pre-sold schemes, for longer and more complex projects, for less proven locations and uses, and when market conditions are uncertain. In England, planning guidance on viability suggests that a return of 15--20% of gross development value may be considered suitable for plan-making, while acknowledging that different figures may be justified by the type, scale and risk of a scheme (MHCLG, 2019).
+
+Other conventions express the same idea:
+
+-   a **target internal rate of return** or hurdle rate on equity, which is common among institutional and private equity investors;
+
+-   a **margin between the development yield** (rent on completion divided by total cost) and the investment yield at which the completed scheme could be sold.
+
+Whatever the measure, the principle is that a riskier project should need a higher expected return to proceed.
+
+### 6.2 Risk and the price of land
+
+Because the land price is the residual, much of the price of risk is likely to be passed back to the landowner at the land acquisition stage. A buyer who sees more risk in a site, whether in planning, ground conditions or the market, is likely to deduct more for it and offer less. This also links to the land market chapter. In a competitive bidding process, the developer that underestimates the risk will tend to win the site and may then pay too much. Over-bidding for land can itself be one of the main risks in development, especially late in the cycle.
+
+### 6.3 Development as a sequence of options
+
+Standard appraisals tend to treat a project as a single now-or-never investment decision. A more useful way to understand development may be as a sequence of options. At each stage, the developer typically holds the right, but not the obligation, to go further: to buy the land, to apply for permission, to start construction, or to build the next phase. Real options theory treats undeveloped land as an option on future development and shows that uncertainty can make waiting valuable (Titman, 1985).
+
+Seen this way, much initial development activity can involve spending relatively small sums to preserve the right to make larger commitments later. In effect, the developer is buying information before committing capital. A site investigation, a pre-application meeting or a planning application may each resolve some uncertainty before the next decision, which is typically larger and less reversible.
+
+Several of the instruments discussed in this chapter can be read as ways of delaying irreversible decisions until uncertainty has reduced.
+
+-   **Land options and conditional contracts** secure a site without committing the full price until planning permission is granted.
+
+-   **Promotion agreements** allow the landowner to transfer the costs and risks associated with planning promotion.
+
+-   **Phasing** keeps later phases as options, which can be built, delayed or redesigned in the light of how earlier phases sell.
+
+-   **Pre-lets and pre-sales** allow the developer to secure buyers and prices before committing to construction.
+
+This framing may help to explain why development organisations often defer construction when markets are volatile, and why these instruments are so widely used (section 7). It also suggests that the value of a site may depend not only on what can be built there now but on the flexibility it offers.
+
+Options are not free, however. Option premiums, promotion costs and holding costs are the price of waiting, and delay may mean missing a market window.
+
+Irreversibility is also a matter of degree. Even a project usually thought of as irreversible can sometimes be paused or 'mothballed', which keeps open an option that a standard appraisal ignores. On large office schemes, for example, a developer may complete demolition, enabling works, basements and foundations, taking the site 'to grade', and then wait until its reading of the cycle improves before committing to the superstructure, where most of the cost lies. By then much of the planning and ground risk has been resolved, but the developer has not yet committed to delivering space into an uncertain market. Large London office developers, Landsec among them, have used this approach. Landsec put its 20 Fenchurch Street tower on hold in December 2008, after the collapse of Lehman Brothers, and restarted construction in 2010, once its view of the market had improved and it had brought in a joint venture partner (Phillips, 2017).
+
+Mothballing has its own costs. Holding costs and interest continue, contracts may have to be renegotiated, consents may lapse, and a stalled site can damage the developer's reputation and the surrounding area. It is likely to be most feasible for well-capitalised developers that own the site outright and are not under pressure from lenders, such as the investment companies discussed in section 7.3.
+
+### 6.4 Heterogeneity 
+
+The price of risk is unlikely to be the same for every firm. A developer's capacity to absorb risk is likely to depend on its size, balance sheet, diversification and expertise (Sikich, 2017). Because diversification allows a large firm to accept a lower premium for site-specific risk (section 2.3), risk capacity can act as a barrier to entry, as the chapter on the structure of the development sector noted. Conversely, firms with specialist knowledge of particular risks, such as land promoters with planning expertise, may be able to earn above-normal returns by taking on risks that others overprice.
+
+### 6.5 The difficulty of quantifying risk
+
+Pricing risk robustly depends on quantifying it, and in development that is likely to be difficult.
+
+-   Schemes are typically unique.
+
+-   There are usually few comparable past projects.
+
+-   Data on how often and by how much schemes overrun are limited.
+
+-   Many of the probabilities involved are subjective judgements.
+
+As a result, the \'price\' of risk in an appraisal may owe as much to a blend of qualitative judgement as to measurement. A target profit of a given percentage, or a contingency of a given percentage of build costs, can persist across very different schemes and stages of the cycle. Whether it reflects the risks actually carried is hard to judge.
+
+A related problem is the risk of double counting. In a single development appraisal, the same risk could be allowed for in several places at once.
+
+-   **Cautious inputs**, such as lower sales values, higher build costs or longer sales periods than the central estimate;
+
+-   **A contingency allowance**, a cost line for unforeseen costs, usually expressed as a percentage of build costs;
+
+-   **A longer programme**, which adds finance costs;
+
+-   **A higher target profit margin** or hurdle rate.
+
+Each adjustment may be defensible on its own. Taken together, however, they may overstate the risk. A developer that counts the same risk twice or more is likely to underbid for land and may turn down viable schemes. In planning viability assessments, double or triple counting could understate what a scheme can afford to contribute to affordable housing and infrastructure, which is one reason these assumptions are often contested.
+
+The contingency allowance is fairly distinctive to development appraisal. In standard investment appraisal, risk is usually reflected mainly in the discount rate or yield rather than in a separate cost line. Finance theory suggests a useful distinction between two kinds of adjustment:
+
+-   **Adjusting the expected cash flows.** A contingency arguably belongs here. Cost overruns are much more common than underruns, so the expected cost of a scheme is likely to be higher than the most likely estimate, and the contingency makes up the difference.
+
+-   **Adjusting the required return.** The target profit or discount rate then compensates for the remaining uncertainty around that expected outcome.
+
+Problems may arise when a contingency is set high enough to cover the downside rather than the expected overrun, and the target return is then also raised for the same risk.
+
+## 7 Managing risk
+
+### 7.1 Four responses
+
+The standard classification has four responses to an identified risk (Fisher and Robson, 2006; RICS, 2015).
+
+-   **Avoidance.** Where the risk is unacceptable, the developer may redesign the scheme, choose a different site or abandon the project.
+
+-   **Reduction.** The developer tries to lower the probability or impact of the risk, for example through further site investigation, market research, a contingency fund or diversification across uses or sites.
+
+-   **Transfer.** The developer may shift the risk to another party through contracts, insurance, limited liability or hedging. In principle a risk should sit with the party best able to manage or bear it.
+
+-   **Retention.** The developer accepts the risk. Some risk is almost always retained, because profit is largely the reward for bearing it.
+
+A fifth response, **sharing**, sits between transfer and retention. Joint ventures and partnerships typically divide both the risks and the returns.
+
+Two general points apply. First, transferring risk is rarely free. A contractor quoting a fixed price is likely to include a premium for the risk it takes on, and a forward-funding investor usually buys at a discount. The developer typically exchanges risk for a lower expected return. Second, transferred risk does not necessarily disappear. If the party that accepted it fails, as a contractor may in a downturn, the risk can come back.
+
+### 7.2 Common instruments
+
+Table 3 links the main instruments to the risks they address.
+
+**Table 3. Common risk management instruments**
+
+  ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Instrument**                                  **Main risk addressed**             **How it works**
+  ----------------------------------------------- ----------------------------------- ----------------------------------------------------------------------------------------------------------------------
+  Option or conditional contract on land          Planning, land price                The developer secures the right to buy, often only if permission is granted, without committing the full price
+
+  Promotion agreement                             Planning                            A land promoter funds the planning process in return for a share of the sale proceeds
+
+  Fixed-price building contract                   Construction cost and time          The contractor usually bears much of the risk of cost overruns in return for a higher price
+
+  Partnering or joint venture with a contractor   Construction                        The contractor becomes part of the team, which can align incentives over a longer term
+
+  Pre-let                                         Letting, rent, investment           A tenant commits before construction, often triggering the building contract; the tenant gains influence over design
+
+  Forward funding                                 Finance, investment, exit           An investor buys the land and funds construction, paying the developer a profit on completion or letting
+
+  Forward sale                                    Exit, investment                    An investor agrees to buy the completed scheme, usually at a discount
+
+  Off-plan sales and reservations                 Residential sales                   Buyers commit before completion, often with deposits
+
+  Interest rate cap or swap                       Finance                             Limits the developer\'s exposure to a rise in rates
+
+  Phasing                                         Market, finance                     Smaller tranches limit exposure and allow the developer to adjust to market conditions
+
+  Mixed use                                       Market                              Spreads exposure across more than one occupier market
+
+  Insurance and warranties                        Specific physical and legal risks   Transfers defined risks to insurers or other parties
+  ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Phasing merits particular mention. The longer a project takes, the more uncertain demand becomes. Phasing can smooth what would otherwise be a volatile, lumpy cash flow and can reduce financing costs, because earlier phases generate income sooner. It may also preserve the option to change course. However, it is not viable for all schemes. For instance, a single office tower cannot easily be phased.
+
+Other risk management is less formal. Development organisations may reduce risk by working in familiar places and sectors, by engaging with communities early, and by building trusted relationships with landowners, agents, funders, contractors and planners. As the chapter on developers showed, these relationships can reduce risk without legal costs and can provide information that helps to avoid it.
+
+### 7.3 Organisational responses
+
+Risk is managed through the structure of firms as well as through contracts. The chapter on the structure of the development sector showed that firms specialise in specific stages of the development process. This vertical disintegration can partly be seen as a way of avoiding risk. A firm can enter and exit at different points and carry only the risks it understands best.
+
+Typically, there are two main exit points. One is when planning permission has been obtained. Land promoters invest in specialist legal, planning and technical work and then sell a consented site to a housebuilder. The other is on completion, when a developer sells to an investor or occupier. The various types of developer described in the chapter on developers, such as fee developers, specialist developers and investor-developers, can be read in part as different bundles of retained risk.
+
+It is possible that the different types of development organisation exist partly because each specialises in a different set of risks.
+
+-   **Land promoters** specialise in planning risk.
+
+-   **Master developers** on large sites take on infrastructure, place-making and long-term planning risk, and typically sell serviced parcels to housebuilders.
+
+-   **Specialist developers** take on construction and letting risk, then exit on completion.
+
+-   **Fee developers** sell their expertise while largely avoiding capital risk.
+
+-   **Investor-developers** bear long-term investment risk.
+
+Each developer type may be able to price and manage its particular risks better than a generalist. Each may also be prepared to pay others to take the risks it is less well placed to bear.
+
+Many development firms also do other things. Several of the largest commercial development organisations are investment companies, such as REITs and the London estates, for which development is one activity among several (section 12.2). Their recurring rental income, typically lower gearing and ability to hold completed buildings are likely to give them strong risk absorption capacity. They may be able to wait out a weak letting or investment market rather than being forced to sell. On the other hand, their shareholders and lenders may limit how much development risk they take on, as British Land\'s cap on speculative exposure illustrates.
+
+Firms also use special purpose vehicles and limited liability to ring-fence the risks of individual projects, and larger firms rely on the diversification described in section 2.3.
+
+### 7.4 Governance and operational risk
+
+Most of the risks in this chapter come from outside the firm. Some come from inside it, such as poor decisions that might not have been taken if governance had been stronger. This is close to what banking regulators call operational risk, \"the risk of loss resulting from inadequate or failed internal processes, people and systems or from external events\" (Basel Committee on Banking Supervision, 2004). In development, its most important form is likely to be a poor investment decision, such as overpaying for land or pressing on with a scheme that should have been stopped.
+
+Such decisions may stem from several sources:
+
+-   optimism bias in appraisals, which can be easy to influence (section 5.5);
+
+-   reluctance to abandon a scheme once money has been spent on it (sunk cost fallacy);
+
+-   incentives that reward volume rather than risk-adjusted returns;
+
+-   a dominant founder who can override challenge.
+
+Corporate governance is the main way in which firms try to control these risks. They typically use staged approvals at key commitments, investment committees with independent challenge, post-completion reviews, and explicit limits on gearing or exposure to speculative development. Lenders\' covenants and investors\' mandates add an external layer. Strong corporate governance procedures do not remove risk, but they may reduce the chance that a firm takes on risk it has not understood.
+
+## 8 Three core risks: revenue, construction and financing
+
+Development risks are commonly grouped into three broad categories: cost, revenue and financing risk. These categories capture the main ways in which uncertainty affects development outcomes. However, they are not the underlying sources of risk. Both market-wide factors, such as recessions, inflation and interest-rate changes, and project-specific factors, such as site conditions, planning disputes or contractor failure, may affect more than one category simultaneously. For example, a planning delay may increase costs, defer revenues and expose a project to less favourable market conditions.
+
+### 8.1 Revenue risk
+
+For most schemes, the largest single risk is likely to be that revenues fall short of expectations because market values fall. In a scheme of private apartments for sale, for example, this could mean lower sales prices, slower sales or both. Because the appraisal is geared (section 5.1), even a modest fall in values is likely to have a large effect on profit.
+
+The causes can be systematic, such as a rise in interest rates, a recession or a shock such as a pandemic. They can also be specific to the project: a local supply shock, such as several competing schemes launching nearby; a local demand shock, such as the loss of a major employer; or poor operational practice, such as poor design, an inappropriate unit mix or weak marketing.
+
+The specific causes can be reduced by careful market research and by testing the design, unit mix and specification against local demand. The systematic causes usually have to be transferred, shared or priced instead through pre-sales or pre-lets, phasing the release of units, bulk or forward sales to an investor, equity partners or a higher target profit. In the short term, delaying the start of construction may be the most effective response (section 6.3).
+
+For commercial development, following Fisher and Robson (2006), revenue risk may usefully be broken into three parts.
+
+-   **Letting risk.** Whether, and how quickly, the space is let, and with what incentives.
+
+-   **Rental risk.** The level of rent achieved compared with the appraisal.
+
+-   **Yield or investment risk.** The yield at which investors will buy the completed, let building.
+
+The value of a let building is broadly its rent capitalised at a yield, so small changes in either can have large effects. A rise in the exit yield from 5% to 5.5%, for example, reduces value by about 9% even if rents are unchanged.
+
+The three parts tend to have different drivers and different remedies. Letting and rental risk are likely to reflect occupier markets and the quality of the scheme, and pre-lets can reduce them. Yield risk is closely linked to interest rates and capital markets, so it is largely systematic. It may be transferred through a forward sale or forward funding, or avoided in the short term by holding the building rather than selling it.
+
+### 8.2 Construction risk
+
+Construction risk is the risk that the scheme costs more, or takes longer, than planned, or is built to a lower standard. Table 4 expands the construction row of Table 1.
+
+**Table 4. Systematic and specific sources of construction risk**
+
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Source**                          **Examples**
+  ----------------------------------- -----------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Systematic or market                Labour cost inflation; materials cost inflation; adverse weather; shortages of labour or materials in a busy market
+
+  Specific or unsystematic            Poor ground conditions; remediation of contamination; unexpected archaeology; design changes; technical problems; disputes; contractor or subcontractor failure
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+The systematic causes tend to coincide with the cycle. Build costs often rise fastest when the market is strongest, so schemes started near the peak can face cost inflation and then weaker sales. Contractor failure, although specific to a project, is also more likely in a downturn, when contractors working on thin margins come under pressure.
+
+The impacts are likely to be mainly higher costs and delay. Both usually feed through to the financial performance of the project. Cost overruns reduce profit directly. Delay typically adds finance costs and pushes revenues later, so it is likely to reduce the internal rate of return even where the final profit is similar.
+
+The range of causes is matched by a range of mitigation measures, several of which are standard practice.
+
+-   **Due diligence on contractors and the site.** This typically means checking financial strength, track record, capacity and supply chain before appointment. It also covers the site itself. Contractor obligations are often backed by performance bonds, parent company guarantees and retentions, a proportion of each payment held back until defects are put right.
+
+-   **Fixed-price contracts.** These can transfer much of the cost risk to the contractor, which is likely to price it in. Design-and-build contracts may also pass design-development risk to the contractor. Some risks, such as ground conditions or later changes requested by the client, may remain with the development organisation.
+
+-   **Penalties and incentives.** Liquidated damages can compensate the development organisation for late completion, and bonuses can reward on-time or early delivery.
+
+-   **Site investigation.** Ground, contamination and archaeological surveys before purchase or contract can reduce the scope for unpleasant surprises. Where problems are found, they can be reflected in the land price or the contract.
+
+-   **Insurance.** This may cover some construction risks, such as damage from adverse weather events, accidents and fire.
+
+-   **Contingency allowances.** Appraisals usually include a contingency (section 6.5), which tends to be increased where risk or uncertainty is thought to be abnormally high, as with refurbishment of older buildings, complex sites or novel construction methods.
+
+**Geotechnical risk on brownfield sites.** On brownfield land, especially where previous uses were industrial, geotechnical and contamination problems can be among the main risks of the whole scheme. Unanticipated problems are likely to have the cost and delay effects just described. Mitigation is likely to be difficult. Once the site has been bought, the risk can rarely be avoided or transferred. Thorough due diligence before purchase, including site investigation and research into previous uses, is an important part of risk management. A larger contingency is usually the main defence.
+
+### 8.3 Financing risk
+
+Conventionally, financing risk has meant the risk that interest rates rise during the project. Development loans are usually short-term and at variable rates, with interest rolled up until the scheme is sold or refinanced. A rise in rates is therefore likely to feed straight into total development cost. The effect compounds with time, so a delay on site or a slow sales period is likely to make the scheme more exposed to it.
+
+The standard mitigation measures are:
+
+-   **A fixed-rate loan**, which can remove exposure to rate rises, usually at the cost of a higher initial rate and charges if the loan is repaid early;
+
+-   **An interest rate cap**, which sets a ceiling on the rate the development organisation pays in return for an upfront premium, while leaving the development organisation the benefit if rates fall;
+
+-   **Other hedging**, such as an interest rate swap, which converts a variable-rate loan into an effective fixed rate.
+
+Financing risk goes wider than interest rates. Credit may become unavailable or more expensive. The development organisation may be unable to refinance the construction loan or secure take-out finance at completion. Falling values may breach loan-to-value covenants. These risks are typically systematic in that they tend to arrive together in a downturn, just as sales slow and values fall.
+
+**Leverage and risk.** There is usually a positive relationship between leverage and risk. Debt magnifies the returns on the developer\'s equity in both directions. When the project does well, a small equity stake can earn a high return. When it does badly, losses fall first on the equity, and a modest fall in value can wipe it out entirely. A development appraisal run with different levels of debt is likely to show this clearly. The more highly geared the scheme, the wider the range of possible returns on equity.
+
+**Lending as risk transfer.** Less obviously, a loan can be seen as a way of transferring risk to the bank. Once the developer\'s equity has been lost, further losses are likely to fall on the lender. This is most explicit with non-recourse loans, where the lender can claim only against the project and not against the development organisation\'s other assets. In effect, the development organisation may hold an option to walk away. Lenders are aware of this and typically protect themselves through lower loan-to-cost ratios, higher margins, covenants, pre-sale or pre-let conditions, and guarantees, such as guarantees to cover cost overruns or complete the scheme. Those protections can pull some of the risk back to the development organisation.
+
+**Equity partners.** Bringing in an equity investor, through a joint venture, a co-investment or a forward-funding arrangement, can also transfer or share risk. The partner puts capital at risk in return for a share of the profit, often through a structure that gives the development organisation a larger share if the scheme performs well. This may lay off part of the downside, at the cost of part of the upside.
+
+**Broader mitigation.** Because financing problems usually arise when the market turns, the measures used against systematic revenue risk (section 8.1), such as pre-sales, pre-lets, conservative phasing and co-investment, also protect against financing risk. Fixed-price construction contracts help by making cost and programme more certain. Two further measures are specific to finance: keeping leverage moderate, and holding cash or committed facilities in reserve. In the short term, deferring the start of construction keeps capital uncommitted until conditions become clearer (section 6.3).
+
+## 9 Political and regulatory risk
+
+Political risk is the risk that government action changes a project\'s costs, values or timing after the development organisation has committed to it. It is largely systematic, because a new tax, levy or regulation usually applies to all projects of a given type. Development can take years and commitments are hard to reverse, so a scheme that was viable when the land was bought can become unviable before it is finished.
+
+### 9.1 From tax changes to building safety
+
+Until recently, political risk for residential development organisations arguably meant mostly changes to tax and to the planning system. Stamp duty land tax is a good example. Two surcharges were introduced. One was on purchases of additional homes in 2016, and one on buyers not resident in the UK in 2021. Both are likely to have reduced demand from investors, who had been important buyers of new-build apartments, especially in London.
+
+The Grenfell Tower fire in June 2017 appears to have changed the scale of political risk. The political response has reshaped the regulation of residential development, particularly of taller buildings. It has also added new costs.
+
+-   A ban on combustible materials in the external walls of taller residential buildings in 2018.
+
+-   The Building Safety Act 2022. This created a Building Safety Regulator and a \'gateway\' approval regime for higher-risk buildings: broadly, residential buildings of at least 18 metres or seven storeys.
+
+-   A requirement for second staircases in taller residential buildings, which required some schemes already in the pipeline to be redesigned.
+
+-   The Residential Property Developer Tax, a 4% tax on large residential development organisations\' profits above an annual allowance. It was introduced in 2022 to help pay for the removal of unsafe cladding.
+
+-   The Building Safety Levy, a charge per square metre on new residential buildings in England from October 2026. It varies by local authority, with a discount for previously developed land and exemptions for social housing.
+
+```{=html}
+<!-- -->
+```
+-   In London, changes to design requirements in the 2021 London Plan, such as the requirement to avoid single aspect dwellings, effectively reduced potential density on some sites.
+
+The gateway regime for approval by the Building Safety Regulator shows how regulation can create a new source of delay. Gateway 2 approval is needed before construction starts and has a statutory period of 12 weeks. In 2025, however, many applications took far longer, and some projects fell 12 to 18 months behind schedule (Browne Jacobson, 2026). Performance has since improved. For a time, regulatory delay was arguably one of the main risks for high-rise residential schemes, and it was likely to feed straight through into finance costs and returns. Whilst there are other factors, these changes contributed to a collapse in housing starts in London in 2025.
+
+### 9.2 Post-completion risk
+
+Post-completion risk used to mean, mainly, the risk of liability for defects. Exposure was usually limited by the defects period in the building contract, warranties such as NHBC cover, and a six-year limitation period for claims under the Defective Premises Act 1972. The Building Safety Act changed this:
+
+-   It extended the limitation period for claims under the Defective Premises Act to 15 years for future work and to 30 years, retrospectively, for past work.
+
+-   It allows the courts to make remediation contribution orders and building liability orders against development organisations and their associated companies. These can reach past the special purpose vehicles that development organisations used to ring-fence the risks of individual projects (section 7.3).
+
+-   Under the Responsible Actors Scheme, development organisations that do not commit to fixing unsafe buildings they developed can be blocked from obtaining planning permission and building control approval.
+
+Risk that development organisations believed had largely ended when a scheme was sold has come back, in some cases decades later. The large housebuilders have set aside substantial sums for remediation.
+
+### 9.3 Managing political risk
+
+Political risk is likely to be hard to manage. Because it is largely systematic, it can rarely be insured, transferred or diversified away. Development organisations may respond in several ways.
+
+-   They monitor the policy pipeline and allow for proposed changes in appraisals.
+
+-   They hold larger contingencies.
+
+-   They prefer shorter commitment periods and more flexible schemes.
+
+-   They negotiate contract terms that allocate the cost of changes in law.
+
+-   They lobby, individually and through trade bodies.
+
+Over time, much of the cost of new taxes and regulations is likely to be passed back to landowners through lower land prices. Where land was bought before a change, however, the development organisation usually bears it.
+
+## 10 Planning risk
+
+In England, developers, land promoters and planning consultants use \'planning risk\' to describe the uncertainty that a discretionary planning system creates for a project\'s costs and revenues. They usually mean uncertainty about whether and when consent will be granted, what will be permitted, what contributions and conditions will be required, and how much obtaining consent will cost. Local factors add to it, such as the status of the local plan, the capacity of planning officers and local politics. Strictly, most of this is uncertainty rather than risk.
+
+### 10.1 How planning risk falls away
+
+For a large greenfield residential site, planning risk typically falls away in stages such as
+
+-   allocation in the local plan;
+
+-   outline permission;
+
+-   approval of reserved matters;
+
+-   discharge of conditions and section 106 obligations.
+
+Outline permission is usually the watershed. Much of the planning risk falls away, land value is likely to rise substantially, and it typically triggers a land promoter to sell to a housebuilder. Some planning risk remains until detailed consent is obtained, conditions are discharged, and the period for judicial review has passed.
+
+### 10.2 Market and policy responses
+
+Real estate markets have responded by specialising in planning risk and trading it.
+
+-   Land promoters specialise in carrying planning risk and typically exit once permission is obtained.
+
+-   Option and promotion agreements make the sale of land conditional on permission. The promoter or option holder usually pays the planning costs, and the landowner usually avoids a loss if permission is refused.
+
+-   Sites with planning risk typically sell at a discount. Some large development organisations prefer them, because there may be fewer competitors and they can absorb a refusal.
+
+-   Planning overage rights have turned planning risk into a tradeable product.
+
+Because planning risk is largely specific to each site, these responses are likely to favour large firms that can diversify it across many sites (section 2.3). Smaller builders are likely to reach their limit sooner, which may be part of the explanation for the concentration discussed in the chapter on the structure of the development sector.
+
+### 10.3 Risk to whom?
+
+The planning system can itself be seen as an institution for identifying, managing and distributing the risks that development creates for the environment, infrastructure, neighbours and heritage (Webster, 1998). In economic terms, much of what planning does is to manage the risks of negative externalities and the associated costs that development may impose on third parties, and that a development organisation would otherwise have little reason to take into account.
+
+The debate about \'planning risk\', however, has largely been about something different. It concerns the risks that the planning process creates for developers and landowners themselves: risks internal to the project, borne as costs, delays and uncertain returns. These internal risks can be seen, in part, as the mirror image of the external risks the system is trying to manage. Reducing one is likely to increase the other.
+
+This produces a paradox. The dominant policy discourse treats planning uncertainty as a cost to development organisations. Yet promoters and large housebuilders may profit from taking it on and resolving it. \'Simplifying\' the system may therefore redistribute risks and returns rather than remove them.
+
+## 11 Risk over time
+
+Most of this chapter has dealt with risk category by category. Development risk, however, is dynamic. As a project moves from site acquisition to disposal, some risks are resolved, others emerge, and the balance of risk shifts between the parties involved. Understanding these changing exposures may often be more important than understanding individual risk categories in isolation.
+
+### 11.1 How exposures change through a project
+
+Table 5 sketches how risks typically change at each stage of a speculative scheme. The detail is likely to vary considerably between sectors, sites and deal structures.
+
+**Table 5. How risk exposures typically change through a speculative scheme**
+
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Stage**                              **Risks largely resolved**                                                           **Risks that emerge or peak**                                     **Who typically bears them**
+  -------------------------------------- ------------------------------------------------------------------------------------ ----------------------------------------------------------------- -------------------------------------------------------------------------------
+  Site identification and option         Few; the main aim is to obtain information cheaply                                   Planning; site condition; title and access                        Promoter or option holder (promotion costs); landowner (land value)
+
+  Planning                               The principle and broad scale of development                                         Contributions and conditions; delay; judicial review              Promoter or developer; landowner through the price
+
+  Land purchase                          The cost of land                                                                     Market risk on the residual; site condition, now sunk             Developer and its equity; lender if land is debt-financed
+
+  Funding, procurement and pre-letting   Much of the build cost (if fixed price); finance terms; sometimes letting and exit   Counterparty risk (contractor, tenant, funder); interest rates    Shared with contractor, lender, tenant and forward purchaser
+
+  Construction                           Ground conditions and design, progressively                                          Cost and time overruns; contractor failure; regulatory sign-off   Contractor for agreed risks; developer for the rest; lender as drawdowns rise
+
+  Letting and sales                      Rents and sales prices achieved                                                      Voids and incentives; sales rate; exit yield                      Developer; investor-developers may choose to hold
+
+  Disposal and after completion          Most development risk passes to the buyer                                            Defects; building safety and other latent liabilities             Purchaser or investor; developer for latent liabilities
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+### 11.2 Patterns, and the risk of execution
+
+Three patterns seem to stand out:
+
+-   **Exposure rises as flexibility falls.** Capital at risk usually rises sharply at land purchase and through construction, while the scope to change course shrinks (section 3), unless the scheme can be paused (section 6.3). The point of maximum exposure is often around practical completion of a 'bullet' scheme. By then almost all costs are sunk, but revenues may not yet be secured. This is one reason why the options framing in section 6.3 matters. It is about keeping exposure low until uncertainty has been reduced.
+
+-   **Risk moves between actors at identifiable points.** Over a typical project, risk may pass from landowner to promoter, from promoter to developer, and then be shared with contractors, lenders, tenants and investors before passing to the eventual buyer. Contracts such as options, promotion agreements, fixed-price building contracts, pre-lets and forward funding are the hinge points at which it moves (section 7.2).
+
+-   **Risks are transformed as well as resolved.** A fixed-price contract may convert construction cost risk into the risk that the contractor fails. A pre-let converts letting risk into the risk that the tenant defaults. A forward sale converts yield risk into the risk that the purchaser cannot complete. The same risk category can therefore mean something quite different at different stages.
+
+A related risk is execution risk: the risk that a transaction fails to complete or completes late or on worse terms than expected. Many of the hinge points above depend on a deal actually closing. Examples include:
+
+-   a land purchase that falls through because its conditions are not satisfied;
+
+-   a lender withdrawing or changing terms before financial close;
+
+-   a prospective tenant failing to sign a pre-let;
+
+-   off-plan buyers failing to complete when values fall or mortgage offers expire;
+
+-   a forward purchaser being unable to raise the funds to complete.
+
+Execution risk is likely to be highest when markets are turning. That is when counterparties may have both the incentive and, sometimes, the contractual scope to withdraw. It may be reduced through deposits, clear long-stop dates in conditional contracts, counterparties with strong covenants, and repeat relationships with parties that have a reputation for completing. It is rarely eliminated.
+
+### 11.3 Timing and the cycle
+
+As discussed in the chapter on building cycles and alluded to here, timing also matters in relation to the market. Development typically takes several years, so a scheme committed near the peak of the cycle may well be completed into a downturn. Its point of maximum exposure could then coincide with falling values, tighter credit and weaker occupier demand. Many of the largest losses in development are likely to arise from this mismatch between when commitments are made and when revenues arrive, rather than from any single risk category.
+
+In practice, this suggests that risk assessment is likely to be most useful when it is repeated at each stage, for example at the staged approvals described in section 7.4. Each review would ask not only which risks remain, but who now bears them and how the project\'s exposure is changing.
+
+## 12 Risk in practice: evidence from annual reports
+
+Listed development organisations and real estate companies are required to describe their principal risks in their annual reports. Under the UK Corporate Governance Code, boards are expected to carry out a robust assessment of the company\'s emerging and principal risks and explain how they are being managed or mitigated (FRC, 2024). These disclosures are publicly available and can provide some insights. They should, however, be read with some caution. They are written for investors and regulators, can be partly defensive or boilerplate, and may not reveal how firms actually practise risk management internally.
+
+### 12.1 Housebuilders
+
+Table 6 summarises the principal risks disclosed by five of the largest housebuilders in their most recent reports.
+
+**Table 6. Principal risks disclosed by five large housebuilders**
+
+  ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Company (year)**        **Number of principal risks**   **Core business and market risks**                                                                                                                                       **Corporate and operational risks**                                                                                                        **Building safety a separate risk?**
+  ------------------------- ------------------------------- ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ ------------------------------------------------------------------------------------------------------------------------------------------ ----------------------------------------
+  Taylor Wimpey (FY2025)    9                               Government policies, regulations and planning; mortgage availability and housing demand; materials and subcontractors; land availability                                 Employees; quality and reputation; health, safety and environment; climate change; IT environment and security                             No
+
+  Berkeley (FY2026)         12                              Economic outlook; political outlook; regulation; land availability and planning; sales demand and mortgage availability; liquidity and financing; materials and labour   Talented people; sustainability and climate change; health and safety; product quality and reputation; cyber, data and security            No
+
+  Barratt Redrow (FY2025)   10                              Political and economic environment; land and planning; government regulation; supply chain resilience                                                                    Construction quality and innovation; safety, health and environment; employees; cybersecurity; Redrow integration                          Yes (high-rise and complex structures)
+
+  Persimmon (FY2025)        12                              UK economic and market conditions; government policy and political risk; land and planning; supply chain; finance and liquidity                                          Climate change; health, safety and environment; skilled workforce and succession; business resilience; reputation; regulatory compliance   Yes
+
+  Vistry (FY2025)           12                              Economic and sales environment; liquidity and funding; land and planning; supply chain; partner and customer relationships; project delivery and contractual exposure    Cyber and technology; people and talent; safety, health and environment; corporate regulatory compliance; sustainability                   Yes
+  ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Sources: Taylor Wimpey (2026); Berkeley Group (2026); Barratt Redrow (2026); Persimmon (2026); Vistry Group (2026). The split between the two middle columns is ours, not the companies\'.
+
+Several points stand out:
+
+-   **Commonality.** The economy and housing demand, land and planning, regulation, and the cost and availability of materials and labour appear in almost every list. Mortgage availability is typically named explicitly or folded into the economic risk.
+
+-   **Corporate risks sit alongside common risks.** People, health and safety, cyber security and climate change appear in every list. Taylor Wimpey\'s report, for example, gives similar weight to the risk that a decline in the economy \"could result in tightened mortgage availability and challenge mortgage affordability for our customers\" and to the risk of \"a cyber attack leading to the corruption, loss or theft of data\" (Taylor Wimpey, 2026).
+
+-   **Different business models highlight some different risks.** Berkeley lists liquidity and financing as a principal risk and describes its approach as \"prioritising financial strength above annual profit targets\". It argues that by investing in land \"at the right point in the cycle\" it is \"not under pressure to buy new land when it would be wrong for the long-term returns\" (Berkeley Group, 2026). Vistry, with its partnerships model, lists partner and customer relationships and project delivery and contractual exposure (Vistry Group, 2026). Barratt Redrow lists the integration of Redrow, a risk arising from a merger.
+
+-   **Building safety.** Three of the five treat building safety or legacy buildings as a principal risk in its own right; the others deal with it under regulation or quality. All five carry substantial provisions for remediation, illustrating the post-completion risk discussed in section 9.2.
+
+-   **Political risk.** Berkeley\'s report argues that \"it is counter-productive that further taxes and tariffs, such as the Building Safety Levy, are due to be introduced into this environment\" (Berkeley Group, 2026).
+
+### 12.2 REITs and real estate companies
+
+For the large REITs, development is usually a relatively small part of the business, but it is typically treated as a distinct principal risk:
+
+-   **Landsec** names development as one of nine principal risks: \"We may be unable to generate expected returns as a result of changes in the occupier market for a given asset during the course of the development, or cost or time overruns on the scheme.\" With most committed costs fixed and no new commitments planned, it reduced its appetite for development risk to \"cautious/minimalist\". It reported that its \"overall risk profile saw a reduction over the year, principally due to a reduction in development risk\" (Landsec, 2026).
+
+-   **British Land** divides its principal risks into external risks, shaped mainly by markets, and internal risks, linked to how it manages the business. Development is classed as internal. It \"offers opportunity for outperformance but carries elevated risks, including leasing exposure, construction cost and timing pressures, contractor performance, planning decisions, and changes in occupier or investment demand.\" The company sets an internal limit on speculative development exposure of 12.5% (British Land, 2026).
+
+-   **Derwent London** treats \"reduced development returns\" as an operational risk. Its causes include construction costs, labour shortages, yield movements, contractor default and delays, adverse letting conditions and, notably, Building Safety Regulator sign-off (Derwent London, 2026).
+
+For these companies, development appears to be treated as a discretionary activity that can be scaled up or down around a core investment portfolio. Risk appetite is expressed through explicit limits on exposure, an example of the governance controls discussed in section 7.4.
+
+The disclosures may illustrate a tension. The risks that are likely to cause the largest losses in development are usually the core, largely systematic ones: the economy, mortgage availability, interest rates, build costs and regulation. Yet these sit in the same lists, and often with similar prominence, as corporate risks such as cyber security, loss of key staff and succession, which are common to most large firms.
+
+## 13 Key points
+
+-   Development is typically saturated with risk because it usually involves large, leveraged, irreversible commitments to unique assets whose value may be realised years later.
+
+-   Risk (measurable) and uncertainty (unmeasurable) are distinct in theory, but in practice \'risk\' covers both. Much of what development organisations face is likely to be uncertainty.
+
+-   Systematic risks, such as 'the cycle', interest rates and capital markets, cannot be diversified away and tend to cause the largest losses. Revenue risk from changing market conditions is usually the most significant single risk, followed by construction cost risk. Specific risks can be reduced by diversification, which is likely to favour large firms.
+
+-   Development organisations usually gain knowledge as a project proceeds but lose flexibility. Managing the timing of commitment is likely to be central to managing risk, and even apparently irreversible projects can sometimes be mothballed, for example by building to grade and waiting for the market to improve. Risk is dynamic: as a project proceeds, some risks are resolved, others emerge, and the balance of risk shifts between landowners, promoters, developers, contractors, lenders, occupiers and investors.
+
+-   The appraisal is central to identifying, measuring and pricing risk. Analysis is likely to be most useful when it focuses on the key revenue, timing and cost variables, and the model itself can be a source of risk. Appraisals tend to be highly geared to their inputs. Sensitivity, scenario and simulation analysis help to show exposure, but none removes risk, and probabilistic tools can give a false sense of precision.
+
+-   Risk is typically priced through the developer\'s profit, hurdle rates and, perhaps above all, the price paid for land. Robust pricing is likely to be difficult because risk is hard to quantify, and risk may be double or triple counted when it is reflected in cautious inputs, contingencies and a higher target return at the same time.
+
+-   Risks can be avoided, reduced, transferred, shared or retained. Transfer usually has a price and transferred risk can return if a counterparty fails. Leverage increases risk, but lenders and equity partners also take some of it on.
+
+-   Development organisations can employ a range of risk mitigation techniques including pre-letting, pre-sales, fixed-price construction contracts, joint ventures, phased development, insurance and diversification. These mechanisms do not eliminate risk but redistribute it, reduce uncertainty or limit exposure.
+
+-   Firms also manage risk through specialisation, entering and exiting the process at different points. Annual reports suggest that firms typically disclose corporate risks, such as cyber security and key staff, alongside the core market risks that are likely to matter most.
+
+-   Political risk appears to have grown since Grenfell, through new taxes, levies, regulations and retrospective liabilities. Planning risk is largely uncertainty. Markets have commodified it through promotion and option agreements, it tends to favour larger firms, and reducing it for developers may shift risk onto others.
+
+## References
+
+Barratt Redrow (2026) *Interim Results for the Half Year Ended 31 December 2025*, principal risks (unchanged from *Annual Report and Accounts 2025*). Available at: https://data.fca.org.uk/artefacts/NSM/RNS/87fe0810-9487-4135-bd36-d2b16017e855.html
+
+Basel Committee on Banking Supervision (2004) *International Convergence of Capital Measurement and Capital Standards: A Revised Framework*. Basel: Bank for International Settlements.
+
+Berkeley Group (2026) *Final Results for the Year Ended 30 April 2026*. Available at: https://www.investegate.co.uk/announcement/rns/berkeley-group-holdings-the\-\--bkg/final-results/9633027
+
+British Land (2026) *Full Year Results 2026*. Available at: https://www.britishland.com/media/5vqpkh3q/fy26-press-release-vfinal.pdf
+
+Browne Jacobson (2026) England: Gateway regime delays and solutions. *2026 Horizon Scanning in Construction*. Available at: https://www.brownejacobson.com/insights/2026-horizon-scanning-in-construction/england-gateway-regime-delays-and-solutions
+
+Building Safety Act 2022. London: The Stationery Office.
+
+Byrne, P. (1996) *Risk, Uncertainty and Decision-Making in Property Development*, 2nd edn. London: E & FN Spon.
+
+Chen, Z. and Khumpaisal, S. (2009) An analytic network process for risks assessment in commercial real estate development. *Journal of Property Investment & Finance*, 27(3), 238--258.
+
+Derwent London (2026) *Annual Results 2025 Announcement*. Available at: https://www.derwentlondon.com/uploads/downloads/News/2026-02-26-Derwent-London-Results-2025-Announcement.pdf
+
+Fisher, P. and Robson, S. (2006) The perception and management of risk in UK office property development. *Journal of Property Research*, 23(2), 135--161.
+
+FRC (Financial Reporting Council) (2024) *UK Corporate Governance Code*. London: FRC.
+
+Gleißner, W. and Wiegelmann, T. (2012) Quantitative methods for risk management in the real estate development industry. *Journal of Property Investment & Finance*, 30(6).
+
+Jasanoff, S. (1999) The songlines of risk. *Environmental Values*, 8(2), 135--152.
+
+Kay, J. and King, M. (2020) *Radical Uncertainty: Decision-Making for an Unknowable Future*. London: The Bridge Street Press.
+
+Keynes, J.M. (1937) The general theory of employment. In *The Collected Writings of John Maynard Keynes*, Vol. 14. Cambridge: Macmillan and Cambridge University Press for the Royal Economic Society, 109--123.
+
+Knight, F.H. (1921) *Risk, Uncertainty and Profit*. Boston: Houghton Mifflin.
+
+Landsec (2026) *Results for the Year Ended 31 March 2026*. Available at: https://content.landsec.com/media/w4xfozna/results-for-the-year-ended-31-march-2026-announcement.pdf
+
+Loizou, P. and French, N. (2012) Risk and uncertainty in development: a critical evaluation of using the Monte Carlo simulation method as a decision tool in real estate development projects. *Journal of Property Investment & Finance*, 30(2), 198--210.
+
+Lourgand, M.A. and Murdy, B.T. (2002) Managing risk in apartment development. *Briefings in Real Estate Finance*, 2(3), 203--209.
+
+McAllister, P. and Shepherd, E. (n.d.) Risk on or risk off? The paradoxes of planning risk in the development process. Working paper, Real Estate and Planning, University of Reading.
+
+MHCLG (Ministry of Housing, Communities and Local Government) (2019) *Planning Practice Guidance: Viability*. London: MHCLG.
+
+O\'Malley, P. (2004) *Risk, Uncertainty and Government*. London: Glasshouse Press.
+
+Panko, R.R. (1998) What we know about spreadsheet errors. *Journal of End User Computing*, 10(2), 15--21.
+
+Persimmon (2026) *Managing Risk* and *Annual Report 2025*. Available at: https://www.persimmonhomes.com/corporate/investors/investment-case/managing-risk/
+
+Phillips, M. (2017) The Walkie Talkie seems like a sure thing now, but it almost didn't happen. *Bisnow*, 31 July. Available at: https://www.bisnow.com/news/london/office/the-walkie-talkie-seems-like-a-sure-thing-now-but-it-almost-didnt-happen-77129
+
+RICS (Royal Institution of Chartered Surveyors) (2015) *Management of Risk*, 1st edn. RICS professional guidance. London: RICS.
+
+Sikich, G. (2017) Rethinking risk and uncertainty. *Continuity Central*. Available at: http://www.continuitycentral.com/feature1296.html
+
+Taylor Wimpey (2026) *Full Year Results 2025*. Available at: https://www.investegate.co.uk/announcement/rns/taylor-wimpey\--tw./taylor-wimpey-plc-full-year-results/9459165
+
+Thilini, M. and Wickramaarachchi, N.C. (2019) Risk assessment in commercial real estate development: an application of analytic network process. *Journal of Property Investment & Finance*, 37(5), 427--444.
+
+Titman, S. (1985) Urban land prices under uncertainty. *American Economic Review*, 75(3), 505--514.
+
+Vistry Group (2026) *Half Year Results 2026*, principal risks (not materially changed from *Annual Report and Accounts 2025*). Available at: https://www.vistry.co.uk/\~/media/Files/V/vistry-group-v1/results-and-presentations/2026/vistry-group-plc-half-year-results-2026.pdf
+
+Webster, C. (1998) Public choice, Pigouvian and Coasian planning theory. *Urban Studies*, 35(1), 53--75.

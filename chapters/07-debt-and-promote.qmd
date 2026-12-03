@@ -1,0 +1,647 @@
+# Modelling Debt and Promote Structures in Development Appraisal
+
+::: {.content-visible when-format="html"}
+![](../images/ch7/cover.png){.chapter-cover fig-alt="Cover page for Modelling Debt and Promote Structures in Development Appraisal"}
+:::
+
+## 1. Introduction
+
+In some development appraisal methods, finance is treated as a single notional cost, as if the developer borrowed everything at one rate. In practice, schemes are usually funded by layers of capital, each with its own terms and each repaid in a set order. This chapter shows how those layers can be built into an appraisal, starting with a senior loan, adding mezzanine debt, and then bringing in an equity investor whose returns are shared with the developer through a promote structure.
+
+The chapter on real estate development appraisal explained the main appraisal methods. Two of them, the simple residual and the cash flow with a profit margin and finance, typically assume that the whole cost of the scheme is borrowed at a single rate. That assumption is convenient, but it is likely to be rare in practice, and it means that the development organisation's own return on the money it actually commits cannot be measured. The chapter on real estate development finance describes a capital stack consisting of senior debt, mezzanine debt and equity, with equity often raised partly from co-investors. This chapter brings the two sources of finance (debt and equity) together and shows how a funding structure is modelled. Many contemporary development firms contribute only a small proportion of the total capital required for a project, with the rest provided by lenders and outside investors. Understanding how the resulting returns are shared is therefore central to understanding modern development business models.
+
+The central idea is the flow to equity. A project produces a net cash flow with costs going out and revenues coming in. Each provider of capital puts money in and takes money out according to the terms it has agreed. Typically, lenders take priority and are repaid first, with interest. Whatever remains belongs to the equity. If there is more than one equity provider, that residual after lenders have been repaid is then divided between the equity providers, and the division need not be in proportion to what each has invested.
+
+The chapter uses a single, highly simplified example throughout, so that the effect of each step can be traced. Fees, legal costs, taxes and transaction costs are left out to keep the arithmetic visible. The methods are nonetheless the ones used in practice, and more detail can be added without changing the logic.
+
+## Core content
+
+Having read this chapter, you should have a better understanding of:
+
+-   how to move from a project cash flow to the cash flow to the developer\'s equity;
+
+-   how a senior loan with rolled-up interest is modelled period by period, and how it changes profit, the equity multiple and the IRR;
+
+-   why leverage tends to magnify the effect of a change in costs or revenues on the return to equity;
+
+-   how mezzanine debt is added to the model and how its priority behind senior debt affects the risk it bears;
+
+-   what a promote structure is, and why developers and investors use one;
+
+-   how the terms of a promote structure can be turned into a cash flow model, by treating each hurdle rate as if it were the interest rate on a notional loan;
+
+-   how a promote changes the scale and the riskiness of the developer\'s return compared with the investor\'s.
+
+## 2. The example project
+
+The scheme used to illustrate the techniques applied is deliberately simplified:
+
+-   the development period is six quarters;
+
+-   the land costs £10 million, paid at the start (quarter 0);
+
+-   other development costs are £6 million, spread evenly at £1 million per quarter over quarters 1 to 6;
+
+-   revenues of £20 million are received in four equal instalments of £5 million in quarters 3 to 6, so sales begin while construction is still under way.
+
+Suppose first that the developer funds the scheme entirely from its own resources.
+
+*Table 1. Project cash flow with no debt*
+
+  --------------------------------------------------------------------------------------------------------------------------------------------------
+  **Quarter**             **0**              **1**             **2**             **3**            **4**            **5**            **6**
+  ----------------------- ------------------ ----------------- ----------------- ---------------- ---------------- ---------------- ----------------
+  **Land**                −£10,000,000       --                --                --               --               --               --
+
+  **Development costs**   --                 −£1,000,000       −£1,000,000       −£1,000,000      −£1,000,000      −£1,000,000      −£1,000,000
+
+  **Revenues**            --                 --                --                £5,000,000       £5,000,000       £5,000,000       £5,000,000
+
+  **Net cash flow**       **−£10,000,000**   **−£1,000,000**   **−£1,000,000**   **£4,000,000**   **£4,000,000**   **£4,000,000**   **£4,000,000**
+  --------------------------------------------------------------------------------------------------------------------------------------------------
+
+The main measures of performance follow directly from the cash flow.
+
+-   Profit is revenue less costs: £20 million in total revenues less £16 million in total costs = £4 million.
+
+-   The developer\'s equity investment is the total of the negative net cash flows: £10 million at the start and £1 million in each of quarters 1 and 2, or £12 million. From quarter 3 onwards, sales receipts more than cover costs, so no further equity is needed. The peak funding requirement is therefore £12 million, not the £16 million total cost.
+
+-   The equity multiple is the cash received divided by the cash invested: £16 million ÷ £12 million = 1.33.
+
+-   Gross development value (GDV) is £20 million and gross development cost (GDC) is £16 million, so profit is 20% of GDV and 25% of cost.
+
+-   The IRR is 7.06% per quarter. Because the cash flow is quarterly, the IRR is a quarterly rate. The equivalent annual rate is (1.0706)⁴ − 1, or about 31.4% per annum.
+
+As we have seen earlier, converting between quarterly and annual rates comes up repeatedly. A quarterly rate r is equivalent to an annual rate of (1 + r)⁴ − 1, and an annual rate R is equivalent to a quarterly rate of (1 + R)^0.25^ − 1. Multiplying or dividing by four is a common error, and the difference becomes large at the high rates of return that leveraged development can produce.
+
+## 3. Introducing a senior loan
+
+### 3.1 A loan without interest
+
+Suppose now that a senior lender agrees to lend £8 million, half of the £16 million total cost. The loan funds £6 million of the land price at the start and the £1 million of development costs in each of quarters 1 and 2. The developer puts in the remaining £4 million of the land price. In the terminology of the chapter on real estate development finance, this is an \'equity first\' structure: the developer\'s money goes in at the start and is at risk before the lender\'s.
+
+The loan is repaid from sales receipts as they arrive. Every pound of net cash flow goes to the lender until the loan is cleared, a convention usually known as a cash sweep. Only then does the developer receive anything. To isolate the effect of borrowing, interest is ignored for the moment.
+
+In this and the later cash flow tables, loan balances, and interest or returns that are rolled up rather than paid, are shown in grey, because they are not cash flows. The cash flows to equity are shown in bold.
+
+*Table 2. Senior loan of £8 million, ignoring interest*
+
+  ------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Quarter**                 **0**              **1**             **2**             **3**            **4**            **5**            **6**
+  --------------------------- ------------------ ----------------- ----------------- ---------------- ---------------- ---------------- ----------------
+  **Project net cash flow**   **−£10,000,000**   **−£1,000,000**   **−£1,000,000**   **£4,000,000**   **£4,000,000**   **£4,000,000**   **£4,000,000**
+
+                                                                                                                                        
+
+  **Loan drawdown**           £6,000,000         £1,000,000        £1,000,000        --               --               --               --
+
+  **Loan repayment**          --                 --                --                −£4,000,000      −£4,000,000      --               --
+
+  Closing balance\*           £6,000,000         £7,000,000        £8,000,000        £4,000,000       --               --               --
+
+                                                                                                                                        
+
+  **Equity cash flow**        **−£4,000,000**    **--**            **--**            **--**           **--**           **£4,000,000**   **£4,000,000**
+  ------------------------------------------------------------------------------------------------------------------------------------------------------
+
+\* Perhaps repetitively...The loan balance is faded because it is not an actual cash flow.
+
+The developer now invests £4 million instead of £12 million. Its profit is unchanged at £4 million, because the loan costs nothing, but the profit is earned on a third of the capital compared to the unlevered scenario. The equity multiple rises from 1.33 to 2.00, and the IRR rises from 7.06% to 13.47% per quarter. The price is a delay. The developer receives nothing until quarter 5, because the first £8 million of net receipts goes to repaying the loan.
+
+### 3.2 Adding interest
+
+Loans are normally not free and typically borrowers pay interest and fees. We'll ignore fees and suppose the senior loan carries interest of 2.5% per quarter, about 10.4% per annum. The scheme produces no surplus cash until quarter 3, so, as is usual in development lending, interest is not paid as it accrues. It is added to the loan balance, or \'rolled up\', and itself earns interest for the lender or costs interest to the borrower. In each quarter the model:
+
+-   takes the balance at the start of the quarter;
+
+-   charges interest at 2.5% on that balance;
+
+-   adds any new drawdown;
+
+-   deducts any repayment from the net cash flow available;
+
+-   carries the resulting balance into the next quarter.
+
+*Table 3. Senior loan of £8 million with interest at 2.5% per quarter*
+
+  ---------------------------------------------------------------------------------------------------------------------------------------
+  **Quarter**                 **0**             **1**         **2**         **3**         **4**         **5**            **6**
+  --------------------------- ----------------- ------------- ------------- ------------- ------------- ---------------- ----------------
+  **Project net cash flow**   −£10,000,000      −£1,000,000   −£1,000,000   £4,000,000    £4,000,000    £4,000,000       £4,000,000
+
+                                                                                                                         
+
+  **Opening balance**         --                £6,000,000    £7,150,000    £8,328,750    £4,536,969    £650,393         --
+
+  **Loan drawdown**           £6,000,000        £1,000,000    £1,000,000    --            --            --               --
+
+  **Interest (rolled up)**    --                £150,000      £178,750      £208,219      £113,424      £16,260          --
+
+  **Loan repayment**          --                --            --            −£4,000,000   −£4,000,000   −£666,653        --
+
+  **Closing balance**         £6,000,000        £7,150,000    £8,328,750    £4,536,969    £650,393      --               --
+
+                                                                                                                         
+
+  **Equity cash flow**        **−£4,000,000**   **--**        **--**        **--**        **--**        **£3,333,347**   **£4,000,000**
+  ---------------------------------------------------------------------------------------------------------------------------------------
+
+Interest in quarter 1 is 2.5% of the £6 million drawn at the start, or £150,000. By quarter 2 the balance has grown to £7.15 million, and interest is £178,750. Because receipts are used to repay the loan as soon as they arrive, interest falls rapidly from quarter 4 onwards. In total the lender charges £666,653 of interest, so it takes £8,666,653 out of the project in return for lending £8,000,000. The loan is cleared in quarter 5, which leaves £3,333,347 for the developer in that quarter and the full £4 million in quarter 6.
+
+### 3.3 What the loan does to returns
+
+The table below compares the three cases.
+
+*Table 4. Returns to the developer\'s equity*
+
+  --------------------------------------------------------------------------------------------------------------------------
+                                            **No debt**     **Loan, no interest**   **Loan, interest at 2.5% per quarter**
+  ----------------------------------------- --------------- ----------------------- ----------------------------------------
+  **Equity invested**                       £12,000,000     £4,000,000              £4,000,000
+
+  **Profit**                                £4,000,000      £4,000,000              £3,333,347
+
+  **Equity multiple**                       1.33            2.00                    1.83
+
+  **IRR per quarter**                       7.06%           13.47%                  11.58%
+
+  **IRR per annum**                         31.4%           65.8%                   55.0%
+
+  **Profit on GDV**                         20.0%           20.0%                   16.7%
+
+  **Profit on cost (including interest)**   25.0%           25.0%                   20.0%
+  --------------------------------------------------------------------------------------------------------------------------
+
+Several points follow. They are general features of leverage, not peculiarities of this example.
+
+-   Compared with an unlevered project, leverage can increase the IRR. Here it rises from 7.06% to 11.58% per quarter, even after interest.
+
+-   The gearing effect is likely to be positive only if the cost of finance is below the unlevered IRR. The loan costs 2.5% per quarter and the project earns 7.06% per quarter, so the developer gains from every pound borrowed.
+
+-   The larger the gap between the cost of finance and the unlevered IRR, and the larger the proportion of the project cost that is borrowed, the larger the gearing effect is likely to be.
+
+-   Leverage reduces cash profit. Interest, and in practice fees, are costs, so profit falls from £4 million to £3,333,347 because of the interest of £666,653.
+
+-   Profit on GDV and profit on cost also fall, from 20% to 16.7% and from 25% to 20%, because profit has fallen while the other costs and revenues are unchanged. These profit margins tend to become less relevant when assessing levered performance, because they do not reflect how much of the developer\'s own capital is committed.
+
+-   Leverage can also increase the equity multiple, here from 1.33 to 1.83. Whether it does depends again on the relationship between the cost of finance and the unlevered return.
+
+## 4. Leverage following a negative or positive shock
+
+### 4.1 A negative shock
+
+Leverage magnifies returns in both directions. Suppose that, after the land has been bought, non-land costs turn out to be 10% higher than expected (£1.1 million per quarter) and revenues 16% lower (£4.2 million per quarter). Without debt, the developer now invests £12.2 million and receives £12.4 million. Profit falls from £4 million to £200,000, the equity multiple from 1.33 to 1.02, and the IRR from 7.06% to 0.39% per quarter. The scheme still just breaks even.
+
+Now suppose the same scheme was funded with the senior loan, and that the drawdown arrangements are unchanged: the lender still advances £6 million at the start and £1 million in each of quarters 1 and 2. The developer has to fund the extra £100,000 of cost in each of those quarters itself.
+
+*Table 5. Negative shock: non-land costs 10% higher, revenues 16% lower, senior loan at 2.5% per quarter*
+
+  ------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Quarter**                 **0**              **1**             **2**             **3**            **4**            **5**            **6**
+  --------------------------- ------------------ ----------------- ----------------- ---------------- ---------------- ---------------- ----------------
+  **Land**                    −£10,000,000       --                --                --               --               --               --
+
+  **Development costs**       --                 −£1,100,000       −£1,100,000       −£1,100,000      −£1,100,000      −£1,100,000      −£1,100,000
+
+  **Revenues**                --                 --                --                £4,200,000       £4,200,000       £4,200,000       £4,200,000
+
+  **Project net cash flow**   **−£10,000,000**   **−£1,100,000**   **−£1,100,000**   **£3,100,000**   **£3,100,000**   **£3,100,000**   **£3,100,000**
+
+                                                                                                                                        
+
+  **Opening balance**         --                 £6,000,000        £7,150,000        £8,328,750       £5,436,969       £2,472,893       --
+
+  **Loan drawdown**           £6,000,000         £1,000,000        £1,000,000        --               --               --               --
+
+  **Interest (rolled up)**    --                 £150,000          £178,750          £208,219         £135,924         £61,822          --
+
+  **Loan repayment**          --                 --                --                −£3,100,000      −£3,100,000      −£2,534,715      --
+
+  **Closing balance**         £6,000,000         £7,150,000        £8,328,750        £5,436,969       £2,472,893       --               --
+
+                                                                                                                                        
+
+  **Equity cash flow**        **−£4,000,000**    **−£100,000**     **−£100,000**     **--**           **--**           **£565,285**     **£3,100,000**
+  ------------------------------------------------------------------------------------------------------------------------------------------------------
+
+The developer invests £4.2 million and gets back £3,665,285, a loss of £534,715. The IRR falls from 11.58% to −2.33% per quarter, about −9.0% per annum, and the equity multiple is 0.87. Two things have happened. The lender\'s claim is fixed, so the whole of the shortfall in revenue falls on the developer\'s equity. And because receipts are smaller, the loan is repaid more slowly, so interest rises from £666,653 to £734,715. The scheme as a whole still makes a small surplus before finance, but the interest exceeds it, and a marginal profit becomes a loss for the developer.
+
+### 4.2 A positive shock
+
+The effect is symmetrical. Suppose non-land costs are 10% lower (£900,000 per quarter) and revenues 16% higher (£5.8 million per quarter). With the lender still advancing £8 million in total, it now lends £6.2 million at the start and £900,000 in each of quarters 1 and 2, and the developer\'s equity falls to £3.8 million.
+
+*Table 6. Positive shock: non-land costs 10% lower, revenues 16% higher, senior loan at 2.5% per quarter*
+
+  --------------------------------------------------------------------------------------------------------------------------------------------------
+  **Quarter**                 **0**              **1**           **2**           **3**            **4**            **5**            **6**
+  --------------------------- ------------------ --------------- --------------- ---------------- ---------------- ---------------- ----------------
+  **Land**                    −£10,000,000       --              --              --               --               --               --
+
+  **Development costs**       --                 −£900,000       −£900,000       −£900,000        −£900,000        −£900,000        −£900,000
+
+  **Revenues**                --                 --              --              £5,800,000       £5,800,000       £5,800,000       £5,800,000
+
+  **Project net cash flow**   **−£10,000,000**   **−£900,000**   **−£900,000**   **£4,900,000**   **£4,900,000**   **£4,900,000**   **£4,900,000**
+
+                                                                                                                                    
+
+  **Opening balance**         --                 £6,200,000      £7,255,000      £8,336,375       £3,644,784       --               --
+
+  **Loan drawdown**           £6,200,000         £900,000        £900,000        --               --               --               --
+
+  **Interest (rolled up)**    --                 £155,000        £181,375        £208,409         £91,120          --               --
+
+  **Loan repayment**          --                 --              --              −£4,900,000      −£3,735,904      --               --
+
+  **Closing balance**         £6,200,000         £7,255,000      £8,336,375      £3,644,784       --               --               --
+
+                                                                                                                                    
+
+  **Equity cash flow**        **−£3,800,000**    **--**          **--**          **--**           **£1,164,096**   **£4,900,000**   **£4,900,000**
+  --------------------------------------------------------------------------------------------------------------------------------------------------
+
+The developer\'s profit rises to £7,164,096 on £3.8 million invested. The IRR is 22.15% per quarter, or about 122.6% per annum, compared with 61.9% per annum without debt.
+
+### 4.3 The three outcomes compared
+
+*Table 7. The leverage effect under three outcomes*
+
+  -------------------------------------------------------------------------------------------------------------------------------------------
+                                           **Equity invested**   **Profit**   **Equity multiple**   **IRR per quarter**   **IRR per annum**
+  ---------------------------------------- --------------------- ------------ --------------------- --------------------- -------------------
+  **Negative shock, no debt**              £12,200,000           £200,000     1.02                  0.39%                 1.6%
+
+  **Negative shock, with senior loan**     £4,200,000            −£534,715    0.87                  −2.33%                −9.0%
+
+  **Expected outcome, no debt**            £12,000,000           £4,000,000   1.33                  7.06%                 31.4%
+
+  **Expected outcome, with senior loan**   £4,000,000            £3,333,347   1.83                  11.58%                55.0%
+
+  **Positive shock, no debt**              £11,800,000           £7,800,000   1.66                  12.79%                61.9%
+
+  **Positive shock, with senior loan**     £3,800,000            £7,164,096   2.89                  22.15%                122.6%
+  -------------------------------------------------------------------------------------------------------------------------------------------
+
+Without debt, the IRR across the three outcomes ranges from about 1.6% to 61.9% per annum. With the senior loan it ranges from −9.0% to 122.6% per annum. The expected return is higher with debt, but so is the spread of possible outcomes. This is the trade-off between return and risk discussed in the chapter on real estate development risk, and it is one reason why lenders typically insist that the developer\'s equity goes in first. The equity is the cushion that absorbs a shock before the loan is affected.
+
+## 5. Adding mezzanine debt
+
+The developer in the example still has £4 million of its own money in the scheme. Suppose it wants to reduce this further and arranges a mezzanine loan of £3 million to fund part of the land price at the start. The mezzanine lender ranks behind the senior lender. The mezzanine lender is repaid only once the senior loan has been cleared. To reflect that greater risk, it charges 4% per quarter, about 17% per annum, against 2.5% per quarter for the senior loan.
+
+*Table 8. The capital stack in the example*
+
+  --------------------------------------------------------------------------------------------------------------------
+  **Layer**            **Amount**   **Share of £12 million**   **Cost or return**                         **Repaid**
+  -------------------- ------------ -------------------------- ------------------------------------------ ------------
+  **Senior loan**      £8,000,000   66.7%                      2.5% per quarter (about 10.4% per annum)   First
+
+  **Mezzanine loan**   £3,000,000   25.0%                      4% per quarter (about 17.0% per annum)     Second
+
+  **Equity**           £1,000,000   8.3%                       Residual                                   Last
+  --------------------------------------------------------------------------------------------------------------------
+
+The model is built in the same way as before, but with two loan accounts. The net cash flow is applied first to the senior loan. Only the cash left over after the senior lender has been repaid is applied to the mezzanine loan. Interest on the mezzanine loan is rolled up from the start and, because nothing is repaid until quarter 5, it compounds for longer than the senior interest does.
+
+*Table 9. Senior and mezzanine loans*
+
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Quarter**                                **0**              **1**             **2**             **3**            **4**            **5**            **6**
+  ------------------------------------------ ------------------ ----------------- ----------------- ---------------- ---------------- ---------------- ----------------
+  **Project net cash flow**                  **−£10,000,000**   **−£1,000,000**   **−£1,000,000**   **£4,000,000**   **£4,000,000**   **£4,000,000**   **£4,000,000**
+
+                                                                                                                                                       
+
+  **Senior loan opening balance**            --                 £6,000,000        £7,150,000        £8,328,750       £4,536,969       £650,393         --
+
+  **Senior drawdown**                        £6,000,000         £1,000,000        £1,000,000        --               --               --               --
+
+  **Senior interest at 2.5% per quarter**    --                 £150,000          £178,750          £208,219         £113,424         £16,260          --
+
+  **Senior repayment**                       --                 --                --                −£4,000,000      −£4,000,000      −£666,653        --
+
+  **Senior loan closing balance**            £6,000,000         £7,150,000        £8,328,750        £4,536,969       £650,393         --               --
+
+                                                                                                                                                       
+
+  **Cash available after senior loan**       --                 --                --                --               --               £3,333,347       £4,000,000
+
+                                                                                                                                                       
+
+  **Mezzanine opening balance**              --                 £3,000,000        £3,120,000        £3,244,800       £3,374,592       £3,509,576       £316,612
+
+  **Mezzanine drawdown**                     £3,000,000         --                --                --               --               --               --
+
+  **Mezzanine interest at 4% per quarter**   --                 £120,000          £124,800          £129,792         £134,984         £140,383         £12,664
+
+  **Mezzanine repayment**                    --                 --                --                --               --               −£3,333,347      −£329,276
+
+  **Mezzanine closing balance**              £3,000,000         £3,120,000        £3,244,800        £3,374,592       £3,509,576       £316,612         --
+
+                                                                                                                                                       
+
+  **Flow to equity**                         **−£1,000,000**    **--**            **--**            **--**           **--**           **--**           **£3,670,724**
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+The senior loan is exactly as before. Once it has been cleared in quarter 5, the remaining £3,333,347 of that quarter\'s net cash flow goes to the mezzanine lender, and the balance of £329,276 is repaid in quarter 6. The mezzanine lender receives £3,662,623 in total, of which £662,623 is interest.
+
+The developer now invests just £1 million and receives £3,670,724 in quarter 6. Its equity multiple is 3.67 and its IRR about 24.2% per quarter, or 138% per annum. With 92% of the funding borrowed, a project that earns 31.4% per annum on its own produces a return on equity more than four times as high, **[provided everything goes to plan]{.underline}**.
+
+If the negative shock in section 4.1 is applied to this structure, the outcome is very different. The developer has to find the extra £200,000 of cost, so its equity rises to £1.2 million. After the senior loan has been repaid, there is not enough cash left to clear the mezzanine loan: the mezzanine lender receives £3,665,285 against a balance due of £3,773,346, leaving it about £108,000 short, and the equity receives nothing at all. Losses work up the capital stack from the bottom. Equity absorbs them first, and once the equity has gone, the junior lender is next in line. This is why mezzanine finance is priced well above senior debt.
+
+## 6. Promote structures
+
+### 6.1 What a promote structure is
+
+Debt is not the only way of reducing the capital a developer must commit. Another is to raise equity from other investors. The developer partners with co-investors, who put money into the project in return for a share of the profits. In effect, the developer raises capital by selling an equity stake in the project, instead of, or as well as, borrowing. As the chapter on real estate development finance noted, it is usually not either/or: a scheme may be funded by senior debt, mezzanine debt, the developer\'s own equity and outside equity all at once.
+
+Where outside equity is involved, the arrangements for sharing the profit can be complex. A common form is the promote structure, sometimes called a waterfall arrangement. Its main features are:
+
+-   the investors usually provide most of the equity;
+
+-   the developer, who may also be called the sponsor, operating partner or promoter, provides the rest, which gives it a stake in any loss (\'hurt money\');
+
+-   all equity providers receive distributions in proportion to their shareholdings until they have achieved an agreed minimum return, the preferred return;
+
+-   above that level, the developer receives an extra share of the profits, the promote, which may also be called an incentive payment, carried interest or a bonus;
+
+-   the promote may rise in steps as returns pass further hurdles.
+
+The developer therefore receives money in two capacities: as a shareholder, in proportion to its stake, and as promoter, through performance-related payments. The investors receive money only as shareholders.
+
+Promote structures have their roots in private equity, and their spread in real estate is likely to reflect the growing role of private equity real estate funds and other institutional investors as providers of development capital (see the chapters on the structure of the development sector and on real estate development finance). Several reasons are usually given for paying the developer a disproportionate share:
+
+-   the developer has usually identified and secured the opportunity, often by acquiring the site or an option over it;
+
+-   the developer is responsible for operational control and for carrying out the project, as development manager, for which it typically also receives a fee;
+
+-   the investors are usually silent partners, who provide capital but do not take part in running the project;
+
+-   a share of the upside is intended to give the developer an incentive to maximise returns, and so to align its interests with those of the investors.
+
+### 6.2 The deal in the example
+
+Return to the scheme in section 5, funded by £8 million of senior debt and £3 million of mezzanine debt. That leaves £1 million of equity to find. Suppose the developer does not want to put up that much, or does not have it. Given its track record and professional networks, it has relationships with investors who are prepared to put money into its projects.
+
+As is typical, the project is held in a company formed as a special purpose vehicle (SPV). The SPV borrows the senior and mezzanine loans, and the investor and developer hold its shares. An investor puts in £900,000, 90% of the required equity, in return for 90% of the shares. The developer puts in £100,000 for the remaining 10%. The developer is thus putting £100,000 into a project with total costs of £16 million that would require £12 million of equity if it were not levered. The terms of the agreement are that:
+
+-   after the loans have been repaid, shareholders receive a preferred return of 15% per annum (IRR);
+
+-   as a performance incentive, the developer also receives 15% of any return above an IRR of 15% per annum and up to 20% per annum;
+
+-   in addition, the developer receives 25% of any surplus above an IRR of 20% per annum;
+
+-   all other funds are distributed to shareholders in proportion to their shareholdings.
+
+*Table 10. The promote structure*
+
+  -------------------------------------------------------------------------------------------------------------------------------------
+  **Tier**               **Applies to equity IRR**           **Share to shareholders (pro rata)**   **Share to developer as promote**
+  ---------------------- ----------------------------------- -------------------------------------- -----------------------------------
+  **Preferred return**   Up to 15% per annum                 100%                                   0%
+
+  **Hurdle 1**           Above 15% and up to 20% per annum   85%                                    15%
+
+  **Hurdle 2**           Above 20% per annum                 75%                                    25%
+  -------------------------------------------------------------------------------------------------------------------------------------
+
+In this example, the hurdles are measured on the IRR of the equity as a whole, meaning the combined cash flow of all the shareholders. Section 8.3 notes some common variations.
+
+## 7. Modelling the promote structure
+
+### 7.1 Hurdle rates as notional interest rates
+
+This tends to be the part of development finance that students find most challenging to grasp and to model. However, there is technically little that is different from modelling an equity first loan. For a loan, the developer draws down debt and repays principal and interest. Ignoring fees again, the interest rate is the lender\'s IRR on the transaction. For a promote structure, it can help to think of each hurdle IRR as if it were an interest rate charged on the money that the equity investors have put into the project. The calculation of the payments needed to deliver a given hurdle return is then the same as the calculation of a loan repayment.
+
+The starting point is the flow to equity from section 5: £1 million invested at the start and £3,670,724 received in quarter 6. That cash flow has an IRR of about 138% per annum. The question is how the £3,670,724 should be divided between the investor and the developer.
+
+### 7.2 The preferred return
+
+A key calculation is how much cash it takes to give the shareholders their preferred return of 15% per annum. The quarterly equivalent of 15% per annum is (1.15)^0.25^ − 1 = 3.556%. The £1 million can be treated as a notional loan that accrues \'interest\' at 3.556% per quarter.
+
+*Table 11. The preferred return treated as a notional loan at 3.556% per quarter (15% per annum)*
+
+  --------------------------------------------------------------------------------------------------------------------------
+  **Quarter**                    **0**        **1**        **2**        **3**        **4**        **5**        **6**
+  ------------------------------ ------------ ------------ ------------ ------------ ------------ ------------ -------------
+  **Opening balance**            --           £1,000,000   £1,035,558   £1,072,381   £1,110,512   £1,150,000   £1,190,892
+
+  **Equity invested**            £1,000,000   --           --           --           --           --           --
+
+  **Preferred return accrued**   --           £35,558      £36,822      £38,132      £39,488      £40,892      £42,346
+
+  **Paid to shareholders**       --           --           --           --           --           --           −£1,233,238
+
+  **Closing balance**            £1,000,000   £1,035,558   £1,072,381   £1,110,512   £1,150,000   £1,190,892   --
+  --------------------------------------------------------------------------------------------------------------------------
+
+After six quarters the notional balance is £1,233,238, which equals £1 million × (1.03556)⁶. A cash flow of −£1,000,000 in quarter 0 and +£1,233,238 in quarter 6 has an IRR of 3.556% per quarter, or 15% per annum. This first slice of the distributions goes entirely to the shareholders in proportion to their holdings: £1,109,914 (90%) to the investor and £123,324 (10%) to the developer. That leaves £2,437,486 (£3,670,724 − £1,233,238) to be shared out after the distribution of the preferred return.
+
+Because all the equity is invested at the start and all the distributions arrive at the end, the compounding formula gives the same answer as the notional loan account. The loan account is the more general method. If equity were invested in several quarters, or if distributions began before the end of the project, the account would simply add each contribution and deduct each distribution as it occurred, exactly as for the senior and mezzanine loans in section 5.
+
+### 7.3 The first hurdle
+
+The next step is the amount needed to generate an IRR of 20% per annum, which is 4.664% per quarter. The routine is the same: £1 million × (1.04664)⁶, or a notional loan at 4.664% per quarter.
+
+*Table 12. Cash needed for a 20% per annum IRR: a notional loan at 4.664% per quarter*
+
+  --------------------------------------------------------------------------------------------------------------------------------------
+  **Quarter**                                **0**        **1**        **2**        **3**        **4**        **5**        **6**
+  ------------------------------------------ ------------ ------------ ------------ ------------ ------------ ------------ -------------
+  **Opening balance**                        --           £1,000,000   £1,046,635   £1,095,445   £1,146,531   £1,200,000   £1,255,962
+
+  **Equity invested**                        £1,000,000   --           --           --           --           --           --
+
+  **Return accrued at 4.664% per quarter**   --           £46,635      £48,810      £51,086      £53,469      £55,962      £58,572
+
+  **Paid to shareholders**                   --           --           --           --           --           --           −£1,314,534
+
+  **Closing balance**                        £1,000,000   £1,046,635   £1,095,445   £1,146,531   £1,200,000   £1,255,962   --
+  --------------------------------------------------------------------------------------------------------------------------------------
+
+A cash return of £1,314,534 in quarter 6 generates an IRR of 20% per annum, compared with £1,233,238 for 15% per annum. The difference, £81,297, is the cash that corresponds to the band of returns above 15% and up to 20% per annum. Under the terms of the deal:
+
+-   the developer receives a promote of 15% of this band: 15% × £81,297 = £12,194;
+
+-   the remaining £69,102 goes to shareholders in proportion to their holdings: £62,192 (90%) to the investor and £6,910 (10%) to the developer.
+
+### 7.4 The second hurdle
+
+Everything above £1,314,534 represents returns above 20% per annum. That leaves £3,670,724 − £1,314,534 = £2,356,190. The developer\'s second promote payment is 25% of this, or £589,047. The remaining £1,767,142 goes to shareholders: £1,590,428 (90%) to the investor and £176,714 (10%) to the developer.
+
+### 7.5 The complete waterfall
+
+The table below draws the distributions together. All the payments should add up to £3,670,724, give or take a pound or two of rounding.
+
+*Table 13. How the £3,670,724 is distributed*
+
+  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Tier**                                         **Total distributed**   **Investor as 90% shareholder**   **Developer as 10% shareholder**   **Developer\'s promote**
+  ------------------------------------------------ ----------------------- --------------------------------- ---------------------------------- --------------------------
+  **Preferred return (IRR up to 15% per annum)**   £1,233,238              £1,109,914                        £123,324                           --
+
+  **Hurdle 1 (IRR 15% to 20% per annum)**          £81,297                 £62,192                           £6,910                             £12,194
+
+  **Hurdle 2 (IRR above 20% per annum)**           £2,356,190              £1,590,428                        £176,714                           £589,047
+
+  **Total**                                        **£3,670,724**          **£2,762,534**                    **£306,948**                       **£601,242**
+  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+On completion of the project, the developer therefore receives five payments: its preferred return of £123,324, its hurdle 1 dividend of £6,910, the first promote of £12,194, its hurdle 2 dividend of £176,714 and the second promote of £589,047. In total that is £908,190 on an investment of £100,000.
+
+Set out period by period, the investor\'s and developer\'s cash flows are as follows.
+
+*Table 14. Cash flows to the investor and the developer*
+
+  -----------------------------------------------------------------------------------------------------------------------------
+  **Quarter**                                   **0**             **1**    **2**    **3**    **4**    **5**    **6**
+  --------------------------------------------- ----------------- -------- -------- -------- -------- -------- ----------------
+  **Flow to equity (all shareholders)**         **−£1,000,000**   **--**   **--**   **--**   **--**   **--**   **£3,670,724**
+
+                                                                                                               
+
+  **Investor: equity invested**                 −£900,000         --       --       --       --       --       --
+
+  **Investor: distributions**                   --                --       --       --       --       --       £2,762,534
+
+  **Investor: net cash flow**                   **−£900,000**     **--**   **--**   **--**   **--**   **--**   **£2,762,534**
+
+                                                                                                               
+
+  **Developer: equity invested**                −£100,000         --       --       --       --       --       --
+
+  **Developer: distributions as shareholder**   --                --       --       --       --       --       £306,948
+
+  **Developer: promote**                        --                --       --       --       --       --       £601,242
+
+  **Developer: net cash flow**                  **−£100,000**     **--**   **--**   **--**   **--**   **--**   **£908,190**
+  -----------------------------------------------------------------------------------------------------------------------------
+
+*Table 15. Returns to each equity provider*
+
+  -----------------------------------------------------------------------------------------------------------------------------
+                                  **Invested**   **Received**   **Equity multiple**   **IRR per quarter**   **IRR per annum**
+  ------------------------------- -------------- -------------- --------------------- --------------------- -------------------
+  **All shareholders together**   £1,000,000     £3,670,724     3.67                  24.2%                 138.0%
+
+  **Investor**                    £900,000       £2,762,534     3.07                  20.6%                 111.2%
+
+  **Developer**                   £100,000       £908,190       9.08                  44.4%                 335.3%
+  -----------------------------------------------------------------------------------------------------------------------------
+
+The developer has put in £100,000 of its own money. Of the £12 million needed to fund the scheme, it has borrowed £8 million of senior debt and £3 million of mezzanine debt and raised £900,000 of equity from an investor. Its expected equity multiple is about 9.1 and its expected IRR about 335% per annum. The investor\'s expected return is also very high, at about 111% per annum, but about a third of the developer\'s.
+
+It is worth checking the full picture. The project turns £12 million of funding into £16 million of cash. The table below shows how each provider shares in that £16 million if the project performs as expected.
+
+*Table 16. Who provides the £12 million and how the £16 million is shared out*
+
+  -------------------------------------------------------------------------------------------------------------------------------
+                         **Puts in**   **Takes out**   **Gain**     **Share of the £12 million**   **Share of the £16 million**
+  ---------------------- ------------- --------------- ------------ ------------------------------ ------------------------------
+  **Senior lender**      £8,000,000    £8,666,653      £666,653     66.7%                          54.2%
+
+  **Mezzanine lender**   £3,000,000    £3,662,623      £662,623     25.0%                          22.9%
+
+  **Investor**           £900,000      £2,762,534      £1,862,534   7.5%                           17.3%
+
+  **Developer**          £100,000      £908,190        £808,190     0.8%                           5.7%
+
+  **Total**              £12,000,000   £16,000,000     £4,000,000   100.0%                         100.0%
+  -------------------------------------------------------------------------------------------------------------------------------
+
+The senior lender provides two-thirds of the funding and earns its interest, about 8% of what it lent over the life of the loan. The developer provides less than 1% of the funding and receives almost 6% of the cash the project generates, and about a fifth of the £4 million surplus.
+
+## 8. Returns and risk in promote structures
+
+### 8.1 Who gets what
+
+Some simple ratios show how differently the investor and the developer are placed.
+
+-   The investor receives £2,762,534, or 75.3% of the £3,670,724 distributed to equity. The developer receives £908,190, or 24.7%, although it owns only 10% of the shares.
+
+-   Of the investor\'s distributions, £1,109,914, or 40.2%, is preferred return, the slice that is paid first and is therefore the least risky.
+
+-   Of the developer\'s distributions, only £123,324, or 13.6%, is preferred return. Most of its return comes from the promote and from its share of the higher tiers, which are paid only if the project performs well.
+
+The developer\'s expected return is therefore not only larger but also riskier than the investor\'s. Depending on how the project performs, a smaller proportion of the developer\'s return tends to come from the relatively safe preferred return.
+
+### 8.2 Sensitivity to outcomes
+
+These returns are very sensitive to changes in development costs and revenues, because they sit at the bottom of a heavily levered capital stack. The table below re-runs the full model, with both loans and the promote, for a range of outcomes in which revenues differ from expectations while costs and loan drawdowns are unchanged.
+
+*Table 17. The waterfall when revenues differ from expectations (costs and loans unchanged)*
+
+  ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Change in revenues**   **Project IRR per annum (no debt)**   **Equity IRR per annum (all shareholders)**   **Distributed to equity**   **Investor IRR per annum**   **Developer IRR per annum**   **Promote paid**   **Developer\'s share of distributions**
+  ------------------------ ------------------------------------- --------------------------------------------- --------------------------- ---------------------------- ----------------------------- ------------------ -----------------------------------------
+  **−16%**                 6.3%                                  −54.0%                                        £311,804                    −54.0%                       −54.0%                        --                 10.0%
+
+  **−10%**                 15.7%                                 35.2%                                         £1,571,399                  30.7%                        72.2%                         £76,411            14.4%
+
+  **−5%**                  23.5%                                 90.1%                                         £2,621,062                  73.3%                        218.0%                        £338,826           21.6%
+
+  **No change**            31.4%                                 138.0%                                        £3,670,724                  111.2%                       335.3%                        £601,242           24.7%
+
+  **+5%**                  39.2%                                 186.1%                                        £4,702,295                  150.1%                       444.7%                        £863,656           26.5%
+
+  **+10%**                 47.0%                                 236.1%                                        £5,726,633                  191.4%                       551.6%                        £1,127,291         27.7%
+
+  **+16%**                 56.5%                                 294.7%                                        £6,958,433                  237.7%                       704.1%                        £1,435,378         28.6%
+  ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Three features stand out.
+
+-   When revenues are 16% lower, equity distributions fall to about £312,000, below the preferred return. No promote is paid, and the investor and developer each lose about 69% of their money in proportion to their shareholdings.
+
+-   As outcomes improve, the developer\'s share of the distributions rises, from 10% when no promote is paid to almost 29% when revenues are 16% higher. Its IRR rises much faster than the investor\'s.
+
+-   Because the hurdles are measured on the levered equity return, they can be cleared even when the project itself performs only modestly. With revenues 10% lower than expected, the project earns about 15.7% per annum before debt, but the equity earns about 35% per annum and the developer receives a promote of about £76,000.
+
+The developer\'s position therefore resembles a call option. Its downside is limited to its small equity stake, while its share of the upside grows as performance improves. This is intended to give it a strong incentive to manage the project well, but, as discussed in the chapters on real estate development risk and on booms, busts, bubbles and building cycles, it may also give it some incentive to take on more risk, for example through higher leverage, than the investor would choose. The requirement that the developer invests some of its own money alongside the investor is one way in which investors try to limit this.
+
+### 8.3 Variations in practice
+
+There are many possible variations on the terms of promote structures, and the example is deliberately basic. Some of the more common variations are:
+
+-   hurdles measured on the investor\'s own IRR instead of the IRR of all the equity. In the example, when the equity as a whole earns exactly 20% per annum, the investor earns slightly less, about 19.3% per annum, because part of the cash in the 15% to 20% band goes to the developer as promote;
+
+-   hurdles defined as equity multiples instead of IRRs, or as a combination of the two;
+
+-   a \'catch-up\', under which the developer receives a large share of the distributions immediately above the preferred return until it has received an agreed share of the total profit;
+
+-   distributions made as cash becomes available during the project, not only at the end, with a \'clawback\' if the developer turns out to have been paid too much promote;
+
+-   development management and other fees paid to the developer, and legal and other costs of setting up the SPV, which the example omits.
+
+The modelling principle does not change. Each hurdle is tracked as a notional loan account, and each tier of the distributions is allocated according to the agreed shares.
+
+## 9. Key points
+
+-   A funding structure can be modelled by starting from the project\'s net cash flow and applying it, period by period, to each provider of capital in order of priority. Whatever is left is the flow to equity.
+
+-   Introducing debt usually reduces cash profit, because interest and fees are costs, but it can raise the equity multiple and the IRR when the cost of finance is below the unlevered IRR.
+
+-   Profit margins on GDV and cost tend to become less relevant once a scheme is levered, because they ignore how much of the developer\'s own capital is committed.
+
+-   Leverage magnifies the effect of shocks in both directions. In the example, a fall in revenues and rise in costs that left the unlevered scheme just breaking even turned the levered scheme into a loss for the developer.
+
+-   Mezzanine debt ranks behind senior debt and is priced higher to reflect its greater exposure. Once the equity has been lost, losses fall next on the mezzanine lender.
+
+-   Promote structures allow a developer to raise most of the required equity from investors while receiving a disproportionate share of the profits above agreed hurdles, as a reward for sourcing and managing the project and as an incentive to maximise returns.
+
+-   A promote structure can be modelled by treating each hurdle IRR as the interest rate on a notional loan. The cash needed to reach a hurdle is the balance on that notional loan, and each band of the distributions is then shared according to the agreed terms.
+
+-   The developer\'s return under a promote is likely to be both larger and riskier than the investor\'s. A smaller share of it comes from the preferred return, and it tends to resemble an option on the project\'s performance.
+
+## References
+
+-   CrowdStreet (n.d.) Sponsor promote. CrowdStreet Resources. <https://www.crowdstreet.com/resources/investing/sponsor-promote/>
+
+-   CommercialRealEstate.loans (n.d.) Waterfall and promote structures. Commercial real estate glossary. <https://www.commercialrealestate.loans/commercial-real-estate-glossary/waterfall-and-promote-structures>
+
+-   McAllister, P. (n.d.) Development appraisal: introducing a senior loan. Lecture slides, University of Reading.
+
+-   McAllister, P. (n.d.) Development appraisal: the leverage effect following a negative shock. Lecture slides, University of Reading.
+
+-   McAllister, P. (n.d.) Real estate development appraisal: introducing promote structures. Lecture slides, University of Reading.
+
+-   McAllister, P. (n.d.) Real estate development appraisal: modelling promote structures. Lecture slides, University of Reading.

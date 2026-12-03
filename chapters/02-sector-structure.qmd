@@ -1,0 +1,389 @@
+# The Structure of the Real Estate Development Sector
+
+::: {.content-visible when-format="html"}
+![](../images/ch2/cover.png){.chapter-cover fig-alt="Cover page for The Structure of the Real Estate Development Sector"}
+:::
+
+This chapter steps back to look at the real estate development as an industry in terms of quantity, scale, scope etc. There is a great deal we still do not know about how many of the subsectors within the real estate development industry are configured. Most research on real estate development has focused on the process -- how projects happen -- or on particular firms and case studies. Much less attention has been paid to the structure of the industry: the population of firms that supply new buildings, their size, ownership, business models and geographical reach. This chapter focuses on the suppliers rather than the supply.
+
+Structure matters for several reasons. It shapes how competitive the market is and whether firms can exercise market power. It affects how quickly supply can respond when demand rises or when planning constraints are relaxed. It also shapes how shocks -- a financial crisis, an interest rate rise -- are transmitted through the industry.
+
+**Core content**
+
+By the end of this chapter, hopefully you should have a better understanding of:
+
+-   the industrial organisation concepts most useful for analysing the real estate development sector;
+
+-   why the sector is difficult to measure and generalise about;
+
+-   how the residential and office development sectors are structured, and how they differ;
+
+-   potential explanations for those differences;
+
+-   the main gaps in our knowledge of the industry.
+
+    The chapter may appear housing-heavy. This largely reflects the fact that the research literature and publicly available data are also housing-heavy.
+
+## 2. Industrial organisation concepts
+
+Industrial organisation is the branch of economics that studies how industries are structured, how firms behave and how markets perform. The classic structure--conduct--performance approach links an industry\'s structure (the number and size of firms, barriers to entry) to firms\' conduct (pricing, investment, collusion) and to performance (profits, efficiency, output). Later work stressed that the links run both ways, and that the boundaries of the firm -- what it does itself and what it buys in -- reflect the costs of organising transactions through markets rather than within firms (Coase, 1937; Williamson, 1985). The concepts below are the most useful for development.
+
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Concept**                                  **Meaning**                                                                                                                                                      **Questions for development**
+  -------------------------------------------- ---------------------------------------------------------------------------------------------------------------------------------------------------------------- ------------------------------------------------------------------------------------------
+  Market concentration                         How far output is dominated by a few firms. Measured by concentration ratios (the share of the largest 4 or 8 firms) or the Herfindahl--Hirschman Index (HHI).   Do a few firms dominate? At what scale -- national, regional, local?
+
+  Relevant market                              The market within which firms actually compete.                                                                                                                  Development markets are local and sector-specific, so national figures can mislead.
+
+  Barriers to entry                            Anything that makes it hard for new firms to enter: capital requirements, access to land, planning expertise, reputation, networks.                              How easily can new developers start up and grow?
+
+  Economies of scale and scope                 Cost advantages from producing more, or from producing several related things together.                                                                          Do larger firms build more cheaply or sell more effectively?
+
+  Vertical integration                         How far a firm carries out successive stages of production itself -- from land acquisition through construction to sale or long-term ownership.                  Which stages do developers keep in-house and which do they buy in?
+
+  Horizontal integration and diversification   Operating across several sectors, asset classes or geographies.                                                                                                  Is development a firm\'s core business or a minor stream?
+
+  Specialisation                               Focusing on a particular function, sector, product or place.                                                                                                     Do firms specialise in land promotion, fee development, particular cities or submarkets?
+
+  Market power and performance                 The ability to raise prices or restrict output without losing business; sustained abnormal profits.                                                              Do large developers earn persistently high margins? Can they influence prices?
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+In development, several features complicate the standard picture. Output is lumpy: a single large scheme can dominate a local market. Production is project-based, often carried out by temporary networks of consultants, contractors and funders. Firm boundaries are blurred by hybrid structures such as joint ventures, forward funding and development management agreements, so that one project may involve several firms, each of which could plausibly be called the developer.
+
+### 2.1 Is city building competitive?
+
+Coiacetto (2006, 2007, 2009) has been one of the few researchers to focus on how competitive the development industry is. Drawing on Australian evidence, he assessed the potential consequences of (debateably) oligopolistic structures in development -- including excess profits, above-normal prices and collusive behaviour. His work also suggests that development is best understood not as a single market but as a collection of submarkets, defined by location, product type and scale, and that the degree of competition varies considerably between them. Some come close to competitive markets, while others are dominated by a few firms. Albeit the papers are dated and focused on Australia, he describes entry barriers as \"semi-permeable, exogenous and endogenous... highly variable but tending to rise\" (Coiacetto, 2006, 426), and the industry as a whole as \"complex and variable in space, over time and between sectors\" (Coiacetto, 2007, 50). The point is that the relevant market must be defined carefully before judging whether it is competitive. National figures can hide local dominance, and local dominance can simply reflect a small market.
+
+### 2.2 Explaining firm structure
+
+Theories of the firm ask why firms exist, where their boundaries lie and what shapes their structure. No single theory explains the structure of the development industry, but three are particularly useful.
+
+-   **Transaction cost economics** explains firm boundaries as a trade-off between the costs of coordinating activities internally and the costs of buying them in through markets (Williamson, 1985). It helps explain why housebuilders keep land buying in-house but subcontract construction, and why joint ventures -- a \'hybrid\' form of governance -- are so common in commercial development. In commercial real estate development, often many of the key operational tasks are outsourced to a range of external contractors and consultants with comparatively small in-house teams managing a supply chain of service providers.
+
+-   **The resource-based view** sees competitive advantage as coming from resources that are valuable, rare and hard to imitate (Barney, 1991). In development these may include land pipelines, planning expertise, brand and tacit local knowledge.
+
+-   **Network theory** emphasises how embeddedness in social networks shapes access to information and resources (Granovetter, 1985). Applied to real estate development, it can help to explain why local networks can limit how far development firms globalize or even operate across multiple markets (Wood, 2004).
+
+## 3. Analysing the sector
+
+### 3.1 Heterogeneous projects
+
+Development projects vary on almost every dimension:
+
+-   **function** -- land development, build-out, or both;
+
+-   **site** -- greenfield or brownfield;
+
+-   **type** -- new build, redevelopment or refurbishment;
+
+-   **risk** -- speculative, pre-let, pre-sold or purpose-built;
+
+-   **density**, **timing** (phased or single-phase) and **timescale** (from under a year to more than fifteen years);
+
+-   **scale** -- from infill schemes to urban extensions and town-centre regeneration;
+
+-   **funding** -- the mix of debt and equity, forward funding, fee development;
+
+-   **sector** -- housing, offices, logistics, retail, hotels, life sciences and more.
+
+### 3.2 Heterogeneous firms
+
+The firms that develop are just as varied. They can be classified by the size of their development activity, but also by the scope of their business. For some organisations, development is the main business; for others -- multinational conglomerates, fund managers, private equity firms, sovereign wealth funds, REITs -- it may be a minor activity within a much larger, horizontally integrated organisation. Firms also differ in their functional specialisation (promotion, master development, fee development, build-out), sector focus and geography.
+
+They also differ in development culture. In a now quite dated paper, Guy, Henneberry and Rowley (2002) contrasted institutional investors -- London-centric, risk-averse, preferring large sites and standardised products \'specced to protect\' against obsolescence for blue-chip tenants -- with independent developers, who were more willing to take on smaller, idiosyncratic sites, regional markets, riskier projects, higher design quality and objectives beyond risk-adjusted returns. Profit is the main motive for private developers, but not the only one (Adams et al., 2012). Classifications of developers are best treated as broad, overlapping groupings: there is often as much variation within a category as between categories, and many firms sit somewhere on a spectrum rather than neatly in one box.
+
+## 4. The British residential development sector
+
+### 4.1 A concentrated core
+
+The British residential development sector has a concentrated core. Over the twentieth century the industry consolidated dramatically. The largest firms emerged from a small fringe of the market into its dominant group (Wellings, 2008). Currently, a small number of large, listed volume housebuilders account for roughly half of new-build completions by private enterprises, and around 25 large firms -- listed, independent and privately owned -- account for around two-thirds (McAllister, 2026a). Other listed firms, such as Crest Nicholson, MJ Gleeson, Morgan Sindall and Springfield Properties, also deliver several thousand homes a year, often with a distinctive regional or product focus. Below them sits a long tail of mid-sized and small firms.
+
+Most of the listed firms share a common business model: speculative, land-led, build-to-sell development. Typically, they hold large inventories of consented and strategic land, start building on the basis of expected demand, try to manage output to match the rate at which homes sell, and rely heavily on subcontracted construction.
+
+In industrial organisation terms, this model combines vertical integration in some stages with vertical disintegration in others. The large housebuilders typically keep land acquisition, development management, marketing and sales in-house -- and, through strategic land, land promotion too. But, in addition to a range of consultants (planning, highways, landscape architecture etc.), they buy in most construction labour through subcontractors. Periodic attempts to integrate further -- in-house manufacturing of components, modern methods of construction, long-term rental ownership -- have mostly been scaled back or remained peripheral.
+
+There are also economies of scale. Repeated production of relatively standardised homes, a continuous land pipeline, national brands, purchasing power and in-house sales teams all favour large firms. So, arguably, do the costs of navigating the planning system and holding land, which fall more heavily on small firms.
+
+### 4.2 Specialisation - in housebuilding in Britain
+
+The large British housebuilders are quite specialised. Their activities are overwhelmingly confined to one business -- building homes, mostly for sale -- and the UK (other than Northern Ireland). They have no meaningful operations outside mainland Britain, and diversification into other real estate sectors, construction contracting or financial services has remained limited (McAllister, 2026a). In industrial organisation terms, they are vertically integrated within housebuilding but neither horizontally nor internationally diversified.
+
+This specialisation developed over time. Many large construction groups once had housebuilding divisions, but contracting and speculative housebuilding have largely separated. For example, Tarmac and Wimpey swapped their housing and contracting businesses in the 1990s, Laing sold its housebuilding arm to Wimpey, and Galliford Try sold its housebuilding businesses to Bovis Homes, creating Vistry. Some diversified firms remain -- Henry Boot, for instance, combines land promotion, investment, construction and housebuilding -- but they are an exception among large firms. MJ Gleeson and Morgan Sindall are other examples of listed housebuilding firms with lower levels of specialization.
+
+The contrast with mainland Europe is marked. There, residential development is often carried out by diversified construction, infrastructure and services groups, for which it can be a relatively minor part of the business. Examples include Bouygues Immobilier, part of a group spanning construction, telecoms and media; Vinci Immobilier and Eiffage Immobilier, within major French contracting and concessions groups; Skanska\'s residential development business in the Nordic countries; Acciona\'s property arm in Spain; and Heijmans in the Netherlands. Specialist residential developers also exist -- Nexity and Kaufman & Broad in France, or Instone in Germany -- but the conglomerate model is much more visible than in Britain.
+
+### 4.3 Variations within a common model
+
+Within this specialised model, firms have pursued somewhat different strategies:
+
+-   **Berkeley** concentrates on large, complex brownfield regeneration schemes in London and the South East, and described its model as \'land-led\', holding a long-term pipeline of sites. It invested in a modular housing factory but later exited modular production and sold the factory. In 2025 it announced a build-to-rent business to build and hold several thousand homes -- a move from building to sell towards building to hold.
+
+-   **Persimmon** has integrated upstream into manufacturing, with its own brick, roof tile and timber frame factories (Brickworks, Tileworks and Space4) supplying a large share of its needs, to secure supply and control costs. It acquired a land promotion company (Lone Star Land) in 2025.
+
+-   **Barratt** has integrated into land promotion through its acquisition of Gladman, previously the largest independent land promoter and has grown horizontally through its merger with Redrow in 2024.
+
+-   **Vistry** has shifted towards a partnerships model, building for registered providers, local authorities and institutional investors rather than mainly for open-market sale.
+
+-   **Taylor Wimpey** has relied particularly heavily on strategic land for its supply.
+
+These are variations on a common theme. Many initiatives -- modern methods of construction, long-term rental, in-house manufacturing -- have been scaled back or remained peripheral to the core business.
+
+### 4.4 The long tail
+
+Around the core sits a more varied population of suppliers (McAllister, 2026a):
+
+-   **Independently owned housebuilders**, often family firms, with diverse regional specialisations and business models -- for example, Bloor Homes, the Hill Group, and the Wain Group. Their overall share has been fairly stable, but with a great deal of churn over time in which firms are present.
+
+-   **Housebuilders owned by private equity and alternative asset managers**, usually acquired rather than created -- Miller Homes, owned by Apollo, is an example (see section 6). Their market share has grown, but they have not grown dramatically or changed the core business model.
+
+-   **Build-to-rent** providers, which separate capital, development and long-term operation, often through joint ventures, forward funding and integrated \'platforms\'. However, single-family build-to-rent relies heavily on conventional housebuilders.
+
+-   **Purpose-built student accommodation** operators, an earlier and now mature form of operational residential real estate with similar organisational forms.
+
+-   **Registered providers** of social housing, whose market-sale activity expanded and then retrenched.
+
+-   **SME builders**, whose share has declined over several decades.
+
+-   **Custom and self-builders**, whose share has been persistently modest compared to many international markets.
+
+Between the small builders and the volume housebuilders lies a poorly understood \'missing middle\' of firms building perhaps 50 to 500 homes a year. Existing classifications tend to divide the industry into SMEs and \'large\' firms, so this tier is rarely observed in its own right. It probably includes specialist regional housebuilders, diversified private firms, development managers, REITs, contractor-developers, global developers, investment managers and registered providers -- firms of similar output but very different capital, risk capacity and business models. Whether they form a coherent tier may matter for policy in that, if planning constraints are eased and/or market conditions improve, these firms are the most plausible source of additional supply (McAllister, 2026b).
+
+### 4.5 Continuity rather than transformation
+
+Much recent literature describes the sector as transformed by financialisation, asset manager capitalism and platformisation. Yet the sector referred to the Competition and Markets Authority in 2022 looked strikingly similar to the one the Office of Fair Trading investigated in 2007--08: broadly the same firms, a similar structure and similar concerns about conduct. New segments such as build-to-rent, and new owners such as private equity firms, have been added to the existing structure rather than replacing it. The main structural trends have been continued consolidation among the listed firms through mergers and acquisitions, trading of privately owned housebuilders between private equity investors, acquisitions of land promotion businesses, and the long decline of small builders. Ownership has changed a great deal, but the way most new housing is produced has not (McAllister, 2026a).
+
+### 4.6 The CMA's Market Study
+
+Whether the large housebuilders have market power has been debated for decades, most recently in the CMA\'s market study (CMA, 2024). The CMA concluded that the main constraints on output were the planning system and the incentive, under the speculative model, to build only as fast as homes can be sold without lowering prices. It also found that SME builders may face disadvantages.
+
+If the large housebuilders do exercise significant market power, we might expect this to show up in persistently high profits and returns. McAllister (2025) compared their financial performance over two decades with 18 other sectors and found little evidence to support the presumption of excessive market power:
+
+-   the housebuilding sector\'s stock market returns and gross margins have been relatively low compared with most other sectors;
+
+-   housebuilders have conservative balance sheets, with low borrowing and large cash holdings;
+
+-   their most distinctive feature is the size of their inventories -- land and work in progress -- relative to revenue;
+
+-   performance has varied greatly between firms and over time. Two firms delivered most of the sector\'s stock market returns, and only Berkeley, with its focus on high-density brownfield apartments in London and the South East, consistently achieved high margins.
+
+The high profits of the mid-2010s, which attracted much criticism, now look largely cyclical. Returns and margins deteriorated sharply after 2019, and when sales slowed after 2022 most firms cut output by around a quarter to protect financial performance. The variation between firms points to the importance of firm-specific strategies and resources rather than industry structure alone.
+
+**4.7 A comparison: the US residential development sector**
+
+The United States is a useful comparator. As in Britain, most new homes are built for sale by firms that specialise in housebuilding in their domestic market. But the sector is far larger, and its structure has changed in different ways. Just under 1.5 million privately owned homes were completed in the US in 2025, around 1.0 million of them single-family houses (US Census Bureau, 2026).
+
+US homebuilding was long regarded as highly fragmented, but it has consolidated steadily. The ten largest builders' share of single-family completions rose from 5.6% in 1989 to 17.9% in 2006. After falling back during the Global Financial Crisis, it reached 30.1% in 2024 and was 29.5% in 2025. Measured against new homes sold rather than all completions, the top ten accounted for 43.6% of 2025 closings (Lynch, 2026a).
+
+Research by the Joint Center for Housing Studies at Harvard showed that this growth was driven mainly by two firms. D.R. Horton and Lennar accounted for almost two-thirds of the top 100 builders' gain in market share between 2002 and 2020 (Ahluwalia, Baker and Colton, 2022). In 2025 they each sold around 85,000 homes and together accounted for about a quarter of all new homes sold, far ahead of PulteGroup in third place (4.4%) (Lynch, 2026a). Concentration is higher still in local markets. In the 50 largest metropolitan markets in 2025, the ten largest builders in each metro accounted for an average of 79% of its new-home market (Lynch, 2026b).
+
+The mode of production has also changed. The share of single-family homes built on the builder's own land, rather than on a plot owned by the household, rose from around 62% in 1981 to just over 82% in 2020 (Ahluwalia, Baker and Colton, 2022). Even so, custom building remains far more significant than in Britain, at almost 20% of single-family starts in 2025 (Dietz, 2026a).
+
+As in Britain, build-to-rent needs to be split into single-family and multifamily forms, which are supplied by different kinds of firm. Single-family build-to-rent has grown into a distinct segment in the US. There were around 68,000 starts in 2025, about 7% of single-family starts, compared with an average of 2.7% in 1992--2012 (Dietz, 2026b). Much of it is delivered by conventional homebuilders, which build communities of houses and sell them to investors. Multifamily rental housing, by contrast, is supplied mainly by specialist apartment developers and institutional investors rather than by the large homebuilders.
+
+Ownership has also changed in a distinctive way. Ambrose and Peek (2008) found that listed builders gained share from large private builders between 1984 and 2002, helped by better access to capital markets. In the most recent wave of acquisitions, the buyers have mostly been trade buyers. Berkshire Hathaway, which already owned Clayton Homes and a group of regional builders, bought Taylor Morrison for an enterprise value of \$8.5 billion in 2026. The combined business is described as the fourth-largest homebuilding operation in the US (HousingWire, 2026). Japanese housing groups such as Sekisui House and Sumitomo Forestry have also acquired major US builders. Like the overseas ownership of British housebuilders such as Cala, Miller and Keepmoat, this is foreign direct investment in an existing domestic industry. It brings new owners but leaves the way homes are produced largely unchanged. The difference with the UK is that the US acquirers are mainly other housebuilders and industrial groups seeking scale in a large, growing market, rather than financial investors.
+
+**4.8 Another comparison: the Dutch residential development sector**
+
+There is a relatively recent body of research on the Dutch residential development sector. Meijer and Buitelaar (2023) classified Dutch housing developers by which stages beyond development they keep in-house: strategic land acquisition, construction and long-term investment. They identified a range of business models, from developers that buy all their sites through tenders and one-to-one deals to firms that integrate land, development, construction and ownership. Some large developers are divisions of contractors or investors and develop as a "means to an end" to supply homes for rental portfolios. This is closer to the mainland European conglomerate model than to Britain's typically specialised housebuilders.
+
+On concentration, a study for the Dutch competition authority used land registry data on new-build sales (Buitelaar and Van der Krabben, 2023). In 2015--2021 the largest firm accounted for about 8% of sales and the ten largest for about 19%, which suggests low concentration nationally. As expected, local markets could often be more concentrated, especially in medium-sized municipalities with a lot of new building, while large cities were not. At municipal level, Meijer and Buitelaar (2026) contrasted high concentration in Woerden with low concentration in Beveren in Flanders. They attribute the difference to the planning regime. Both studies are probably best read as indicative.
+
+The difficulty of measuring the Dutch sector also says something about its institutional structure. As noted, relatively few large developers are listed specialist housebuilders. Most report sales or "transactions", including block sales to housing associations and investors, as one segment of a wider group. Reflecting the increased role of the state in Dutch land markets, land control often runs through municipal land, building claims and partnerships rather than only through outright ownership of land inventories. As a result, the authors accept that their figures probably understate concentration (Buitelaar and Van der Krabben, 2023). Meijer and Buitelaar (2023) likewise note that the market is not very transparent. Comparisons with the UK and US, where listed housebuilders report completions and landbanks in a fairly standard way, therefore, need to be carefully considered.
+
+## 5. The office development sector
+
+Compared with housebuilding, commercial development has received little systematic research. The most comprehensive evidence for the UK comes from a study of several hundred large office projects completed in central London and seven regional cities between 2007 and 2024 (McAllister and Pollock, 2026).
+
+### 5.1 A fragmented industry...
+
+The office sector is highly fragmented. The projects in the sample were delivered by more than two hundred different firms, and there was little evidence of concentration at the national level. The largest firms each accounted for only a small share of new space, and concentration measures for London and the regions as a whole were low. Most firms were recorded as completing only one or two projects, and nearly three-quarters of UK private development firms completed just one. This is consistent with low barriers to entry, and with development being an occasional or ancillary activity for many firms that are mainly investors. Little is known about these smaller developers: some may be substantial businesses whose main activities lie in other cities, other real estate sectors or other lines of business.
+
+UK private real estate firms and UK REITs together delivered most projects. International firms delivered a smaller share, typically through fewer but much larger schemes -- although this almost certainly understates the role of overseas capital, which often enters as a joint venture partner rather than as the named developer.
+
+### 5.2 Local specialisation
+
+The most striking feature is geographical specialisation. Very few developers operated in more than one city. In terms of office development, the large listed REITs developed almost exclusively in central London -- and, within London, each tended to concentrate on a small number of submarkets. The largest developer in most regional cities worked only in that city. Specialisation persists even at very fine spatial scales, where the costs of distance are negligible.
+
+This may reflect path dependency. An initial project anchors a firm in a place; repeated projects build local knowledge, reputation and networks with planners, landowners, agents, occupiers and contractors; and familiarity makes local projects seem less risky than unfamiliar markets. These advantages are largely tacit and hard to transfer, so they reinforce themselves over time.
+
+High concentration in some local markets looks mainly contingent rather than structural. Office development is lumpy: a single multi-phase scheme can account for much of a city\'s new supply, and small markets can only support a few projects. High local concentration may therefore reflect market size rather than any barrier to competition. The same applies to specialisation: large submarkets such as the City of London will have more projects and more firms simply because they are large, and a firm that has completed a single project will inevitably look highly specialised. With small numbers of large projects, one completion can easily make noise look like a trend. The degree of churn -- whether the leading suppliers at the start of a period are still leading at the end -- may be a better test of durable dominance.
+
+### 5.3 Local firms but global capital
+
+Local specialisation does not mean isolation from global capital. Many locally specialised developers are closely tied to global investors through joint ventures, forward funding and other capital partnerships. Non-local investors typically enter either by the corporate route -- buying a stake in a local firm -- or the project route -- joint ventures on individual schemes (Halbert and Rouanet, 2014) -- and rely on \'enculturated insiders\' with local knowledge (Henneberry and Parris, 2013). The result is a pattern of networked production and vertical disintegration: local specialists originate and deliver projects; global capital funds them; and construction and professional services are bought in. Typically, a relatively small in-house team coordinates outsourced planning, design and construction. How common these partnerships are is not known.
+
+Local embeddedness is not universal. Across Europe, Sherrin, McAllister and Nanda (2015) found that most development in mature Western European markets was by domestic developers, but that non-local developers dominated in Central and Eastern Europe in the 2000s, where local firms lacked the capital, knowledge and capacity to deliver large projects. Where no local firms have yet built up path-dependent advantages, barriers to entry for outsiders are lower.
+
+### 5.4 Established owners, large estates and changing roles
+
+Some location specialisation reflects historic landownership. Where large tracts of land are in single ownership -- the Great Estates, Canary Wharf, King\'s Cross, Battersea Power Station, or Earl\'s Court -- one owner or developer is likely to dominate new supply in that area for decades. Large owners also emphasise the benefits of controlling clusters of buildings: British Land\'s \'campus\' strategy and Derwent London\'s \'villages\' strategy both target specific locations. Owning much of the new space in one submarket does not necessarily confer market power, however, since central London offers many alternative locations to occupiers.
+
+Established owners with large London portfolios -- the Great Estates, REITs such as British Land and Landsec, and some UK institutional investors -- are also likely to undertake many projects simply because they are refurbishing or redeveloping buildings they already own. This may also help explain why refurbishment tends to be more common in established submarkets, where long-standing owners hold existing buildings, while new build is more common in emerging or fringe locations where high-density schemes replace older non-office stock. There are signs that roles are shifting. The largest REITs appear to have reduced their exposure to London office development and to have made greater use of joint ventures with international investors, while large British investment managers that were historically major players appear to have withdrawn from central London office development.
+
+Other business models are also visible. So-called 'capital-light' development managers such as Stanhope originate and manage schemes using others\' capital. Stanhope itself is owned by its management together with Mitsui Fudosan and two Canadian pension funds. Contractors and occupiers play a relatively minor role as developers in the UK office market. The contractor-developer model is more common in other countries. Investment institutions typically develop and hold offices through open-ended pooled funds or through segregated mandates managed for a single client such as a pension fund or insurer.
+
+## 6. The rise of alternative asset managers and global developers
+
+One of the most important structural trends across real estate has been the growth of alternative asset managers -- predominantly US-based firms such as Blackstone, Brookfield and Apollo that manage private equity, private credit, infrastructure and real estate on behalf of pension funds, sovereign wealth funds and other institutions. Their growth reflects the expansion of private markets, the search for yield in a long period of low interest rates, and the \'nicheification\' of real estate into specialist sectors such as logistics, student housing, build-to-rent and data centres (Braun, 2021; Christophers, 2023). Alongside them sit large global developer-investors such as Lendlease, which combine investment management with in-house development capability.
+
+These firms operate across many cities, sectors and asset classes, using several financing sources and business models. Development is usually a small part of what they do. In any single market, such as London offices, they can look highly specialized in a small number of locations or large projects; globally, they are highly diversified.
+
+In residential development of single family homes, their presence is mainly through ownership. Apollo owns Miller Homes; other housebuilders have passed between private equity owners. Alternative asset managers have also been central to the growth of student housing -- Blackstone\'s acquisition of iQ Student Accommodation is an example -- and to build-to-rent platforms and for-profit registered providers. Yet private equity-owned housebuilders have not grown dramatically or changed how they build (McAllister, 2026a).
+
+In office development, their presence is through direct development and capital partnerships. International firms such as Brookfield and Lendlease have completed relatively few projects in London, but these have been very large (McAllister and Pollock, 2026). Brookfield, with the Qatar Investment Authority, owns Canary Wharf Group -- although mainly as an investment in office assets rather than in development profits. It is notable that CWG are one of the few UK-based commercial developers to have a contracting division.
+
+Buying into development firms rather than individual projects is an established way in -- Stanhope\'s overseas shareholders are another example -- and, given how locally specialised office development is, acquiring local expertise and capacity is likely to be central to any entry strategy. International firms appear to have partially displaced UK REITs as developers of new London office space, and their role is almost certainly understated in the data because they often act as unnamed capital partners to UK developers.
+
+This presence may not be permanent. In 2024 Lendlease announced that it would wind down construction and development outside Australia, including in the UK. Global firms\' participation in any national development market is contingent on their changing strategies and on the relative attractiveness of other markets.
+
+A key analytical point is to distinguish ownership, financing and production. UK firms clearly dominate the production of new offices and homes. But some of the largest UK private developers are partly owned by overseas investors, most of the shares of listed REITs and housebuilders are owned by international investors, and joint venture capital partners may provide both finance and operational input. Who owns a developer, who finances a project and who actually organises its production can be three different organisations.
+
+## 7. Comparing and explaining the two sectors
+
+The UK has a longstanding division between residential and commercial developers (Adams, 2014). The two sectors look very different through an industrial organisation lens.
+
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Dimension**            **Residential (speculative housebuilding)**                                             **Office development**
+  ------------------------ --------------------------------------------------------------------------------------- ----------------------------------------------------------------------------------------------------------
+  Concentration            A concentrated core of large firms plus a long tail                                     Fragmented; low national concentration; local concentration mainly an artefact of lumpy projects
+
+  Typical firms            Specialist, vertically integrated housebuilders                                         UK private firms, REITs, investment managers, global developers; development often an ancillary activity
+
+  Vertical integration     Land, planning, development management and sales in-house; construction subcontracted   Networked production: developer, capital partner, contractor and consultants often separate
+
+  Economies of scale       Significant: standardised product, continuous land pipeline, brands, purchasing         Limited: bespoke, one-off, very large projects
+
+  Barriers to entry        Higher at scale: land, planning capacity, capital to hold inventory                     Lower: many firms complete a single project
+
+  Geographical scope       National and regional firms                                                             Highly local, often submarket-specific
+
+  Role of global capital   Mainly through ownership of firms and in build-to-rent                                  Mainly through joint ventures and capital partnerships
+
+  Continuity               Persistent core model; change mainly through new segments and ownership                 Contingent on firm histories, capital strategies and market cycles
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Several explanations may help to account for these differences:
+
+-   **Product and production.** Houses tend to be relatively standardised and produced repeatedly on large sites, so scale and repetition pay. Offices tend to be bespoke, lumpy and produced infrequently, so scale economies are harder to capture.
+
+-   **Land.** Speculative housebuilding depends on a continuous supply of land in a planning system where land with consent is perceived as scarce. Albeit inventory risk is an issue, holding land inventories may advantage firms with capital and planning expertise, and raises barriers to entry. In commercial development, land availability is usually a less binding constraint than occupier demand, pre-letting and finance.
+
+-   **Local knowledge and networks.** In office development, tacit local knowledge and relationships appear to be significant, rewarding local specialists and making it hard for firms to expand geographically.
+
+-   **Capital and firm boundaries.** Commercial development is closely linked to the investment market, where transactions, joint ventures and forward funding make it easy to separate capital from delivery. Firm boundaries in office development therefore tend to sit around a narrow set of core capabilities.
+
+-   **Path dependency.** In both sectors, current structures reflect history: past mergers and acquisitions among housebuilders; past projects and landholdings among office developers.
+
+The two sectors are converging at the edges. Whilst conventional, speculative housebuilding and office development represent two contrasting organisational models, sectors such as build-to-rent, purpose-built student accommodation, logistics and data centres often combine characteristics of both and demonstrate that industry structures are shaped by capital requirements, ownership strategies, operating models and production processes as much as by the type of building being produced. As with any attempt to provide a model of a complex reality, there are inevitably inconsistencies, exceptions and overlaps. Real-world organisations can on occasion exhibit characteristics associated with more than one category, and the boundaries between categories are sometimes blurred.
+
+## 8. Gaps in our knowledge
+
+Questions about the structure of the development industry are plentiful; answers are elusive. The main gaps include:
+
+-   **Who develops what.** There is no comprehensive record of developer identity, and official data on housing supply are inconsistent.
+
+-   **Joint ventures and capital partnerships.** They appear widespread, especially in commercial development and build-to-rent, but their prevalence, structure and geography are largely unknown.
+
+-   **The missing middle.** Very little is known about firms building between around 50 and 500 homes a year: who they are, their business models, and whether they could expand output.
+
+-   **SMEs.** The long-run decline of small builders is well documented, but the composition of the sector and the reasons for decline are less well understood.
+
+-   **Firm growth, entry and exit.** Why some firms grow rapidly while others remain stable or disappear is poorly understood.
+
+-   **Market power at the local level.** National concentration figures say little about competition in local land and housing markets.
+
+-   **Other sectors.** Almost nothing systematic is known about the structure of logistics, retail, hotel, life sciences or data centre development.
+
+-   **International comparison.** Whether UK patterns -- concentrated housebuilding, fragmented and locally specialised office development -- are typical, unusual or somewhere in between remains an open question.
+
+## 9. Key points
+
+-   Industrial organisation concepts -- concentration, barriers to entry, economies of scale, vertical integration and specialisation -- provide a useful framework for analysing the development industry, but must be applied to carefully defined submarkets and with care for lumpy, project-based output.
+
+-   The industry is hard to measure: projects and firms are heterogeneous, developer identity is poorly recorded, and joint ventures can hide where capital and control lie.
+
+-   Residential development in Britain has a concentrated core of large housebuilders operating a speculative, land-led model with subcontracted construction. They are unusually specialised -- in housebuilding, and in Britain -- compared with the diversified groups that often develop housing in mainland Europe.
+
+-   Within this common model, firms vary at the margins: Persimmon\'s manufacturing, Barratt\'s land promotion, Berkeley\'s move into build-to-rent and Vistry\'s partnerships.
+
+-   Despite changes in ownership and the rise of build-to-rent and private equity, the core structure of residential provision has shown strong continuity. The listed housebuilders\' returns and margins have been modest compared with most other sectors, which sits uneasily with claims of strong market power.
+
+-   The US housebuilding sector also has a concentrated core and a long tail, but consolidation has been driven largely by two firms, D.R. Horton and Lennar, which together sell around a quarter of new homes, with even higher concentration in local markets. Custom building and single-family build-to-rent remain more significant parts of supply than in Britain, and recent new owners have mainly been trade buyers -- Berkshire Hathaway and Japanese housing groups -- rather than private equity.
+
+-   Office development is fragmented, with low barriers to entry, strong local specialisation and networked production linking local developers with global capital.
+
+-   Alternative asset managers and global developer-investors have become more important in both sectors -- through ownership in residential development and through development and capital partnerships in offices -- but their participation is contingent and often under-recorded.
+
+-   Distinguishing ownership, financing and production is essential to understanding who really supplies new buildings.
+
+-   There are major gaps in our knowledge, including the role of joint ventures, the \'missing middle\' of housing suppliers and almost all sectors other than housing and offices.
+
+## References
+
+Adams, D. (2014) United Kingdom: growth, structure and priorities of the UK real estate development industry: the longstanding division between commercial and residential developers. In Squires, G. and Heurkens, E. (eds) *International Approaches to Real Estate Development*. Abingdon: Routledge.
+
+Adams, D., Croudace, R. and Tiesdell, S. (2012) Exploring the \'notional property developer\' as a policy construct. *Urban Studies*, 49(12), 2577--2596.
+
+Ahluwalia, G., Baker, K. and Colton, K. (2022) *Concentration in the Homebuilding Industry: Trends, Strategies, and Prospects*. Working Paper. Cambridge, MA: Joint Center for Housing Studies of Harvard University.
+
+Ambrose, B.W. and Peek, J. (2008) Credit availability and the structure of the homebuilding industry. *Real Estate Economics*, 36(4), 659--692.
+
+Barney, J.B. (1991) Firm resources and sustained competitive advantage. *Journal of Management*, 17(1), 99--120.
+
+Braun, B. (2021) Asset manager capitalism as a corporate governance regime. In Hacker, J.S. et al. (eds) *The American Political Economy*. Cambridge: Cambridge University Press.
+
+Buitelaar, E. and Van der Krabben, E. (2023) *Woningbouw en marktconcentratie: een analyse van de structuur van de grond- en woningbouwmarkt*. The Hague: Autoriteit Consument & Markt. \[In Dutch.\]
+
+Christophers, B. (2023) *Our Lives in Their Portfolios: Why Asset Managers Own the World*. London: Verso.
+
+Coase, R.H. (1937) The nature of the firm. *Economica*, 4(16), 386--405.
+
+Coiacetto, E. (2006) Real estate development industry structure: consequences for urban planning and development. *Planning Practice and Research*, 21(4), 423--441.
+
+Coiacetto, E. (2007) Development industry structure into the global era: the challenge for planning, cities and sustainability. *Australian Planner*, 44(3).
+
+Coiacetto, E. (2009) Industry structure in real estate development: is city building competitive? *Urban Policy and Research*, 27(2), 117--135.
+
+Competition and Markets Authority (2024) *Housebuilding Market Study: Final Report*. London: CMA.
+
+Dietz, R. (2026a) Custom home building expanded in 2025. *Eye on Housing*, NAHB, 13 March.
+
+Dietz, R. (2026b) Weaker conditions for single-family built-for-rent housing. *Eye on Housing*, NAHB, 12 March.
+
+Granovetter, M. (1985) Economic action and social structure: the problem of embeddedness. *American Journal of Sociology*, 91(3), 481--510.
+
+Guy, S., Henneberry, J. and Rowley, S. (2002) Development cultures and urban regeneration. *Urban Studies*, 39(7), 1181--1196.
+
+Halbert, L. and Rouanet, H. (2014) Filtering risk away: global finance capital, transcalar territorial networks and the (un)making of city-regions. *Regional Studies*, 48(3), 471--484.
+
+Henneberry, J. and Parris, S. (2013) The embedded developer: using project ecologies to analyse local property development networks. *Town Planning Review*, 84(2), 227--249.
+
+Hicks, J.R. (1935) Annual survey of economic theory: the theory of monopoly. *Econometrica*, 3(1), 1--20.
+
+HousingWire (2026) Berkshire Hathaway closes Taylor Morrison acquisition. July.
+
+Lynch, E. (2026a) Top ten builder market share falls in 2025. *Eye on Housing*, NAHB, 6 July.
+
+Lynch, E. (2026b) Top ten builder share across largest housing markets. *Eye on Housing*, NAHB, 30 July.
+
+McAllister, P. (2025) A note of caution on the financial performance of the British housebuilding sector. *Journal of Property Research*. https://doi.org/10.1080/09599916.2025.2471271
+
+McAllister, P. (2026a) Who built Britain\'s homes? The limits of transformation in the British residential development sector, 2005--2025. *Journal of Property Research*, forthcoming.
+
+McAllister, P. (2026b) The missing middle? Mapping England\'s mid-tier housing suppliers. Research proposal, University of Reading.
+
+McAllister, P. and Pollock, M. (2026) Networks, places and firms: the spatial organisation of the British office development sector. Working paper, University of Reading and University College London.
+
+Meijer, R. and Buitelaar, E. (2023) What drives developers? Understanding vertical (dis)integration strategies in the land development process. *Land Use Policy*, 131, 106718.
+
+Meijer, R. and Buitelaar, E. (2026) How spatial planning regimes shape housing development markets: a comparison of Flanders and the Netherlands. *Journal of Property Research* (in press).
+
+Sherrin, C., McAllister, P. and Nanda, A. (2015) The persistence of distance: a macro-level perspective on European cross-border real estate development flows. *Journal of Financial Management of Property and Construction*, 20(2), 147--169.
+
+US Census Bureau (2026) *New Residential Construction*, December 2025 release.
+
+Wellings, F. (2008) *British Housebuilders: History and Analysis*. Chichester: Wiley-Blackwell.
+
+Williamson, O.E. (1985) *The Economic Institutions of Capitalism*. New York: Free Press.
+
+Wood, A. (2004) The scalar transformation of the US commercial property-development industry: a cautionary note on the limits of globalization. *Economic Geography*, 80(2), 119--140.

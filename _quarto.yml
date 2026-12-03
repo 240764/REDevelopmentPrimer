@@ -1,0 +1,56 @@
+project:
+  type: book
+  output-dir: _book
+
+book:
+  title: "Real Estate Development: A Primer"
+  author: "Pat McAllister"
+  date: "2026-12-03"
+  publisher: "Department of Real Estate and Planning, University of Reading"
+  site-url: https://240764.github.io/REDevelopmentPrimer/
+  repo-url: https://github.com/240764/REDevelopmentPrimer
+  repo-actions: [edit, issue]
+  downloads: [pdf]
+  search: true
+  chapters:
+    - index.qmd
+    - chapters/01-development-process.qmd
+    - chapters/02-sector-structure.qmd
+    - chapters/03-cycles.qmd
+    - chapters/04-land-market.qmd
+    - chapters/05-development-finance.qmd
+    - chapters/06-development-appraisal.qmd
+    - chapters/07-debt-and-promote.qmd
+    - chapters/08-risk.qmd
+
+# Chapters are numbered automatically; section numbers inside each
+# chapter (1., 1.1 ...) are written into the text, so Quarto leaves them alone.
+number-sections: true
+number-depth: 1
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    css: styles.css
+    toc: true
+    toc-depth: 3
+    smooth-scroll: true
+    reference-location: margin
+  pdf:
+    pdf-engine: xelatex
+    documentclass: scrreprt
+    papersize: a4
+    geometry: [margin=25mm]
+    toc: true
+    toc-depth: 1
+    colorlinks: true
+    lang: en-GB
+    include-in-header:
+      text: |
+        % Number chapters only; section numbers are already in the text
+        \setcounter{secnumdepth}{0}
+
+lang: en-GB
+date-format: "D MMMM YYYY"

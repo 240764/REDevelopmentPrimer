@@ -1,0 +1,58 @@
+# Rebuilds the book (website + PDF) and publishes it to GitHub Pages
+# every time a change is pushed to the main branch.
+name: Publish book
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: quarto-dev/quarto-actions/setup@v2
+
+      # The PDF tools (TinyTeX) take several minutes to install, so keep them
+      # between runs. Bump "v1" to force a fresh install.
+      - name: Restore PDF tools
+        id: tinytex-cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.TinyTeX
+          key: tinytex-v1-${{ runner.os }}
+
+      - name: Install PDF tools
+        if: steps.tinytex-cache.outputs.cache-hit != 'true'
+        run: quarto install tinytex --no-prompt
+
+      - name: Put PDF tools on PATH
+        run: echo "$HOME/.TinyTeX/bin/x86_64-linux" >> "$GITHUB_PATH"
+
+      - name: Render book
+        run: quarto render
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _book
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

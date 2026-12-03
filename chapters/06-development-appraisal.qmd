@@ -1,0 +1,563 @@
+# An Introduction to Development Appraisal
+
+::: {.content-visible when-format="html"}
+![](../images/ch6/cover.png){.chapter-cover fig-alt="Cover page for An Introduction to Development Appraisal"}
+:::
+
+## 1. Introduction
+
+Development appraisal involves the financial modelling of a proposed real estate development. It compares what a scheme is likely to be worth with what it is likely to cost, and treats whatever is left over as either the price that can be paid for the site or the profit the developer can expect. It is usually the main analytical tool in development practice, because most key decisions, from bidding for land to agreeing a loan, tend to rest on one.
+
+Developers and their advisers typically use appraisals for four main purposes:
+
+-   to work out how much they can pay for a site, i.e. the site's value;
+-   to estimate how much profit a scheme will (or might) make;
+-   to estimate the developer's own return on the capital committed;
+-   to show a lender or equity partner when they could expect to receive their return and what it is estimated to be.
+
+In England, appraisal has also become part of the planning system. Over the last decade, development viability appraisal in the planning system has been used to set local plan policies and to negotiate planning obligations such as affordable housing on individual schemes, although its role is now changing.
+
+An appraisal is a model, and every model is a simplification. Following the statistician George Box, the question to ask is not "is the model true?" -- it never is -- but "is the model good enough for this particular application?". As Yogi Berra put it, "in theory there is no difference between theory and practice; in practice there is". This chapter tries to keep both sides in view: the methods practitioners actually use, and what theory says about their weaknesses.
+
+By the end of this chapter you should have a better understanding of:
+
+-   the residual principle that underpins development appraisal;
+-   the main appraisal inputs, and why some are much harder to evidence than others;
+-   the main appraisal outputs -- residual land value, profit on cost and on GDV, development yield, IRR and NPV -- and how to interpret them;
+-   how the simple residual method, the cash flow method with a profit margin and finance, and the DCF method with a target rate of return are applied, and their strengths and weaknesses;
+-   how purchaser's transaction costs should be treated when estimating land value;
+-   why the choice of appraisal method is, in effect, a choice of performance measure, and how this can affect land values and the signals an appraisal gives.
+
+This chapter assumes you are already comfortable with the basic financial maths used in real estate appraisal. That means compounding and discounting, converting annual rates to monthly or quarterly ones, capitalising income at a yield, net present value (NPV), internal rate of return (IRR), and profit measures such as profit on cost, profit on GDV and the equity multiple. These concepts are used throughout, often without explanation. If any of them are unfamiliar, you are likely to find much of the chapter hard going. It could be worth revising them before reading on.
+
+## 2. Key principles
+
+### 2.1 The residual principle
+
+Every development appraisal rests on one identity - the value of the completed scheme equals the cost of producing it, including land and profit.
+
+**Value of scheme = Development costs + Land + Profit**
+
+Rearranged one way, it explains why developers pay what they pay for land. Land is the residual left after costs and a required profit are deducted from value:
+
+**Site value = Development value − (Development costs + Profit)**
+
+Rearranged the other way, it explains why developers develop. Once the land price is known, profit becomes the residual:
+
+**Profit = Development value − (Development costs + Site cost)**
+
+The same model therefore answers two different questions. Before a site is bought, the developer fixes a target profit and solves for land value. After a price has been agreed, the developer fixes the land cost and solves for profit or return.
+
+### 2.2 Land value as a residual
+
+Because land value is a residual, it tends to be highly geared to changes in value and cost. A small change in rent, yield or build cost produces a much larger proportional change in land value, because it falls entirely on the residual. In the worked example in Section 5.2, a 10% fall in rent reduces land value by almost 14%. Sensitivity and scenario analysis of this kind are discussed further in the chapter on risk in real estate development.
+
+### 2.3 Timing
+
+Development takes time. Costs are spent months or years before revenue arrives, so an appraisal needs to account for the time value of money -- either explicitly, through finance charges or discounting, or implicitly, through simplifying assumptions. How a method handles time is largely what separates the three methods in Section 5.
+
+### 2.4 Profit and risk
+
+The developer's profit (or required return) is the reward for taking on development risks such as planning, construction, letting and sales, and market risk. In appraisal terms it is usually treated as a cost of production in the same sense as bricks or fees. A riskier or longer scheme should, in principle, require a higher reward.
+
+### 2.5 Appraisals as models
+
+An appraisal will not be accurate, but it can be useful and illuminating. Its outputs are only as good as its inputs, many of which are forecasts. Good practice is usually to test how sensitive the answer is to the inputs that matter most, rather than to rely on a single figure.
+
+Development appraisals are not simply financial models, however. They are representations of the development process that bring together assumptions about costs, revenues, timing, risk and financing. Preparing an appraisal can therefore improve understanding of how development projects are planned, managed and evaluated.
+
+In most development organisations, appraisals are not used in isolation. They usually form part of governance processes through which projects are reviewed, approved and monitored. Investment committees frequently reassess appraisals as planning permissions are secured, costs become clearer and market conditions change. The appraisal therefore tends to function as both a financial model and a decision-making framework.
+
+## 3. Key appraisal inputs
+
+Appraisal requires two kinds of competence - technique (how to apply the different models) and market knowledge (mainly about the inputs). In practice, errors in the inputs are likely to matter at least as much as errors in technique.
+
+### 3.1 Drivers of the inputs
+
+The inputs are shaped by three sets of drivers:
+
+-   the site, whose size, shape, ground conditions and surroundings constrain what can physically be built;
+-   the market, which determines values and normal and abnormal development costs;
+-   policy, which shapes the use, density and unit mix that will be permitted, as well as affordable housing requirements, the Community Infrastructure Levy (CIL, in England and Wales) and other planning obligations.
+
+The use and density of a scheme are therefore likely to depend on planning policy at least as much as on the site itself. What could be built on a site and what is likely to be permitted can differ substantially, and the gap between the two is often a major source of uncertainty in land value.
+
+Together, these produce total revenues and total costs, and the difference between them is the residual land value.
+
+### 3.2 The main inputs
+
+As Table 1 shows, the inputs to a development appraisal are varied. They cover markets, construction, planning, law, finance and time, and no one person is likely to be expert in all of them. In practice, the expertise is spread across a team of specialists. Agents and valuers advise on rents, yields and sale prices. Quantity surveyors estimate build costs and contingencies. Planning consultants judge what is likely to be permitted and what planning obligations will be sought. Lenders and finance advisers set the terms of borrowing, and project managers or contractors advise on the programme. The developer or appraiser is often less an originator of numbers than an assembler of them, judging and reconciling advice from many sources.
+
+**Table 1:** Main inputs to a development appraisal
+
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Group**                  **Inputs**                                                                                                                                                                                                         **Notes on evidence**
+  -------------------------- ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ ---------------------------------------------------------------------------------------------------------------------
+  **Revenue**                Rents; yields (or income multipliers); sale prices; unit mix and values; NIA--GIA and GEA--GIA ratios                                                                                                              Good comparable evidence in active markets
+
+  **Construction**           Base build costs; demolition; preliminaries and site preparation; external works; 'opening up' costs; abnormals (remediation, flood defences, engineering works); contingencies                                    Cost data (e.g. BCIS) is good for base build; abnormals are site-specific and hard to estimate before investigation
+
+  **Fees and other costs**   Professional (design) fees -- architect, QS, M&E, project manager; legal and due diligence fees; letting, sales and buying agents' fees; management and marketing; overheads; rights of light compensation         Usually expressed as percentages of construction cost or value
+
+  **Planning and policy**    S106 planning obligations; Building Safety Levy, Community Infrastructure Levy; Biodiversity Net Gain contribution; s278 highway works; affordable housing; planning promotion costs; planning application fees.   Uncertain until consent is granted and obligations are agreed
+
+  **Land acquisition**       Stamp Duty Land Tax (SDLT); agent's and legal fees; surveys                                                                                                                                                        Typically 6.7--6.8% of the land price in total; see Section 6
+
+  **Finance**                Interest rate; arrangement and other fees; proportion of debt and equity                                                                                                                                           Market evidence from lenders; varies with scheme risk
+
+  **Timing**                 Planning promotion; mobilisation (pre-construction); enabling works; construction; letting or sales period                                                                                                         Programme drives finance costs and, in DCF methods, the whole result
+
+  **Profit or return**       Required profit margin (on cost or GDV) or target rate of return (IRR)                                                                                                                                             Convention rather than hard evidence; varies with risk and market cycle
+
+  **Inflation**              Forecast growth in costs and values                                                                                                                                                                                Sometimes set to zero (current terms) in practice
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+### 3.3 Facts, estimates, factors and forecasts
+
+Not all inputs are equally reliable. Some are close to fact (the site area, a fixed CIL charge). Some have good private and public sources of data (build costs, comparable rents). Others are difficult to support with evidence and are hard to estimate -- abnormal costs, the length of the planning process, or the yield at which a building will sell in three years' time. Different types of project also generate different cash flow patterns and need different inputs.
+
+### 3.4 Sites with and without planning consent
+
+A site without planning permission is harder to appraise than one with consent. The appraiser must also estimate the size and use of the scheme that is likely to be permitted, the timing and cost of the planning promotion programme, and the level of planning obligations that will be negotiated. Each of these feeds directly into value, cost and time, so uncertainty in the land value is much greater.
+
+## 4. Key appraisal outputs
+
+An appraisal produces either a land value (when profit is the input) or a measure of profit or return (when the land price is the input). Table 2 defines the main outputs and shows their values for the West End office example worked through in Section 5, with the land bought at its residual value.
+
+**Table 2:** Key appraisal outputs for the West End office case study
+
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Output**                              **How it is calculated**                                                       **What it tells you**                                                               **Worked example**
+  --------------------------------------- ------------------------------------------------------------------------------ ----------------------------------------------------------------------------------- --------------------------------------------------------
+  Gross development value (GDV) (£)       Net rent × multiplier (or rent ÷ yield), or the sum of sale prices             What the completed scheme is worth                                                  £120.0m
+
+  Residual land value (RLV) (£)           GDV less all costs and profit, discounted to today, net of purchaser's costs   The most that should be bid for the site. The estimated Market Value of the site.   £55.9m
+
+  Developer's profit (£)                  GDV less total costs including land and (notional) finance                     The cash reward for taking the risk                                                 £18.0m
+
+  Profit on GDV (%)                       Profit ÷ GDV                                                                   Profit margin on sales; common for residential schemes                              15.0%
+
+  Profit on cost (%)                      Profit ÷ total costs (including land and finance)                              Margin on the money spent; common for commercial schemes                            17.6%
+
+  Development yield (yield on cost) (%)   Net rent ÷ total costs                                                         Income return on the capital spent; compare with the investment yield (5.0%)        5.9%
+
+  Internal rate of return (IRR) (%)       Discount rate at which the NPV of the net cash flow is zero                    Annualised return that takes timing into account                                    c.20% per annum
+
+  Net present value (NPV) (£)             Sum of discounted net cash flows at a target rate                              Whether the scheme beats the required return, and by how much                       £0 when land is bought at the RLV for that target rate
+
+  Equity multiple                         Developer's total cash received ÷ developer's total equity invested            Cash returned per £1 invested; ignores how long the money is tied up                1.41 if funded entirely with equity
+
+  Return on capital employed (%)          Developer's profit ÷ developer's total equity invested                         The same information as the equity multiple, as a percentage                        41% if funded entirely with equity
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Table 3 shows how the £120m GDV is shared out in the simple residual appraisal in Section 5.2, with the land bought at its residual value. Land and the finance costs associated with it take just over three-fifths of the total (61.7%).
+
+**Table 3:** How the £120m GDV is shared out in the simple residual appraisal
+
+  --------------------------------------------------------------------------------------------------------
+  **Component**                                                          **Amount**     **Share of GDV**
+  ---------------------------------------------------------------------- -------------- ------------------
+  Pre-construction costs                                                 £1,500,000     1.2%
+
+  Construction costs                                                     £20,000,000    16.7%
+
+  Professional fees                                                      £2,150,000     1.8%
+
+  Planning obligations                                                   £1,500,000     1.2%
+
+  Interest on non-land costs                                             £2,846,566     2.4%
+
+  Land price                                                             £55,917,414    46.6%
+
+  Purchaser's costs on land (6.8%)                                       £3,802,384     3.2%
+
+  Interest on land and purchaser's costs (2.25 years at 10% per annum)   £14,283,636    11.9%
+
+  Developer's profit (15% of GDV)                                        £18,000,000    15.0%
+
+  Gross development value                                                £120,000,000   100.0%
+  --------------------------------------------------------------------------------------------------------
+
+Three points are worth noting:
+
+-   Profit on GDV and profit on cost are the same profit expressed on different bases. A 15% margin on GDV is equivalent to 15 ÷ 85 = 17.6% on cost, so it is important to check which basis is being quoted.
+-   The simple profit margins ignore time. A 15% profit on GDV earned over 27 months is likely to be a very different return from the same margin earned over five years. Only the IRR and NPV measure this directly.
+-   For a commercial scheme to be worth undertaking, the development yield usually needs to exceed the investment yield. Building an office at a cost that produces a 5.9% yield and selling it at a 5.0% yield is what creates the profit, so the gap between the two can be a quick first test of whether a scheme is worth pursuing.
+
+It is also worth noting that the profit margins used in development appraisals do not correspond to any of the margins developers report in their annual accounts (McAllister, 2026). Appraisals usually include notional finance costs and a contingency allowance but exclude overheads and tax, whereas gross, operating and net profit margins in company accounts each treat these items differently. Comparing appraisal profit margins with reported profit margins is therefore likely to be misleading.
+
+## 5. The three main appraisal methods
+
+Three approaches tend to dominate practice and the literature.
+
+1.  The simple residual method -- a single calculation with finance approximated and profit as a fixed margin.
+2.  The cash flow method with a profit margin and finance -- a period-by-period cash flow in which finance is either charged on the outstanding balance or allowed for by discounting at the cost of finance, and profit is still a fixed margin.
+3.  The DCF method with a target rate of return -- a period-by-period cash flow discounted at the developer's required rate of return, with no separate finance or profit line.
+
+The first two are generally regarded by academics as theoretically weak, yet both are widely used in practice. The third is regarded as theoretically strong but harder to put into practice; it is used, but is not standard practice. All three are applied below to the same scheme so that the results can be compared.
+
+### 5.1 The case study
+
+A site in London's West End has planning permission for 10,000 sq m (GIA) of offices. Some detail (SDLT on the investment sale, contingency, external works, abnormals, sales fees) is left out to keep the arithmetic visible.
+
+**Table 4:** Case study assumptions
+
+  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Input**                       **Assumption**
+  ------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Programme**                   Pre-construction (mobilisation) 6 months; construction (demolition, site preparation, base build, external works) 18 months; letting 3 months; total 27 months
+
+  **Rent**                        £750 per sq m (NIA) per annum
+
+  **Valuation**                   20 × rent (equivalent to a 5% yield)
+
+  **NIA--GIA ratio**              80%
+
+  **Pre-construction costs**      £150 per sq m GIA
+
+  **Construction costs**          £2,000 per sq m GIA
+
+  **Professional fees**           10% of pre-construction and construction costs
+
+  **Planning obligations**        £150 per sq m GIA
+
+  **Finance**                     10% per annum
+
+  **Developer's profit**          15% of GDV
+
+  **Purchaser's costs on land**   6.8%
+  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+### 5.2 Method 1: the simple residual
+
+The simple residual is still commonly used by development organisations to estimate land values. It may be archaic and oversimplified, but it illustrates the main principles underpinning appraisal. The procedure has four steps.
+
+1.  Work out the total value of the development (GDV).
+2.  Work out the total costs of the development, including interest and profit.
+3.  Deduct total costs from GDV to give the surplus available for land at completion.
+4.  Discount that surplus to today and adjust for acquisition costs.
+
+***\
+***
+
+**Table 5:** Simple residual appraisal of the case study
+
+  ------------------------------------------------------------------------------------------------
+  Step    Item                                   Calculation                    Amount
+  ------- -------------------------------------- ------------------------------ ------------------
+  **1**   **GDV**                                **10,000 × 80% × £750 × 20**   **£120,000,000**
+
+  2       Pre-construction costs                 10,000 × £150                  £1,500,000
+
+  2       Construction costs                     10,000 × £2,000                £20,000,000
+
+  2       Professional fees                      10% × £21.5m                   £2,150,000
+
+  2       Planning obligations                   10,000 × £150                  £1,500,000
+
+  2       Interest                               £25.15m × (1.10^1.125^ − 1)    £2,846,566
+
+  2       Required profit                        15% × £120m                    £18,000,000
+
+  **2**   **Total costs**                                                       **£45,996,566**
+
+  **3**   **Surplus for land at completion**     **£120m − £45.997m**           **£74,003,434**
+
+  **4**   **Present value, 2.25 years at 10%**   **× 0.8070**                   **£59,719,798**
+
+  **4**   **Less purchaser's costs**             **÷ 1.068**                    **£55,917,414**
+  ------------------------------------------------------------------------------------------------
+
+The residual land value is therefore about £55.9m. Dividing by 1 plus purchaser's costs is often the final step in a development appraisal used to calculate land value (see Section 6).
+
+Interest on the non-land costs is charged for only half the development period (1.125 years). Because costs are assumed to be spread evenly, on average they are borrowed for half the time since they are neither all borrowed at the start nor all at the end. Two conventions are common, and they give different answers. For non-land costs of £25m over three years at 10%:
+
+\(a\) All costs for half the period: £25m × \[(1.10)^1.5^ − 1\] = £3,842,243
+
+\(b\) Half the costs for the whole period: £12.5m × \[(1.10)^3^ − 1\] = £4,137,500
+
+The land itself is assumed to be bought at the start and financed for the whole period, which is why the surplus is discounted for the full 2.25 years.
+
+The simple residual makes a number of implicit assumptions:
+
+-   all revenue is received at the end of the development period;
+-   non-land costs are spread evenly over the period;
+-   all costs are paid from borrowed funds;
+-   profit is a fixed percentage of cost or value;
+-   costs and values stay at today's levels (an implied forecast of zero inflation); and
+-   the project starts immediately.
+
+Reality is often different. Costs may be front-loaded (for example, demolition and remediation) or back-loaded (for example, fit-out); revenue may arrive in phases; developers almost always have to put in some of their own money (see the chapter on financing real estate development); costs and values may change during the project; and developers may focus on IRR rather than simple profit ratios.
+
+Because land is a residual, the result can be very sensitive to the main inputs.
+
+**Table 6:** Sensitivity of the residual land value to changes in key inputs
+
+  ------------------------------------------------------------------------
+  Change to one input                    Residual land value    Change
+  -------------------------------------- ---------------------- ----------
+  None (base case)                       £55.9m                 --
+
+  Rent falls 10% (to £675)               £48.2m                 −13.8%
+
+  Yield moves out to 5.5%                £48.9m                 −12.5%
+
+  Required profit rises to 20% of GDV    £51.4m                 −8.1%
+
+  Construction costs rise 10%            £54.1m                 −3.3%
+  ------------------------------------------------------------------------
+
+Strengths:
+
+-   quick, transparent and relatively easy to explain to non-specialists;
+-   needs few inputs;
+-   still widely used, so results can be compared with market practice;
+-   shows the core residual principle clearly;
+-   for short, simple schemes the simplifications may not matter much.
+
+Weaknesses:
+
+-   a crude treatment of timing and finance;
+-   cannot readily handle phased revenue, uneven costs or equity contributions;
+-   profit is a fixed margin that ignores the length of the project;
+-   no IRR can be calculated.
+
+### 5.3 Method 2: the cash flow with a profit margin and finance
+
+The development programme is set out period by period, usually monthly or quarterly, and costs are placed in the period they are expected to be paid. Finance can then be dealt with in one of two ways. Interest can be charged explicitly on the cumulative outstanding balance in each period, or the net cash flow can be discounted at the cost of finance. The two approaches give the same answer, and discounting is often simpler. The developer's profit is still a fixed margin, deducted at the end. In the case study below, the net cash flow (after deducting profit) is discounted at the finance rate of 10% per annum, so the interest is implicit in the discounting rather than shown as a separate line.
+
+For the case study, costs are timed as follows: pre-construction costs in quarters 1--2, planning obligations on commencement in quarter 3, construction evenly over quarters 3--8, fees evenly over quarters 1--8, and sale at the end of quarter 9.
+
+Strengths:
+
+-   reflects the expected timing of costs and revenue;
+-   can handle phased sales, front- or back-loaded costs, and inflation;
+-   finance costs are calculated more accurately (albeit they should not be included!);
+-   widely accepted by lenders and used in viability appraisals in the planning system, and available in standard software.
+
+Weaknesses:
+
+-   profit is still a fixed margin that ignores the length of the project;
+-   it usually assumes 100% debt at a single rate, so the equity contribution and its higher cost are not modelled.
+
+**Table 7:** Quarterly cash flow with a profit margin and finance
+
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Quarter**                            **0**    **1**            **2**            **3**            **4**            **5**            **6**            **7**            **8**            **9**             **Total**
+  -------------------------------------- -------- ---------------- ---------------- ---------------- ---------------- ---------------- ---------------- ---------------- ---------------- ----------------- -----------------
+  **Pre-construction (£)**               --       750,000          750,000          --               --               --               --               --               --               --                **1,500,000**
+
+  **Construction (£)**                   --       --               --               3,333,333        3,333,333        3,333,333        3,333,333        3,333,333        3,333,333        --                **20,000,000**
+
+  **Professional fees (£)**              --       268,750          268,750          268,750          268,750          268,750          268,750          268,750          268,750          --                **2,150,000**
+
+  **Planning obligations (£)**           --       --               --               1,500,000        --               --               --               --               --               --                **1,500,000**
+
+  **Total costs (£)**                    --       1,018,750        1,018,750        5,102,083        3,602,083        3,602,083        3,602,083        3,602,083        3,602,083        --                **25,150,000**
+
+  **Revenue (£)**                        --       --               --               --               --               --               --               --               --               120,000,000       **120,000,000**
+
+  **Profit at 15% of GDV (£)**           --       --               --               --               --               --               --               --               --               −18,000,000       **−18,000,000**
+
+  **Net cash flow (£)**                  **--**   **−1,018,750**   **−1,018,750**   **−5,102,083**   **−3,602,083**   **−3,602,083**   **−3,602,083**   **−3,602,083**   **−3,602,083**   **102,000,000**   **76,850,000**
+
+  **Discount factor at 10% per annum**   1.0000   0.9765           0.9535           0.9310           0.9091           0.8877           0.8668           0.8464           0.8264           0.8070            
+
+  **Discounted cash flow (£)**           *--*     *−994,763*       *−971,340*       *−4,750,103*     *−3,274,621*     *−3,197,517*     *−3,122,229*     *−3,048,713*     *−2,976,928*     *82,312,659*      **59,976,444**
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+The present value of the net cash flow at the finance rate is £59,976,444. Dividing by 1.068 for purchaser's costs gives a residual land value of about £56.2m. Interest on the building costs is £2.53m, slightly less than the simple residual's £2.85m, because the assumed programme pushes most construction spending later. Re-timing costs -- for example, front-loading demolition -- would change the answer, which the simple residual cannot capture.
+
+### 5.4 Method 3: DCF with a target rate of return
+
+The same cash flow is used, but with no finance line and no profit line. Instead, the net cash flow is discounted at the developer's target rate of return (the hurdle IRR), which is intended to cover both the cost of capital and the reward for risk. The present value is the maximum that can be paid for the land, including purchaser's costs. If the land price is already known, the method gives the scheme's NPV at the target rate, or its IRR.
+
+Using a target return of 20% per annum (4.664% per quarter), the cash flow is presented in Table 8.
+
+This is very close to the land values produced by Methods 1 and 2 (£55.9m and £56.2m). That is to be expected. If the land is bought at the Method 1 value, the scheme's IRR before finance is about 20% per annum, so a 15% margin on GDV over 27 months is implicitly assuming a target return of around 20% per annum. Crosby, Devaney and Wyatt (2018) describe this as the implied IRR in conventional residual valuations. The result is, however, sensitive to the target rate chosen. At a target return of 16.3% per annum (3.854% per quarter), for example, the land value would rise to about £60.4m, an increase of over 8%.
+
+Strengths:
+
+-   consistent with mainstream finance theory, which holds that investment decisions should be based on achieving a target rate of return;
+-   treats time and risk explicitly, so longer or riskier schemes can be required to earn more;
+-   produces IRR and NPV, so schemes of different length and size can be compared;
+-   avoids double-counting finance and profit.
+
+Weaknesses:
+
+-   choosing the target rate is difficult and contested, and small changes can move land value a lot;
+-   the output may be less intuitive for landowners, planners and some lenders;
+-   IRR can mislead when cash flows change sign more than once;
+-   it is not standard practice, so results may be harder to benchmark against the market.
+
+**Table 8:** Quarterly discounted cash flow at a 20% target rate of return
+
+  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Quarter**                                                 **0**    **1**            **2**            **3**            **4**            **5**            **6**            **7**            **8**            **9**             **Total**
+  ----------------------------------------------------------- -------- ---------------- ---------------- ---------------- ---------------- ---------------- ---------------- ---------------- ---------------- ----------------- -----------------
+  **Pre-construction (£)**                                    --       750,000          750,000          --               --               --               --               --               --               --                **1,500,000**
+
+  **Construction (£)**                                        --       --               --               3,333,333        3,333,333        3,333,333        3,333,333        3,333,333        3,333,333        --                **20,000,000**
+
+  **Professional fees (£)**                                   --       268,750          268,750          268,750          268,750          268,750          268,750          268,750          268,750          --                **2,150,000**
+
+  **Planning obligations (£)**                                --       --               --               1,500,000        --               --               --               --               --               --                **1,500,000**
+
+  **Total costs (£)**                                         --       1,018,750        1,018,750        5,102,083        3,602,083        3,602,083        3,602,083        3,602,083        3,602,083        --                **25,150,000**
+
+  **Revenue (£)**                                             --       --               --               --               --               --               --               --               --               120,000,000       **120,000,000**
+
+  **Net cash flow (£)**                                       **--**   **−1,018,750**   **−1,018,750**   **−5,102,083**   **−3,602,083**   **−3,602,083**   **−3,602,083**   **−3,602,083**   **−3,602,083**   **120,000,000**   **94,850,000**
+
+  **Discount factor at 20% per annum (4.664% per quarter)**   1.0000   0.9554           0.9129           0.8722           0.8333           0.7962           0.7607           0.7268           0.6944           0.6635            
+
+  **Discounted cash flow (£)**                                **--**   **−973,357**     **−929,987**     **−4,450,016**   **−3,001,736**   **−2,867,987**   **−2,740,198**   **−2,618,102**   **−2,501,447**   **79,620,233**    **59,537,402**
+  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+The present value is £59,537,402, giving a residual land value of about £55.7m after dividing by 1.068.
+
+### 5.5 Fixed profit margins
+
+Consider two schemes. Scheme A takes one year, has a GDV of £10m and costs of £5m. Scheme B takes five years, with the same GDV and costs. A fixed margin of, say, 20% of GDV treats them as equally attractive, but Scheme B ties up capital for five times as long and is likely to carry more market risk. The consequences of ignoring this could be:
+
+-   none -- if input uncertainty is very large, a more theoretically robust model may not produce a less uncertain estimate of land value;
+-   limited -- for short projects of around one year, the simplification may matter little;
+-   underbidding -- potentially rewarding projects are rejected and the firm loses opportunities;
+-   overbidding -- potentially loss-making projects are accepted and the firm makes losses.
+
+### 5.6 Notional finance costs and profit
+
+Methods 1 and 2 assume that the developer borrows all of the money needed, including the land, and puts in none of its own capital. In practice this is likely to be extremely rare, and many of the large UK housebuilders currently fund development largely from their own cash. Corporate finance theory also holds that the investment decision and the financing decision should be kept separate, so finance costs would not normally be included when valuing a project (McAllister, 2026).
+
+One consequence is that, if the land is bought at the appraised value and the notional loan is never taken out, the finance allowance becomes an additional source of profit for the developer. In the case study, the appraisal deducts £18m of profit (15% of GDV) and about £17.1m of notional interest on the land and building costs. If the scheme were funded entirely with equity, the developer's profit would be about £35.1m -- roughly 29% of GDV rather than 15%. McAllister (2026) finds the same effect in a smaller example. A site appraised using a 20% profit margin on GDV and £1.5m of notional finance produces a profit of £6m, or 26.7% of GDV, once the notional loan is removed.
+
+A related point is that, if the developer is assumed to invest nothing, measures such as the IRR, equity multiple and return on capital employed cannot be calculated from the developer's perspective at all. The cash flow usually has to be rebuilt without the notional finance before these measures can be estimated, and doing so changes the profit margin itself.
+
+### 5.7 Timing, profit margins and returns
+
+Because profit margins ignore the time value of money, schemes with identical costs, revenues and margins can produce very different returns on the capital invested. McAllister (2026) illustrates this with a hypothetical scheme that has revenues of £22.5m, non-land costs of £8m and land costs of £8.5m in every version; only the timing of the cash flows, or the share taken by land, changes.
+
+***\
+***
+
+**Table 9:** How timing affects returns when profit margins are unchanged
+
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Version of the scheme**                           **Developer's profit**   **Profit on GDV**   **Capital invested**   **Equity multiple**   **IRR (per annum)**
+  --------------------------------------------------- ------------------------ ------------------- ---------------------- --------------------- ---------------------
+  **Two years, sold on completion (base case)**       £6.0m                    26.7%               £15.5m                 1.39                  22.9%
+
+  **Revenue received in six quarterly instalments**   £6.0m                    26.7%               £10.5m                 1.57                  42.5%
+
+  **Phased, with land of £2.5m rather than £8.5m**    £6.0m                    26.7%               £5.8m                  2.03                  Over 90%
+
+  **One year, sold on completion**                    £6.0m                    26.7%               £14.5m                 1.41                  53.4%
+
+  **Four years, sold on completion**                  £6.0m                    26.7%               £16.0m                 1.38                  11.3%
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Source: McAllister (2026).
+
+A few patterns stand out:
+
+-   profit and profit margins do not change at all, so a developer relying on them alone would be indifferent between these versions;
+-   the IRR is highly sensitive to timing -- halving the development period roughly doubles it, and extending the period from two to ten years reduces it from over 23% to just over 4% per annum;
+-   the equity multiple responds to how much capital is tied up (for example, when phased sales fund later costs) but hardly at all to the length of the project;
+-   where land is a small share of total costs and sales are phased, as is often the case in volume housebuilding, an apparently reasonable margin may imply a very high IRR.
+
+The practical implication is that appraisals based on a fixed margin may tend to overvalue land for long projects and undervalue it for short ones, and, where they are used in viability appraisals in the planning system, could give policy makers misleading signals.
+
+### 5.8 The methods compared
+
+**Table 10:** The three appraisal methods compared
+
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+                                    **Simple residual**                         **Cash flow with margin and finance**                                          **DCF with target return**
+  --------------------------------- ---------------------------------------- -- ------------------------------------------------------------------------------ -------------------------------
+  **Timing of costs and revenue**   Assumed (costs even, revenue at end)        Explicit, period by period                                                     Explicit, period by period
+
+  **Finance**                       Approximated (half-period convention)       Charged on the outstanding balance, or by discounting at the cost of finance   Implicit in the discount rate
+
+  **Profit**                        Fixed margin on cost or GDV                 Fixed margin on cost or GDV                                                    Target IRR
+
+  **Main outputs**                  RLV; profit; profit on cost or GDV          RLV; profit; profit on cost or GDV; can report IRR                             RLV; NPV; IRR
+
+  **Case study land value**         £55.9m                                      £56.2m                                                                         £55.7m (at 20% IRR per annum)
+
+  **Theoretical standing**          Weak                                        Weak                                                                           Strong
+
+  **Use in practice**               Common, especially for quick land bids      Widely used in practice and in viability appraisals in the planning system     Used, but not standard
+
+  **Likely best suited to**         Quick checks; short, simple schemes         Most schemes; lender submissions                                               All projects
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+### 5.9 The persistence of convention-based methods
+
+Unlike real estate investment, where a single DCF approach is standard, development appraisal has no single dominant model. McAllister (2026) argues that the methods are best understood as bundles of performance metrics and modelling assumptions rather than simply as alternative ways of calculating a land value. Choosing a method is, in effect, choosing a target performance measure, together with assumptions about finance and timing. The relationship is recursive in that the target measure shapes the method, the method shapes the land value, and the land value shapes the other performance estimates the model produces.
+
+On this view there are two broad paradigms:
+
+-   a convention-based approach rooted in valuation practice, using heuristic assumptions such as universal debt funding and fixed profit margins that were computationally convenient when appraisals were done 'by hand';
+-   a finance-theoretic approach that applies risk-adjusted target returns such as the IRR to project or equity cash flows, in line with mainstream investment analysis.
+
+Several reasons may help to explain why the convention-based approach persists:
+
+-   for smaller developers working on short projects of one or two years, the time value of money may matter relatively little, so there may be limited benefit from more sophisticated techniques;
+-   profit margins and notional finance are embedded in professional guidance, specialist software and teaching materials and, in the UK, in viability appraisals used in the planning system;
+-   setting a defensible target IRR is difficult, and surveys of practice suggest that NPV is rarely treated as an important output (Crosby, Devaney and Wyatt, 2020).
+
+McAllister (2026) describes this as a kind of "Galápagos effect": calculative practices that evolved within a relatively closed professional and regulatory setting, insulated to some extent from the capital market pressures that pushed investment appraisal towards finance theory. The distortions are likely to be greatest in medium- and long-term phased schemes where land is a relatively small share of total costs.
+
+## 6. Treating transaction costs
+
+Deducting purchaser's transaction costs is often the final step in a development appraisal used to calculate land value. Because these costs are a percentage of the land price itself, the calculation needs some care.
+
+Buying real estate involves Stamp Duty Land Tax (in England), agent's fees, legal fees and the cost of due diligence surveys. Together these are typically assumed to amount to 6.7--6.8% of the price paid. Selling costs (agent's and legal fees) tend to vary more with lot size and can range from 0.5% to 2% of the price.
+
+The difficulty is that purchaser's costs are a percentage of the land value -- and the land value is the unknown we are trying to find. It is a matter of working out an unknown from two knowns. If an appraisal shows £10,680,000 available for land including acquisition costs of 6.8%, the land value x must satisfy:
+
+**x + 0.068x = £10,680,000, so x = £10,680,000 ÷ 1.068 = £10,000,000**
+
+The land price is £10m and the purchaser's costs are £680,000. Dividing by 1 plus the cost rate is correct; deducting 6.8% of the total (which would give £9,953,760) is a common error.
+
+Transaction costs can appear in several places in an appraisal:
+
+-   land acquisition -- the final step in a development appraisal used to calculate land value is often to divide the amount available for land by 1.068;
+-   gross development value -- UK investment yields are calculated with purchaser's costs added to the price, so a completed office let at £6m per annum and sold at a 5% yield would be worth £6m ÷ 0.05 ÷ 1.068 = £112.4m net, not £120m (the case study in Section 5 ignores this for simplicity; including it would reduce the land value substantially);
+-   sales fees -- the developer's own selling costs, deducted from GDV.
+
+Three short worked examples show how this works in practice:
+
+-   If £7,000,000 is available for land after all other costs, including a developer's return of 3.854% per quarter, and purchaser's costs are 6.8%, the land price is £7,000,000 ÷ 1.068 = £6,554,307. The purchaser's costs of £445,693 are 6.8% of that price.
+-   If an office block's net sale proceeds are £20m after a 1% sales fee, the sale price was £20m × 1.01 = £20.2m.
+-   If that office block's rent is £1,200,000, the yield used to set the price is found by adding purchaser's costs to the price to give the total investment (£20.2m × 1.068 = £21,573,600), so the yield is £1.2m ÷ £21.57m = 5.56%.
+
+## 7. Key points {#key-points-1}
+
+-   Development appraisals are financial models used mainly to estimate land values and to measure the financial performance of development projects.
+-   Appraisal rests on the residual principle: site value = development value − (development costs + profit), and profit = development value − (development costs + site cost).
+-   Appraisal requires both technique and market knowledge. Inputs range from near-facts to hard-to-evidence forecasts, and sites without planning consent usually add further uncertainty.
+-   Land value tends to be highly geared. Small changes in rent or yield can produce much larger changes in the residual.
+-   The simple residual is quick and transparent but makes strong assumptions about timing, finance and profit.
+-   The cash flow with a profit margin and finance handles timing more realistically but still treats profit as a fixed margin and assumes all funding is borrowed.
+-   The DCF with a target rate of return is generally regarded as the theoretically robust approach because it prices time and risk explicitly, but choosing the target rate can be difficult.
+-   The choice of method is, in effect, a choice of performance measure. Profit margins ignore timing, so schemes with the same margin can have very different IRRs, and land for long projects may tend to be overvalued.
+-   Notional finance costs in conventional appraisals can act as disguised profit when the developer does not actually borrow.
+-   Appraisal profit margins are not directly comparable with the margins developers report in their accounts.
+-   Deducting purchaser's costs is often the final step in calculating land value; it is done by dividing by 1.068, not by deducting 6.8%.
+
+## References {#references-1}
+
+Crosby, N., Devaney, S. and Wyatt, P. (2018) The implied internal rate of return in conventional residual valuations of development sites. *Journal of Property Research*, 35(3), pp. 234--251.
+
+Crosby, N., Devaney, S. and Wyatt, P. (2020) Performance metrics and required returns for UK real estate development schemes. *Journal of Property Research*, 37(2), pp. 171--193.
+
+McAllister, P. (2026) Land valuation, appraisal techniques and performance metrics. *Journal of European Real Estate Research* (forthcoming).
+
+McAllister, P. (n.d.) *Development appraisals: uses, models and foundations*. Lecture slides, University of Reading.
+
+McAllister, P. (n.d.) *Development appraisal: required knowledge and model inputs*. Lecture slides, University of Reading.
+
+McAllister, P. (2024) *Introduction to development appraisal: the simple residual approach*. Lecture slides, University of Reading.
+
+McAllister, P. (n.d.) *Incorporating transaction costs in development appraisals*. Lecture slides, University of Reading.

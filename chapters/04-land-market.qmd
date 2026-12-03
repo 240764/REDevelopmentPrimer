@@ -1,0 +1,691 @@
+# The Development Land Market
+
+::: {.content-visible when-format="html"}
+![](../images/ch4/cover.png){.chapter-cover fig-alt="Cover page for The Development Land Market"}
+:::
+
+## 1. Introduction
+
+Land is the one input a developer cannot manufacture. It is also traded in a private, opaque and thinly traded market. This chapter explains how that market is structured, who takes part, how land changes hands and why its operation remains contested. Development land markets perform a critical economic function because they determine not only who owns land but also whether land is transformed into new housing, commercial space and infrastructure. Unlike markets for investment property, where transactions primarily redistribute ownership of existing assets, development land markets shape future patterns of land use and built form. The efficiency with which these markets allocate land between competing uses therefore has important implications for housing supply, urban growth and economic productivity.
+
+However, development land markets do not simply allocate land to its highest-value use through a straightforward process of price competition. Development potential is contingent upon planning permissions, infrastructure provision, capital availability and the actions of multiple market participants. Consequently, development land markets can be understood as mechanisms for coordinating investment, planning and risk-bearing as much as mechanisms for transferring ownership.
+
+Acquiring land is a key operational capability for any developer. Without a pipeline of suitable sites, a housebuilder or commercial developer has nothing to build on, however strong its construction, design or sales functions. Land is also where a large share of development risk and development value sits.
+
+Land is rarely a finished product when it is bought. Often, it is better thought of as a semi-finished raw material that needs further transformation before it can be used for residential or commercial real estate production. That transformation may involve obtaining planning consent, assembling ownerships, removing legal constraints, remediating the ground and installing roads, utilities and social infrastructure.
+
+The development land market is also diverse. Landowners vary enormously in scale, development expertise and time horizon ranging from farmers and traditional estates to utilities, government departments and pension funds. Buyers range from sole-trader builders to FTSE-listed housebuilders, master developers and specialist land promoters backed by global investors. Acquiring land is often a highly competitive process. Anecdotally, many residential developers make 10, 20 or even 30 unsuccessful offers for every successful one (McAllister, 2023a).
+
+Land availability tends to be a more salient issue in residential than in commercial development. For housebuilders, land is the principal raw material and usually the largest item of inventory. In the single family home sector, every home completed uses up a plot, so output can only be sustained by a continuous flow of new sites. Commercial development tends to be more episodic and led by occupier and investor demand for particular buildings in particular locations. Many commercial schemes redevelop or refurbish existing sites, and the binding constraints are more often pre-letting, finance and viability than the supply of land itself. It is also residential land that has attracted sustained policy scrutiny, over land banking, build-out rates and competition.
+
+For these reasons, the chapter focuses mainly on the market for residential development land in England, where most of the evidence lies. Many of the principles apply equally to commercial and mixed-use land. Where the US and other markets operate differently, those differences are used to show that the UK model is one choice among several rather than a natural state of affairs. The UK focus of the chapter partly reflects the author\'s comfort zone, but it also reflects the available evidence. Surprisingly little research has examined the organisation of development land markets in many countries, meaning that our understanding of alternative systems often remains limited. Nevertheless, international experience suggests that there are many different ways of organising the processes through which land is owned, assembled, serviced, financed and brought forward for development.
+
+**Core Content**
+
+Having read this chapter, hopefully you should have a better understanding of:
+
+-   why the attributes of land make its market private, opaque and costly to transact in;
+
+-   the differences between immediate, strategic and promotional land, and between serviced and unserviced land;
+
+-   who the main participants in the development land market are and the roles they play;
+
+-   the main methods used to acquire and dispose of development land;
+
+-   why specialist land promoters have grown since the Global Financial Crisis (GFC);
+
+-   how brokerage practices shape the flow of information in land transactions;
+
+-   the evidence in the long-running debate about housebuilders\' land banks, including how the UK compares with other countries.
+
+## 2. Land as an asset and the nature of its market
+
+Land shares the defining attributes of built real estate, but usually in a more extreme form. It is:
+
+-   **Relatively illiquid** -- it cannot be sold or acquired quickly without a price penalty.
+
+-   **Heterogeneous** -- no two sites are the same in physical, legal, planning or locational terms.
+
+-   **Spatially fixed** -- transactions are inherently local, so privileged local knowledge can be a source of competitive advantage and its absence a barrier to entry.
+
+-   **Lumpy and complex** -- sites often come in large indivisible units whose value depends on many interacting constraints.
+
+-   **Traded in a private, decentralised market** -- there is no central exchange.
+
+-   **Subject to limited (but improving) transparency** -- especially for sites without planning consent.
+
+-   **Costly and slow to transact** -- with high search costs, high transaction costs and protracted transaction periods.
+
+### 2.1 Search, bargaining and information
+
+In a decentralised market, traders must pay to search for trading partners, and once a buyer and seller meet, they must bargain to set a price. For the land buyer, forming a bid is information-intensive. Before bidding, a buyer needs information across five broad areas (Britton and McAllister, 2019):
+
+**Table 1. Information needed to evaluate development land**
+
+  ------------------------------------------------------------------------------------------------------------------------------------
+  Information area                    Examples
+  ----------------------------------- ------------------------------------------------------------------------------------------------
+  Local real estate market            Current and projected supply and demand, recent prices, attributes of transacted land
+
+  Physical                            Soil, topography, drainage, flooding, vegetation, wildlife, contamination, existing structures
+
+  Legal                               Leasehold interests, third-party rights, boundaries, party walls, disputes, rights of light
+
+  Infrastructure                      Access, utilities, services
+
+  Planning                            Policy, planning history, precedents
+  ------------------------------------------------------------------------------------------------------------------------------------
+
+These needs, combined with heterogeneity and information asymmetry between buyers and sellers, make it hard to trade land without information intermediaries. Development land brokers (section 5) are central to search and matching, and to the evaluation, negotiation and management of transactions.
+
+### 2.2 Transaction costs and time
+
+Some direct transaction costs are captured in standard appraisal assumptions. In the UK, transaction fees of roughly 1.5%--1.75% of the price typically cover broker\'s fees, legal due diligence and the cost of surveys and reports (McAllister, 2023a). Indirect costs -- especially the cost of searching for and evaluating sites -- are harder to quantify but potentially substantial, particularly in unfamiliar locations. All else equal, higher transaction costs are expected to reduce asset prices.
+
+Transactions take a long time because assets must be marketed, a price agreed, a complex and unique asset evaluated, and the legal formalities executed. The single biggest reason for long transaction times is the volume of information that must be gathered and assessed before ownership can change.
+
+### 2.3 Markets as social constructions
+
+Micro-economic theory treats information as central to market efficiency. In a perfectly competitive market, buyers and sellers have full and instant knowledge of prices, products are identical and there are no barriers to entry. Land markets are far from this ideal. A large part of the debate about volume housebuilders\' behaviour is framed around concerns about oligopsony -- a small number of powerful buyers. Housebuilders are sellers in the (competitive) housing market but buyers in the land market, and the two markets behave quite differently.
+
+Economic sociology offers a complementary lens. Markets are not natural phenomena but \"have to be actively created and maintained\" (Rydin, 2016, 7). Through repeated practices, routines and standardised procedures, participants constitute and reconstitute the market (Preda, 2006). Like financial markets, land markets can be seen as socio-technical regimes with \"strong insider-outsider distinctions, membership criteria, and interiorised forms of monitoring and regulation\" (Knorr-Cetina, 2012, 122--124). This perspective helps explain why methods of sale, the role of brokers and levels of transparency differ so much between land and other real estate markets, and between countries.
+
+## 3. Categories of development land
+
+Development land is conventionally classified by how soon it can be built on. In the UK the key criterion is planning status. Terminology is not used consistently, so it pays to check how each source defines its terms.
+
+### 3.1 Immediate (short-term) land
+
+Also called \'shovel ready\', market, operational or current land. Operational works could start within a short timeframe, and there are no significant planning, physical or legal constraints. It is typically land that already has planning consent. Even so, conditions, infrastructure or legal issues may still delay a start. The large UK volume housebuilders typically hold several years\' supply of short-term land (see section 11).
+
+### 3.2 Strategic (long-term, forward) land
+
+Land with development potential that does not yet have planning consent for its highest and best use. Strategic land needs promotion, management and investment before that potential can be realised. This involves promotion through the plan-making and planning application process, and sometimes substantial spending on on-site and off-site infrastructure. UK housebuilders typically rely on converting strategic land into short-term land for around 30%--50% of their completions (McAllister, 2023b). Most strategic land held by large housebuilders is controlled through option agreements rather than owned.
+
+### 3.3 Promotional land
+
+Following acquisitions of land promotion businesses, some housebuilders now report a separate \'promotional land bank\'. Barratt\'s 2022 annual report, after the acquisition of Gladman, recorded a substantial promotional land portfolio, reported separately from its strategic land (McAllister, 2023b). This is typically land without consent that is subject to a promotion agreement and will be sold competitively once consent is obtained.
+
+### 3.4 Serviced and unserviced land
+
+A second classification concerns infrastructure:
+
+-   **Serviced land** needs no substantive spending on on-site or off-site statutory utilities (telecoms, drainage, sewerage, water, gas, electricity) or highways.
+
+-   **Unserviced land** does. Larger sites may also need new schools, healthcare facilities, community buildings and green infrastructure.
+
+In practice this is a spectrum, not a binary. Master developers specialise in moving large sites along it, turning unserviced, strategic land into \'serviced, clean, developable\' parcels (section 5).
+
+### 3.5 Why classification matters
+
+Definitions drive what the data appear to show. Housebuilders\' annual reports use a range of labels -- detailed permission, outline consent, resolution to grant, owned, controlled, conditionally or unconditionally contracted, allocated in an emerging plan. Bellway uses three categories rather than two. Persimmon and the Berkeley Group have at times not separated immediate from strategic land. Barratt and Persimmon have previously reported strategic land in acres rather than plots (McAllister, 2023b). Comparisons across firms and over time must therefore be made with care. Classifications of land holdings by firms have varied over time and different firms apply different classifications with different levels and types of detail.
+
+## 4. Who owns and controls development land?
+
+Most land with development potential is not owned by developers. This is the starting point for understanding why the market needs brokers, promoters and contractual structures such as options.
+
+### 4.1 Land ownership
+
+Shrubsole (2019) found that, in England, companies and the public sector (including the Forestry Commission, the Ministry of Defence and infrastructure operators) are the largest identifiable institutional landowners, followed by charities such as the National Trust, the Crown and the Church. Much of the rest is held privately by individuals, families and estates. For land suitable for housing specifically, analysis by Savills for the Callcutt Review (2007) found that non-property companies and the public sector were the main owners, followed by commercial and mixed-use developers. Housebuilders themselves owned only a small share.
+
+Housebuilders therefore buy land from a very diverse set of owners: public sector and not-for-profit bodies (education, NHS, MoD, local authorities, infrastructure operators); traditional estates and charities; corporate owners such as utilities, retailers, mining companies and manufacturers; real estate investors; agricultural users; promoters (in partnership with any of these); and master developers and other developers.
+
+### 4.2 Control of strategic land
+
+Ownership and control are not the same. Option, promotion and conditional agreements allow a developer or promoter to control land it does not own. Savills\' (2016) analysis of Glenigan planning data found that most strategic land was controlled by organisations other than housebuilders: other developers, promoters and investors, other private sector owners and the public sector. Housebuilders controlled little strategic land at the pre-application stage, but became the largest single group once outline consent had been granted. In other words, they become more involved as planning risk falls.
+
+McAllister, Shepherd and Wyatt (2022) reached a similar conclusion from a year of Glenigan data on large residential sites granted outline consent. Housebuilders accounted for a minority of consented plots and specialist land promoters for only a very small share. Most were promoted by a wide range of landowners, developers, investors and public bodies for which land promotion is usually one activity among many (see section 8).
+
+## 5. Market participants
+
+The main participants are landowners (the main sellers), developers (the main buyers), specialist intermediaries who add value to land before it is sold, and brokers who match buyers and sellers. Each group is itself diverse in scale and scope, and the boundaries between them are blurred.
+
+**Table 2. The main participants in the development land market**
+
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Participant                          Main role                                                                                                            Examples
+  ------------------------------------ -------------------------------------------------------------------------------------------------------------------- ----------------------------------------------------------------------------------------------------------------
+  Landowners                           Main sellers. Vary in scale, expertise and time horizon                                                              Farmers, traditional estates, the Church, charities, utilities, MoD, local authorities, investors
+
+  Housebuilders (builder-developers)   Main buyers of immediate land. Buy or control strategic land                                                         Barratt Redrow, Taylor Wimpey, Persimmon, Bellway, Berkeley, Vistry; private firms such as Miller, CALA, Bloor
+
+  Master developers                    \'Open up\' large sites through planning, site preparation and hard and soft infrastructure. Sell serviced parcels   Urban & Civic, Harworth. In the US, Forestar
+
+  Land promoters                       Promote land through planning, usually in partnership with owners, and sell consented land competitively             Gladman (now Barratt), Catesby, Richborough, Hallam Land, Wallace Land (now Miller)
+
+  Development land brokers             Market and sell land for owners (on-market) or introduce sites to buyers (off-market)                                Large multi-service advisory firms. Small \'intro agents\' and sole traders
+
+  Data intermediaries                  Aggregate public and private data to help buyers find and evaluate sites                                             LandTech, REalyse, Glenigan
+
+  Other buyers                         Increasingly compete for land                                                                                        Housing associations building for market sale, build-to-rent investors
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+### 5.1 Master developers
+
+Master developers specialise in the capital-intensive process of \'opening up\' large development sites. They invest in planning promotion, site preparation and on- and off-site infrastructure, then sell \'serviced, clean, developable\' parcels to housebuilders and other developers. Master development grew as a standalone activity after the GFC, as volume housebuilders became less keen to take on large, long-term, multi-phase sites themselves (CBRE, 2020). The main differences from land promoters are scale and the provision of strategic infrastructure.
+
+### 5.2 Land promoters
+
+Land promoters use expertise in the planning system to secure consent on land, typically under a promotion agreement with the owner. When consent is obtained, the land is sold on the open market and the promoter takes a share of the proceeds. The sector is discussed in section 8.
+
+### 5.3 Development land brokers
+
+There is no consistent terminology. \'Land agent\' can mean a rural estate manager or a development land intermediary. \'Development agent\' is also used commonly. Two broad types of brokerage operate (McAllister, 2020):
+
+-   **On-market sales** are usually run as competitive, informal tenders (\'best bids\') by large, multi-service real estate advisory firms acting only for the seller. Unlike in the commercial investment market, large housebuilders usually do **not** appoint a broker to act for them when buying on-market land.
+
+-   **Off-market sales** often involve individual brokers or small firms -- \'intro agents\' -- who identify potential sites and introduce them to a housebuilder (or, for strategic land, a promoter) to negotiate exclusively with the owner. The intro agent\'s initial relationship may be with the landowner, yet the agent often ends up acting for the buyer.
+
+### 5.4 A changing cast
+
+The cast of buyers is evolving. For instance, commercialised housing associations have built for market sale. L&Q, for example, built a significant share of its homes for market sale (McAllister, 2023a). Build-to-rent investors, private equity and global institutions have become more active, including through ownership of housebuilders (Miller Homes by Apollo) and promoters (Catesby via Urban & Civic, now owned by the Wellcome Trust).
+
+**5.5 The sorting of sites and developers**
+
+Smaller housebuilders sometimes complain that they cannot compete with large firms for land. The CMA (2024) accepted that SME builders may face some disadvantages (section 11.4). Part of the problem may be the supply of small sites, not competition from large firms. A plan that allocates most of its housing to a few large strategic sites leaves little for small firms. This is one reason English planning policy requires local authorities to identify land for at least 10% of their housing requirement on sites of no more than one hectare.
+
+In practice, firms of different sizes are often not competing for the same sites. Sites and developers tend to sort into one another. Each type of developer seeks out sites that fit its business model, so the site tends to fit the developer, not the developer the site. The reasons are expected to be mainly operational.
+
+-   **Scale and overheads.** A volume housebuilder carries significant overheads, including land, planning, technical and sales teams. Much of the cost of appraising, buying and managing a site is fixed whatever its size, so large sites are more likely to be economic for firms with high fixed costs. In the residential development sector, many large firms will not look at sites below a minimum number of dwellings.
+
+-   **Product.** Large firms also prefer to build standard house types at volume, often on greenfield sites. Small infill plots, awkward urban sites, conversions and bespoke or higher-specification schemes often suit a smaller firm's more flexible product and local knowledge better.
+
+-   **Capital and risk.** Large sites usually need substantial upfront spending on infrastructure and planning obligations and can take years to build out. Usually, only firms with strong balance sheets, or master developers, can absorb the associated inventory risk.
+
+-   **Diversification.** A large firm with dozens of sites across several regions can absorb a delay or a fall in prices on any one of them. For a small firm, a single large site could make up most of its portfolio, so the same specific risk could threaten the whole business.
+
+-   **Planning status.** Large firms and promoters dominate strategic land that needs long and relatively costly promotion through the plan-making system. Smaller firms tend to buy land closer to consent, or small windfall sites that come forward outside a development plan.
+
+The result is a fairly segmented land market. Volume housebuilders compete mainly with one another for large consented sites and for strategic land to control by option. Regional and medium-sized firms compete for mid-sized sites. SME builders compete with each other for small sites, and self-builders and custom builders for individual plots. The segments may overlap at the margins but do not form a single market.
+
+Finally, the boundaries between segments are not fixed. Breaking large sites into serviced parcels, as master developers and some promoters do (sections 5.1 and 8.4), can open the sites up to smaller and medium-sized builders. Who competes for land is therefore partly a product of how land is brought forward, not only of the firms themselves.
+
+## 6. How land changes hands
+
+The route land takes from owner to builder depends mainly on whether it already has planning consent. Figure 1 sets out three idealised transaction chains. Actual transactions are often messier...
+
+![Idealised transaction chains · adapted from McAllister (2023a)](../images/ch4/image2.png){width="6.0in" height="3.767856517935258in"}
+
+**Figure 1. Idealised transaction chains for immediate and strategic land**
+
+Source: adapted from McAllister (2023a).
+
+-   With immediate land, the chain is short. The owner decides to sell, a broker markets the site (usually by informal tender) and a housebuilder buys and builds.
+
+-   With strategic land under a promotion agreement, there are two brokered transactions -- one to agree the promotion deal, one to sell the consented land -- with the promoter\'s planning work in between.
+
+-   With strategic land under an option, the housebuilder is both promoter and eventual buyer, so there is only one brokered transaction and no competitive sale at the end.
+
+The number and nature of these steps matter. Each brokered stage is a point where information is exchanged, fees are earned and opportunistic behaviour can arise (section 9). And the choice between promotion and option determines whether the land is eventually priced by competition or by valuation (section 7).
+
+## 7. Methods of acquisition and disposal
+
+Developers and landowners can choose from a range of structures. In the UK, the choice is closely linked to a site\'s planning status. The main methods are:
+
+1.  Unconditional sale -- by private treaty (usually off-market) or informal tender (on-market)
+
+2.  Conditional contract
+
+3.  Sale with overage (clawback)
+
+4.  Option agreement
+
+5.  Promotion agreement
+
+6.  Hybrid option--promotion agreement
+
+7.  Pooling and equalisation agreements
+
+8.  Joint venture
+
+9.  Lot banking (mainly US)
+
+10. Land notes (mainly US)
+
+11. Licence agreements
+
+### 7.1 Unconditional sale
+
+This is the simplest route: the buyer pays the price and takes the land with whatever planning status and risks it has. For consented land, an informal tender run by a large advisory firm is the norm. Bidders submit \'best bids\' by a deadline, but the process is not legally binding, which leaves room for late bids and renegotiation (section 9). Private treaty sales are negotiated one-to-one, often after an introduction by an intro agent.
+
+### 7.2 Conditional contract
+
+The developer agrees now to buy the land in future at a price fixed now, subject to conditions. The most common condition is a planning permission satisfactory to the developer. Others include landlord\'s consent (if leasehold), access rights or the release of restrictive covenants. The developer normally pays the planning costs. Once the conditions are met within the agreed time, the contract becomes unconditional and the buyer must complete. If they are not met, both parties can walk away, and the developer has avoided the cost of buying land it cannot use.
+
+### 7.3 Sale with overage
+
+Also called clawback, uplift or anti-embarrassment clauses. The buyer agrees to pay an additional sum if specified events occur, so the seller keeps a share of any \'windfall\'. Overage can be linked to:
+
+-   **sales proceeds** -- for example, 50% of any proceeds above £20 million; or
+
+-   **permitted density** -- for example, £20,000 for every extra unit gained in an amended planning consent.
+
+### 7.4 Option agreement
+
+The developer pays the landowner a premium at the start of the option period for the exclusive right to buy the land within that period on specified terms. The developer usually pays all the upfront costs of planning promotion. Typical terms are:
+
+-   an initial option payment, commonly in the tens of thousands of pounds;
+
+-   an option period, commonly five years;
+
+-   a price based on an independent valuation at the date of exercise, commonly at a 10%--15% discount (the owner receives 85%--90% of appraised value).
+
+The option is one-sided. The developer does not have to buy, but the landowner must sell on the agreed terms. Conflict tends to arise when the land value has to be agreed.
+
+### 7.5 Promotion agreement
+
+The promoter typically pays a cash premium at the start and then pays all the costs of obtaining consent. When consent is obtained, the land is sold on the open market and the promoter receives a share of the proceeds (the owner commonly receives 85%--90%). The agreement may let the promoter recover its promotion costs from the sale proceeds. The promotion period is again commonly five years. The main attraction for landowners, compared with an option, is that the land is sold competitively and \'best value\' is achieved.
+
+### 7.6 Hybrid option--promotion agreement
+
+Hybrids blend the two. They suit large landholdings that will be developed over an extended period. The housebuilder acts as promoter and option holder but does not buy all the land when consent is obtained. Some parcels are sold on the open market to establish the market price, which then sets the price at which the option is exercised on the remainder. This can offer the \'best of both worlds\' -- an expert, well-funded promoter plus competitive price discovery -- but the housebuilder has little incentive to maximise the price of the parcels it sells.
+
+**Table 3. Option, promotion and hybrid agreements compared**
+
+  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Feature                                 Option agreement                                       Promotion agreement                             Hybrid agreement
+  --------------------------------------- ------------------------------------------------------ ----------------------------------------------- -------------------------------------------------------------
+  Counterparty                            Usually a housebuilder                                 Specialist or non-specialist promoter           Usually a housebuilder
+
+  Upfront payment to owner                Option premium, commonly tens of thousands of pounds   Premium, commonly tens of thousands of pounds   Premium
+
+  Planning costs                          Developer (housebuilder)                               Promoter (often recoverable from proceeds)      Housebuilder
+
+  Typical term                            c\. 5 years                                            c\. 5 years                                     Longer, phased
+
+  Who buys on consent                     The option holder                                      Open market, competitively                      Housebuilder buys part. The rest is sold on the open market
+
+  How price is set                        Valuation at exercise, less a discount                 Competitive sale                                Open-market sales set the price for the option land
+
+  Land owner\'s share                     c\. 85%--90% of appraised value                        c\. 85%--90% of sale proceeds                   Market-based
+
+  Broker\'s sale fee for owner\'s agent   None comparable                                        Typically c. 1% of proceeds                     On parcels sold
+  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+### 7.7 Pooling, equalisation and consortium agreements
+
+These are used where several landowners are involved in one development. Owners pool their land in a holding entity, often a special purpose vehicle or pooling trust, with shares or units in proportion to their contribution. An equalisation agreement divides the sale proceeds so that each owner receives their share regardless of which land is actually developed. Its advantages are that it removes conflict between owners, no owner suffers because their land is designated as open space or highway, and sites that are not viable individually (because of access or servicing problems) can come forward. In the UK it is most likely for groups of contiguous small sites that are not individually viable, or large sites needing costly shared \'opening-up\' infrastructure. Internationally, land readjustment is a common approach to land assembly.
+
+### 7.8 Joint venture
+
+A joint venture is a commercial alliance through which two or more parties share risk and reward. It can be structured through a company, a partnership or a contract. In development, the landowner typically grants rights to the developer to develop the land, often through a development agreement, building agreement or building licence. The developer funds the development, the land is the owner\'s equity contribution, and profits (or losses) are shared as set out in the JV agreement. The profit split may resemble a \'promote\' structure, which is different from a promotion agreement.
+
+### 7.9 Lot banking (US)
+
+Lot banking has become established in the US housing land market over the past two decades. Major homebuilders pursuing \'land-light\' strategies want to reduce the inventory risk of holding large quantities of land. Specialist lot bankers acquire (and may service) development land. The homebuilder pays an upfront premium for the option to buy lots at pre-agreed dates and prices, so it does not own or pay for lots until it is ready to build. Capital tied up in land is minimised, and the homebuilder can walk away if the market deteriorates (see section 12). Lennar's spin-off of Millrose Properties in 2025 created a listed REIT whose main business is lot banking for a single homebuilder.
+
+### 7.10 Land notes (US)
+
+Land notes -- also called purchase money notes, real estate notes or property notes -- are a long-established form of seller financing in land markets in the US. A typical arrangement involves a partial payment upfront, with the rest deferred. The developer pays 10%--30% of the land price upfront prior to construction and the rest, plus interest, over an agreed schedule typically linked to sales. Schedules vary: regular periodic payments; interest-only with a balloon payment (often after three to seven years); full amortisation; lot-release payments tied to the sale of individual lots; seasonal or stepped payments. Some notes include profit participation. They are used by landowners selling to developers and by land developers selling parcels to builders.
+
+### 7.11 Licence agreements (UK)
+
+Licence agreements used by some UK master developers offer a contrast with land notes. Urban & Civic, the UK's largest master developer, has disposed of serviced plots to housebuilders largely through licences rather than outright sales. Instead of paying for the land upfront, the housebuilder is licensed to build on a serviced parcel and pays Urban & Civic a percentage of the sale price of each completed home. Sums due are received "as and when the houses to which they relate are sold", and receipts above the minimums are treated as overage (Urban & Civic, 2018, 2019). In 2019 Urban & Civic had such contracts with 19 housebuilders across five sites, with minimum future receipts of £101.7 million (Urban & Civic, 2019).
+
+Like a land note, the arrangement defers the land payment until homes are built and sold but, whereas a land note is seller debt, a licence is closer to seller equity. Under a land note, the unpaid balance of the price is a debt owed to the seller, repayable with interest whatever revenue the scheme achieves. Under a licence, the landowner (the master developer) keeps an interest in the revenue from the development, and its return depends on the sale prices of the completed homes.
+
+### 7.12 Landowners: choosing a method
+
+The choice depends on the resources and risk preferences of both developer and landowner, the level of planning risk, the extent of site constraints, local real estate values, the nature of the project and market conditions. For the owner of strategic land who believes it has development potential, there are four broad routes (McAllister, 2023a):
+
+1.  sell the land outright to a promoter or housebuilder;
+
+2.  promote it themselves and sell if and when consent is obtained;
+
+3.  partner with a housebuilder through an option agreement;
+
+4.  partner with a promoter through a promotion agreement.
+
+Option and promotion agreements both let owners avoid losses if consent is refused and give them access to planning expertise. Options let housebuilders control land without major capital outlay until consent is secured. Promotion gives promoters a share of the potentially large uplift in land value that consent creates.
+
+A notable feature of modern development land markets is the increasing separation between ownership and control. While legal ownership remains important, many key decisions relating to the promotion, planning and future development of land are exercised through contractual arrangements rather than outright ownership.
+
+This distinction has important implications. The ability to control land through options, promotion agreements or joint venture structures allows developers and promoters to assemble development opportunities while committing relatively little capital. In this sense, development land markets are increasingly markets for development rights and future value creation rather than simply markets for land ownership. For policymakers, understanding who controls land may therefore be as important as understanding who owns it.
+
+## 8. The land promotion sector
+
+Land promotion existed in some form for decades, but the specialist land promotion sector grew and matured rapidly after the GFC. It is now a well-established route for bringing strategic housing land through the planning system.
+
+### 8.1 Why the sector grew
+
+Shepherd, Wyatt and McAllister (2022) identify several reinforcing drivers:
+
+-   **Housebuilders withdrew** temporarily from the strategic land market after the GFC as they rebuilt their balance sheets, leaving a gap for new entrants.
+
+-   **Planning policy changed**, particularly the increased emphasis on local authorities maintaining a five-year housing land supply, which created opportunities to win consent on unallocated sites.
+
+-   **Redundancies** associated with the GFC in housebuilding and planning consultancy created a pool of professionals able to exploit specialist planning knowledge to raise the value of (largely greenfield) sites.
+
+-   **Planning risk remained high** for landowners, while consent could unlock very large uplifts in land value.
+
+-   **Brokers\' incentives**: the landowner\'s broker typically earns a fee of around 1% of proceeds when promoted land is sold, but no comparable fee arises when an option is exercised by a housebuilder. Brokers are therefore incentivised to recommend the promotion route (McAllister, 2023a).
+
+The creation of the Land Promoters and Developers Federation in 2018 signalled a maturing sector seeking a collective voice with government.
+
+### 8.2 Who are the promoters?
+
+Identifying \'specialist\' promoters is difficult because many firms are not pure-play promoters. Land promotion is often a subsidiary activity within businesses mainly engaged in real estate investment, development, construction or non-real estate activities. Examples of the links between small-looking promoters and large organisations include (McAllister, 2023a):
+
+-   **Catesby Estates** -- a subsidiary of master developer Urban & Civic, now owned by the Wellcome Trust.
+
+-   **Hallam Land Management** -- part of Henry Boot PLC, which also has contracting, investment and housebuilding arms.
+
+-   **Axis Land** -- part of the McAlpine group.
+
+-   **St Congar** -- partnering with pan-European investors such as Europa Capital and Patrizia.
+
+-   **Lands Improvement** -- part of the Telereal Trillium group.
+
+Vertical integration has also reshaped the sector. Barratt acquired Gladman -- until then comfortably the UK\'s largest independent promoter -- in 2022. Miller Homes acquired Wallace Land Investments in 2021, chiefly for its strategic land portfolio, nearly doubling Miller\'s strategic land bank.
+
+Business models vary. Most specialists interviewed by Shepherd, Wyatt and McAllister (2022) were post-GFC start-ups or established small developers that had refocused on land promotion. Several were subsidiaries of larger (often engineering or construction) groups or backed by private equity. Some buy land outright and some provide enabling infrastructure, but for most, land acquisition and infrastructure were incidental.
+
+### 8.3 How significant are specialist promoters?
+
+The answer depends heavily on definitions. A broad definition (as used in industry reports sponsored by the Land Promoters and Developers Federation) captures developers, landowners and intermediaries that promote land. A narrow definition, focusing on firms whose sole or primary function is promotion, produces a much smaller figure. McAllister, Shepherd and Wyatt (2022) adopt the narrow definition and a \'follow the firm\' approach. They find that:
+
+-   specialist promoters accounted for only a very small share of plots granted outline consent on large strategic sites in 2018--19;
+
+-   housebuilders accounted for a minority of those plots;
+
+-   the majority was promoted by a wide range of non-builders -- so land promotion by non-builders is a very significant part of housing land supply, even though the specialist sector is small.
+
+This challenges the long-standing assumption that UK housing development is vertically integrated, with land and housebuilding functions inside the same firm. In markets such as France, specialist land developers (*aménageurs* and *lotisseurs*) are an established, separate part of the process, and the UK now looks more like a mixed model.
+
+### 8.4 Effects on competition
+
+There are good reasons to expect the growth of promotion to have improved competition in the land market (McAllister, 2023a):
+
+-   landowners have more choice of partners to whom they can transfer planning risk and from whom they can access capital and expertise;
+
+-   promoters are incentivised to secure consent quickly and sell \'oven-ready\' sites to recoup their costs;
+
+-   more participants should reduce the market power of volume housebuilders in the land market and make the land market more resilient to shocks that cut housebuilders\' investment in land promotion;
+
+-   more intensive search should bring more land forward;
+
+-   on large sites, promoters can sell parcels to several housebuilders, which can increase build-out rates and product variety.
+
+The acquisition of major promoters by housebuilders (Gladman by Barratt, Wallace by Miller), mirrored in the US by D.R. Horton\'s acquisition of Forestar, could reverse some of these gains by reducing the number of independent participants.
+
+## 9. Brokers, information and opportunistic behaviour
+
+Brokers are integral to the land market. As one housebuilder\'s land director put it: \"In my career, I haven\'t been involved in a one-to-one deal that hasn\'t involved an agent\" (McAllister, 2020). Brokers add value by lowering search and matching costs. But brokerage contracts are incomplete, and brokers\' private information about the market lets them capture part of that value through opportunistic behaviour. How much, and in what form, depends on how brokerage is organised.
+
+### 9.1 How land brokerage differs from investment brokerage
+
+McAllister (2020) compared England\'s commercial real estate investment market with its residential land market, drawing on 19 interviews with brokers and principals in 2019.
+
+**Table 4. Brokerage in the commercial investment and residential land markets compared**
+
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Feature                               Commercial investment market                                         Residential land market
+  ------------------------------------- -------------------------------------------------------------------- ------------------------------------------------------------------------------------------------------
+  Brokerage model                       Double-brokered. Buyer and seller each have a broker                 Mainly single-brokered on-market (seller only). 'Intro agents' for off-market
+
+  Specialisation                        Low. Brokers act as buyers\' and sellers\' agents over time          High. Large advisory firms mainly broker sales. 'Intro' agents mainly source for buyers
+
+  Buyer\'s broker appointed by          \'First past the post\' -- the first broker to introduce the asset   Housebuilders mostly buy on-market land without a broker
+
+  \'Currency\' traded between brokers   Earlies, inside tracks and last calls, repaid in future deals        Little reciprocal exchange. Instead, sellers\' brokers seek resale instructions
+
+  Concentration                         A small group of brokers in each sector for large lots               Large firms dominate large-site sales, but a larger, regionally dispersed pool of buyers and sellers
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+In the land market, one land director estimated that the big London-based agents accounted for 70%--80% of sites that come to market. Housebuilders also rely on networks of small local intro agents and planning agents who \"sniff out sites with good potential, talk to the land owner and bring them to us\", as well as leads from planners, architects and other consultants (McAllister, 2020). Adams, Leishman and Watkins (2012) describe housebuilders balancing reliance on the large agents\' \"well-established network that can be tapped into at a price\" with their own local networks, from which sites can be sourced \"usually at lower cost\".
+
+### 9.2 Opportunistic practices in the land market
+
+The research identified several practices, varying from fairly routine to rare:
+
+-   **The \'last call\' or \'last shout\'.** After the bid deadline in an informal tender, a favoured bidder learns the level of the highest bid and the minimum needed to win. This was described as fairly common but not typical. Some buyers used a third-party broker with good contacts to try to obtain it -- for a fee -- and buyers could never be sure the information was true.
+
+-   **The \'double reward\'.** First identified by McNamara (1984), selling brokers may make an instruction to sell the completed homes an informal condition of sale, even where the housebuilder has its own sales team. One land director estimated these fees at 1.25% of gross development value after affordable housing. Because the housebuilder builds the extra cost into its appraisal, it is the landowner who ultimately pays, usually without knowing it.
+
+-   **Fee sharing and \'double dipping\'.** Mainly on small off-market sites, a broker who has introduced land to a buyer (and so cannot act for both sides) brings in a second broker who does little but shares the fee, so one broker is effectively paid by both buyer and seller. Estimates of prevalence ranged from about 5% to 10%--15% of transactions.
+
+-   **Misrepresentation.** Some intro agents claim a relationship with a housebuilder when talking to owners, or with owners when talking to housebuilders.
+
+### 9.3 Controls on behaviour
+
+Several forces limit these practices:
+
+-   **Compliance and regulation.** Since the Bribery Act 2010, large listed housebuilders have tightened procedures using instruction letters requiring fee disclosure, offer letters stating all fees, and internal sign-off. As one development director said, \"it\'s become more formal, more white, more regulated and more sophisticated\".
+
+-   **Reputation and repeat business.** Brokers\' fees depend on transactions happening, so they have strong incentives to keep clients\' trust.
+
+-   **Market structure.** The land market is larger and more regionally dispersed than, say, the City office market. \"The competition for land is so fierce. I don\'t think that a particular agent can control much. Land is more powerful than the agents.\"
+
+Even so, good relationships with the leading brokerage firms remain important for any buyer wanting to compete for residential development land. It is doubtful that opportunistic behaviour significantly distorts the land market from buyers\' point of view, but some practices -- especially the resale instruction -- remain embedded and impose hidden costs on landowners.
+
+## 10. Information, data and transparency
+
+The land market is far less transparent than the housing market or the commercial investment market. Opacity raises search costs, favours well-networked insiders and makes it hard for policymakers to judge how the market is working.
+
+Digital technology has been transforming this situation. Data intermediaries such as LandTech and REalyse combine newly available public data -- land registration, planning applications, constraints mapping -- to help developers identify and evaluate sites more quickly and cheaply. Significant gaps remain, however. Title data does not show charges, covenants or options. Address and site identifiers are inconsistent. Information on utilities and ground conditions is fragmented.
+
+The most important gap -- who controls land through options and promotion agreements -- is now being addressed. Under the Levelling-up and Regeneration Act 2023 and regulations made in 2026, parties to options, conditional contracts, pre-emption agreements and certain promotion agreements will have to register core details with HM Land Registry, which will publish a searchable register from 2027 (Baker McKenzie, 2026).
+
+Better data should make the land market more efficient, but the gains for housing supply are likely to be marginal rather than transformative -- and some will be passed on to landowners through higher land bids.
+
+## 11. The land banking debate
+
+Whether large housebuilders hold too much land, and why, is one of the longest-running controversies in UK housing policy. The best available evidence suggests their short-term land banks have been broadly stable since 2007 and are not unusually large by international standards -- but the data are patchy and the debate is far from settled.
+
+### 11.1 A long history of suspicion
+
+Concern about builders profiting from land rather than building dates back to the start of the modern planning system. In 1947, Lewis Silkin, Minister for Town and Country Planning, said that \"the reputable builder does not normally look for his profits to the sale of land\" and that any builder who did was engaged in \"a practice which I regard as undesirable\". During the early-1970s boom and bust, the *Investors Chronicle* wrote that \"housebuilding is only partially the business of putting up houses. The houses are the socially acceptable side of making profits out of land appreciation\" (8 January 1974).
+
+Official investigations have repeatedly failed to find evidence of anti-competitive land hoarding:
+
+**Table 5. Official investigations of housebuilders and the land market, 1978--2024**
+
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Year                    Investigation                                                   Main finding on land
+  ----------------------- --------------------------------------------------------------- -------------------------------------------------------------------------------------------------------------------------------------------
+  1978                    Department of the Environment study of unimplemented consents   No evidence of oligopolistic behaviour by housebuilders in the land market
+
+  2004 / 2007             Barker and Callcutt reviews                                     Broad findings on land supply later endorsed by the OFT
+
+  2008                    Office of Fair Trading market study                             Little evidence of competition problems or persistent market power. Entry barriers low. \'Land banking\' reflects the need for a pipeline
+
+  2018                    Letwin review of build-out                                      Little evidence of market power. Build-out rates constrained by the market absorption rate
+
+  2024                    Competition and Markets Authority market study                  Land banks above the level of a well-functioning market, but mainly a symptom of wider problems (below)
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Academic work in the 1980s framed land banks as serving both housebuilders\' \"production interests\" and their \"financial interests in land\" (Rydin, 1984), a duality that remains at the heart of the debate.
+
+### 11.2 The evidence on UK land banks
+
+McAllister\'s (2023a, 2023b) submissions to the CMA analysed the annual reports of the seven largest listed housebuilders from 2007 to 2022.
+
+![McAllister (2023b), from housebuilders\' annual reports · Barratt, Bellway, Persimmon, Redrow, Taylor Wimpey, Vistry · 2007--2022](../images/ch4/image3.png){width="6.0in" height="3.0535706474190727in"}
+
+**Figure 2. Short-term land banks of large listed UK housebuilders, in years of supply, 2007--2022 (excluding Berkeley)**
+
+Source: McAllister (2023b), from the annual reports of Barratt, Bellway, Persimmon, Redrow, Taylor Wimpey and Vistry.
+
+Key findings so far:
+
+-   **Plot holdings.** Most listed housebuilders cut their short-term land banks sharply after the GFC and rebuilt them as completions recovered. Barratt and Taylor Wimpey had still not regained their 2007 levels by 2022. Vistry\'s recent growth reflects mergers rather than organic land buying.
+
+-   **Years of supply.** Relative to completions, short-term land banks were much the same in 2022 as in 2007, at roughly five to six years\' supply excluding Berkeley. Spikes in 2008--09 and 2020 reflect falls in completions, not surges in land buying.
+
+-   **Strategic land.** Reporting is inconsistent, but large housebuilders increasingly emphasise how much of their supply comes from strategic land, and the share varies considerably between firms. Taylor Wimpey has the largest strategic land bank, most of it controlled by option rather than owned.
+
+-   **Land values.** Land is reported at the lower of cost and net realisable value. The value of the three largest housebuilders\' land inventories changed little, or fell, between 2007 and 2022. Growth was concentrated in smaller listed firms such as Bellway, in line with growth in their completions.
+
+Two further observations challenge the idea that housebuilders profit mainly from land speculation. First, development land price indices recorded only modest growth in English greenfield land values between 2012 and 2022, while new-build house prices rose strongly. If so, housebuilders outside central London holding large land banks cannot have gained much from rising land values. The revenue growth went to build costs, planning obligations or builders\' margins. Second, for strategic land held under option, rising land prices raise the price the housebuilder must pay on exercise, so higher land values are not in its interest.
+
+**11.3 The Berkeley Exception**
+
+Berkeley's land holdings look like an outlier by the standard measures, but the likely explanations help us to understand the various land strategies. Unlike the other large, listed housebuilders, Berkeley has very little strategic land. Almost all its development is on urban brownfield sites -- 90% of the homes it delivered in 2025/26 (Berkeley Group, 2026b) -- where the principle of development is rarely in doubt. Planning risk on such sites concerns how much can be built, in what form and with what planning obligations, rather than whether the land will be allocated for housing at all. The promotion of greenfield land through the plan-making process, which is the core of strategic land activity, is therefore not central to its business model.
+
+Berkeley's sites are also usually large and dense. Its land holdings of 52,763 plots in April 2026 were spread across only 59 developments, an average of around 900 homes per site (Berkeley Group, 2026). Against 4,076 completions in 2025/26, that is nearly 13 years' supply (Berkeley Group, 2026b). Such schemes are built out in phases over several years, and blocks of flats cannot be paced to sales in the way that individual houses can. As a result, most of Berkeley's land is held not as land awaiting development but on sites already under construction. At 30 April 2026, £1,621 million of its £2,183 million of land inventory -- about three-quarters -- was on sites under development, and only £562 million was land not yet under development (Berkeley Group, 2026c). Comparing plots held with annual completions therefore says less about land banking at Berkeley than at a builder of houses on mainly greenfield sites.
+
+Part of the growth in Berkeley's holdings also came from partner buyouts rather than land purchases in the open market. The most important was St William, a joint venture formed with National Grid in 2014 to redevelop former gasworks sites. In 2022 Berkeley bought National Grid's 50% stake for £412.5 million, taking full ownership of 24 sites with capacity for around 25,000 homes (Housing Today, 2022).
+
+In April 2026, Berkeley announced that it had stopped buying land because it did not believe it could earn its required return on new land acquisitions and would acquire land only through joint ventures (Berkeley Group, 2026a). It had bought just three sites in the previous three years. Instead, it aims to add value to its existing holdings through "replanning": taking sites and future phases not yet under construction back through the planning process. In 2025/26, replanning was claimed to replace around £300 million of the £600 million of gross profit it recognised (Berkeley Group, 2026b).
+
+Berkeley does not break this down, but the most likely value source from 'replanning' is lower planning obligations. Under the government and Mayor's 2026 'Homes for London' package, schemes on private land could temporarily proceed with 20% affordable housing rather than the usual 35%, and existing consents could be amended to that level without a full viability assessment (MHCLG, 2026). All housebuilders revisit consents, but for Berkeley, replanning has become its main land strategy. In effect, Berkeley has judged that it holds enough land, and its strategy now is to optimise the consents on its existing sites.
+
+### 11.4 The CMA\'s conclusions
+
+The CMA\'s final report (February 2024) found that large housebuilders \"do not appear to hold onto this land without attempting to develop it for an amount of time that is disproportionate\". Land banks were above the level expected in a well-functioning market, but \"primarily a symptom of wider problems\". The main drivers of under-delivery were the planning system and the incentives of the speculative private development model, in which housebuilders build at the rate local demand can absorb without lowering prices (CMA, 2024).
+
+The CMA also found that many types of participant can access land and that much of it is sold competitively, though SME housebuilders may face some disadvantages. Separately, it opened a Competition Act investigation into suspected sharing of commercially sensitive information by eight housebuilders. That case closed in October 2025 without an infringement finding, after seven housebuilders offered commitments including £100 million towards affordable housing programmes (LexisNexis, 2025).
+
+### 11.5 Interpreting the evidence
+
+The debate is often framed as a choice between two explanations. Either land banks are held for anti-competitive or speculative reasons, or they are a necessary operational pipeline. The two are not mutually exclusive. Controlling a site stops competitors developing it. Sites are investments that can produce large gains and losses. Acquiring land is slow, competitive and uncertain, so a pipeline is operationally essential. Holding one carries opportunity costs and risks (McAllister, 2023b). Evidence that land banks have been stable and are modest by international standards (section 12) weakens the claim that the UK planning system forces builders to hold unusually large inventories, but it does not settle the question of market power in local land markets.
+
+## 12. International comparisons
+
+Comparisons with other countries show that the UK\'s integrated, planning-led model of land supply is one option among several -- and that UK housebuilders\' land banks are, if anything, small relative to their output.
+
+### 12.1 The United States: from owning to controlling land
+
+US housebuilders do not distinguish between short-term and strategic land in the way UK firms do. Planning status is rarely mentioned in their annual reports. The key distinction is whether lots are owned or controlled (usually through options). US options also work differently. In the UK, a housebuilder typically exercises its option when outline consent is obtained, often within a five-year option period. In the US, housebuilders typically exercise options just before construction starts, following a pre-agreed \'takedown\' schedule. In UK terms, such land would be short-term land.
+
+Over the past decade the largest US housebuilders have adopted \'land-light\' or \'asset-light\' strategies, shifting from owning to controlling their pipelines. D.R. Horton, the largest US housebuilder, has led the way.
+
+![McAllister (2023b), from D.R. Horton annual reports · fiscal years 2006--2022](../images/ch4/image4.png){width="6.0in" height="2.9821423884514435in"}
+
+**Figure 3. D.R. Horton\'s lots owned and controlled, in years of supply, 2006--2022**
+
+Source: McAllister (2023b), from D.R. Horton annual reports.
+
+Around the GFC, D.R. Horton owned 75%--80% of its lots. By 2021--22 owned lots were under a quarter of its land inventory, and the proportion has since stabilised. At the end of its 2025 financial year it controlled 591,900 lots, 75% of them through purchase or option contracts (D.R. Horton, 2025). Lennar started later but has since gone further. In February 2025 it spun off much of its land into Millrose Properties, a separately listed REIT that buys and develops land and sells finished lots back to Lennar under option contracts with fixed prices and takedown schedules (Lennar, 2025a). By November 2025, 98% of Lennar's homesites were controlled through options with land banks, land sellers and joint ventures, up from 82% a year earlier (Lennar, 2025b). PulteGroup has moved more cautiously, with 57% of its 234,632 lots held under option at the end of 2025 (PulteGroup, 2026). The shift was enabled by, and in turn fuelled, the growth of lot bankers (section 7.9) -- often funded by private equity and institutional investors, and now including listed REITs -- who supply serviced lots 'just in time'.
+
+From the housebuilder\'s perspective, options have two advantages: downside inventory risk passes to the lot banker because the builder can walk away if prices or demand fall. In addition, land payments are phased and paid as the site is built out. Builders do walk away. In 2025 PulteGroup wrote off \$48 million of deposits and pre-acquisition costs on option agreements it chose not to exercise (PulteGroup, 2026). The price is the option premium, which raises total development costs. US housebuilders argue that the trade-off increases their return on investment. D.R. Horton\'s own risk disclosure explains why:
+
+> \"Inventory risks are substantial for our...businesses... If housing demand declines, we may not be able to build, sell and rent homes profitably in some of our communities, and we may not be able to fully recover the costs of some of the land and lots we own.\" (D.R. Horton, 2022, 16)
+
+Vertical integration is visible here too. In October 2017 D.R. Horton acquired a 75% stake in Forestar, a listed lot developer, which remains publicly listed. The great majority of the lots Forestar sells go to D.R. Horton. In 2025, 65% of the homes D.R. Horton closed were on lots developed by Forestar or third parties (D.R. Horton, 2025).
+
+Despite the change in structure, the size of US land inventories relative to output has been stable. For D.R. Horton, Lennar and Pulte, total lots owned and controlled averaged roughly six to seven years of closings in 2016--2022 (McAllister, 2023b), and in 2025 D.R. Horton's pipeline was equivalent to about seven years of closings and Pulte's to about eight. This compares with about five to 5.5 years for Barratt, Persimmon and Taylor Wimpey in most years since 2015.
+
+### 12.2 Australia and Ireland
+
+Evidence elsewhere points the same way. Murray (2020) found that the largest listed Australian residential developers held land banks equivalent to many more years of output than UK housebuilders, with wide variation between firms. Ireland\'s two largest listed housebuilders, Cairn and Glenveagh, also report land banks that are large relative to their completions.
+
+### 12.3 France and other models
+
+In some countries land development and housebuilding are routinely separate functions. In France, specialist land developers (*aménageurs* and *lotisseurs*) assemble, service and subdivide land, which builders then buy. Land readjustment is widely used internationally to assemble fragmented ownerships. The growth of master developers and land promoters suggests the UK is moving towards a more mixed model, in which the land and housebuilding functions are increasingly separated.
+
+**12.4 The Netherlands: land positions and building claims**
+
+The Netherlands has a different model. For much of the post-war period, municipalities practised "active" land policy. They bought agricultural land, serviced it and sold building plots to developers. Many developers responded, particularly from the 1990s, by buying farmland in areas they expected to be designated for expansion, before any plan was adopted. Such land positions (*grondposities*) were often then sold to the municipality in exchange for a *bouwclaim* (building claim) providing the right to build an agreed number of homes on the serviced land. After the global financial crisis, many municipalities incurred heavy losses on their land inventories and became less active as land developers. Meijer and Buitelaar (2023) treat such strategic land acquisition by private firms as one of the stages Dutch developers may choose to vertically integrate into. The firms they interviewed described long-term land holdings mainly as a way of securing future work and influencing plans, rather than excluding competitors. However, firms are unlikely to characterise their motives for holding land in any other terms.
+
+Concerns about developers' land holdings surfaced in the Netherlands at almost exactly the same time as in Britain. The Dutch competition authority (ACM) published a study of market concentration and land holdings in February 2023 (Buitelaar and Van der Krabben, 2023). The CMA launched its housebuilding market study, in which land banks were a central issue, later that same month (section 11.4). Using land registry data, the ACM study found that the ten largest landholders owned around 3,900 hectares of unbuilt land outside existing built-up areas. At a typical suburban density of 30 homes per hectare, that is enough for roughly 117,000 homes. The largest single holder owned about 1,700 hectares, enough for about 51,000 homes. The same firm also had the most new-build sales, around 2,700 a year. On these figures, its land would support nearly twenty years of sales.
+
+Firm-level reporting points the same way. Heijmans, one of the few listed Dutch developers, reported a development pipeline of around 37,000 homes in early 2025, against net sales of about 3,100 to 3,200 homes a year. That is roughly twelve years of output. Its strategic land holdings were valued at around €210--230 million.
+
+However, these figures need careful interpretation. The ACM data record only legal ownership. Options and building claims are not captured, and sales by subsidiaries and joint ventures may not be combined with the parent firm. Both effects probably make the ratio of land to sales look larger than it is. Even so, the broad picture is consistent with the UK and US evidence. Developers that build continuously hold land inventories that are large relative to annual output, whether through ownership, options or building claims, and whatever the planning regime. As in the UK debate, whether this confers significant market power is a separate and more challenging question.
+
+### 12.5 Summing Up
+
+Debates surrounding land banking are often framed as questions of market power and competition. However, they may also be interpreted as reflecting fundamental uncertainties within the development process. Development sites are often acquired years before construction commences, planning outcomes remain uncertain and housing market conditions can change significantly during the development lifecycle. Consequently, inventories of development land may serve both strategic and operational purposes.
+
+The key analytical question is therefore not whether developers hold land, but whether the quantity and use of land holdings are consistent with the requirements of a risky and sequential production process. This shifts attention from simple measures of land ownership towards the incentives, constraints and development strategies facing market participants.
+
+## 13. Key points
+
+-   Acquiring land is a core operational capability for developers, and usually a highly competitive process.
+
+-   Land availability tends to be more salient in residential than in commercial development: for housebuilders, land is the main raw material and inventory, and has to be replenished continuously.
+
+-   Land is illiquid, heterogeneous, spatially fixed and complex. It trades in a private, opaque market with high search and transaction costs, although transparency is improving.
+
+-   Land can often be framed as a semi-finished raw material. Its readiness for development -- immediate or strategic, serviced or unserviced -- shapes who buys it and how.
+
+-   Landowners are diverse in scale, expertise and time horizon, and most development land is owned or controlled by organisations other than housebuilders.
+
+-   Methods of acquisition and disposal are closely linked to planning status. Options, promotion agreements and hybrids allocate planning risk, costs and value uplift in different ways.
+
+-   Specialist land promoters grew after the GFC, but land promotion is mostly carried out by a wide range of non-specialist firms. Recent acquisitions of land promoters by housebuilders may reverse some of the gains in competition.
+
+-   Brokerage structures shape information flows and the scope for opportunism. Some practices, such as resale instructions, impose hidden costs on landowners.
+
+-   The evidence does not show that UK housebuilders\' short-term land banks have grown, or that they are large by international standards. The CMA concluded that land banks are a symptom of wider problems rather than the main cause of under-delivery.
+
+-   New disclosure rules on contractual control of land should, from 2027, make the strategic land market considerably more transparent.
+
+## References
+
+Adams, D., Leishman, C. and Watkins, C. (2012) Housebuilder networks and residential land markets. *Urban Studies*, 49(4), 705--720.
+
+Baker McKenzie (2026) [United Kingdom: mandatory disclosure of land control agreements](https://www.bakermckenzie.com/en/insight/publications/2026/03/united-kingdom-mandatory-disclosure-of-land-control-agreements). March 2026.
+
+Barker, K. (2004) *Review of Housing Supply: Final Report*. London: HM Treasury.
+
+Berkeley Group (2026a) *Strategy and Trading Update*. RNS announcement, 1 April. London: The Berkeley Group Holdings plc.
+
+Berkeley Group (2026b) *Full Year Results 2025/26*. Results presentation, 24 June. London: The Berkeley Group Holdings plc.
+
+Berkeley Group (2026c) *Annual Report and Accounts 2026*. London: The Berkeley Group Holdings plc
+
+Britton, J. and McAllister, P. (2019) *Land: The State of Data and Information Availability.* Unpublished information paper.
+
+Buitelaar, E. and Van der Krabben, E. (2023) *Woningbouw en marktconcentratie: een analyse van de structuur van de grond- en woningbouwmarkt*. The Hague: Autoriteit Consument & Markt. \[In Dutch.\]
+
+Callcutt, J. (2007) *The Callcutt Review of Housebuilding Delivery*. London: Department for Communities and Local Government.
+
+CBRE (2020) *The Rise of the Master Developer*. August 2020.
+
+Competition and Markets Authority (2024) [*Housebuilding Market Study: Final Report*](https://assets.publishing.service.gov.uk/media/65d8baed6efa83001ddcc5cd/Housebuilding_market_study_final_report.pdf) and [summary](https://assets.publishing.service.gov.uk/media/65d8badb6efa830011dcc5bc/_Summary_of_housebuilding_final_report_.pdf). 26 February 2024.
+
+D.R. Horton (2022) *Annual Report (Form 10-K)*.
+
+D.R. Horton (2025) *D.R. Horton reports fourth quarter and fiscal 2025 earnings*. Press release, 28 October.
+
+Department of the Environment (1978) *Land Availability: A Study of Land with Residential Planning Permission*. London: Economist Intelligence Unit.
+
+Housing Today (2022) Berkeley shells out £412.5m to fully own regen JV. *Housing Today*, March.
+
+Knorr-Cetina, K. (2012) What is a financial market? Global markets as microinstitutional and post-traditional social forms. In Knorr-Cetina, K. and Preda, A. (eds) *The Oxford Handbook of the Sociology of Finance*. Oxford: Oxford University Press.
+
+Lennar (2025a) *Lennar completes spin-off of Millrose Properties*. Press release, 7 February.
+
+Lennar (2025b) *Annual Report (Form 10-K) for the fiscal year ended November 30, 2025*.
+
+Letwin, O. (2018) *Independent Review of Build Out: Final Report*. London: MHCLG.
+
+LexisNexis (2025) [CMA accepts commitments from housebuilders following investigation into suspected anti-competitive conduct](https://www.lexisnexis.com/en-gb/legal/news/cma-accepts-commitments-from-housebuilders-following-investigation-into-suspected-anti-competitive). October 2025.
+
+McAllister, P. (2020) Can brokers rig the real estate market? An exploratory study of the commercial real estate sector. *Journal of Property Research*, 37(3), 254--288.
+
+McAllister, P. (2023a) *Housebuilding Market Study: Response to Statement of Scope*. Consultation submission to the Competition and Markets Authority, March 2023.
+
+McAllister, P. (2023b) *Housebuilding Market Study: CMA Update Report and Consultation on a Market Investigation Reference*. Consultation submission to the Competition and Markets Authority, September 2023.
+
+McAllister, P., Shepherd, E. and Wyatt, P. (2022) An exploration of the role and significance of specialist land promoters in the housing land development market in the UK. *Journal of Property Research*.
+
+McNamara, P. (1984) The role of local estate agents in the residential development process. *Land Development Studies*, 1(2), 101--112.
+
+Meijer, R. and Buitelaar, E. (2023) What drives developers? Understanding vertical (dis)integration strategies in the land development process. *Land Use Policy*, 131, 106718.
+
+MHCLG (2026) *Support for Housebuilding in London: Package of Support*. London: Ministry of Housing, Communities and Local Government, 25 March.
+
+Murray, C.K. (2020) Time is money: how landbanking constrains housing supply. *Journal of Housing Economics*, 49, 101708.
+
+Office of Fair Trading (2008) *Homebuilding in the UK: A Market Study*. London: OFT.
+
+Preda, A. (2006) Socio-technical agency in financial markets: the case of the stock ticker. *Social Studies of Science*, 36(5), 753--782.
+
+PulteGroup (2026) *Annual Report (Form 10-K) for the year ended December 31, 2025*.
+
+Rydin, Y. (1984) The struggle for housing land: a case of confused interests. *Policy and Politics*, 12(4).
+
+Rydin, Y. (2016) Sustainability and the financialisation of commercial property: making prime and non-prime markets. *Environment and Planning D: Society and Space*, 34(4), 745--762.
+
+Savills (2016) Strategic land research, analysis of Glenigan data (Table 2: number of plots and sites of strategic land by control).
+
+Shepherd, E., Wyatt, P. and McAllister, P. (2022) State regulation of land financialisation: land promoters, planning risk and the land market in England. *Housing Studies*.
+
+Shrubsole, G. (2019) *Who Owns England?* London: William Collins.
+
+Urban & Civic (2018) *Annual Report and Accounts 2018*. London: Urban & Civic plc.
+
+Urban & Civic (2019) *Annual Report and Accounts 2019*. London: Urban & Civic plc.

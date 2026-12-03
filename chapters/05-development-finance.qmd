@@ -1,0 +1,815 @@
+# Financing Real Estate Development: Raising Equity and Debt
+
+::: {.content-visible when-format="html"}
+![](../images/ch5/cover.png){.chapter-cover fig-alt="Cover page for Financing Real Estate Development: Raising Equity and Debt"}
+:::
+
+## 1 Introduction
+
+Development usually consumes cash for months or years before it produces any. Land is typically paid for at the start, construction costs accumulate through the build, and revenue tends to arrive only at or near completion. Few developers can, or would choose to, fund that gap entirely from their own resources. Raising capital is therefore central to the real estate development business, and the terms on which it is raised are likely to shape what gets built, by whom and when.
+
+Two distinctions organise the chapter.
+
+-   Equity and debt. Equity providers share in the profit and bear the first loss; lenders receive a fixed return and are repaid first. Developers typically need both, and raising equity can be as much of a constraint as raising debt.
+
+-   Company and project. A developer, like any firm, can issue shares, retain profits, sell bonds or arrange bank facilities at corporate level. Capital can also be raised against an individual project or a programme of projects.
+
+Corporate finance is general to all companies and is treated only briefly here, but it should not be overlooked. For many of the largest developers it is the main source of funds. Most of the chapter concerns what is more distinctive about development, which is capital raised at project level.
+
+Other chapters are relevant. In particular, the chapter on *Understanding Modelling Debt and Promote Structures* is closely related to this discussion. The chapter on real estate development risk discusses financing risk, leverage and non-recourse lending as a form of risk transfer. The chapter on booms, busts, bubbles and building cycles discusses credit as an amplifier.
+
+Differences in access to capital help shape the structure of development industries. Firms with strong balance sheets, access to capital markets and long-established lender relationships are often able to operate larger pipelines, acquire land opportunistically and withstand market downturns. Smaller firms tend to depend more heavily on project-specific funding and may therefore face higher transaction costs and greater constraints on growth.
+
+**Core Content**
+
+After reading this chapter, hopefully you will have a better understanding of:
+
+-   how phasing, purchasers\' deposits and vendor financing affect the amount of capital a project needs;
+
+-   why developers borrow, and how debt changes the returns to, and the risks borne by, their equity;
+
+-   how the capital stack of a project is typically assembled from equity, senior debt and junior debt;
+
+-   how developers, like any company, can raise equity and debt at corporate level;
+
+-   the main types of project loan, the fees and transaction costs attached to them, and how lenders usually try to limit their exposure to loss;
+
+-   who lends to development, how the mix has shifted from banks towards private credit and other non-bank financial institutions, and why smaller developers are in a weaker position;
+
+-   how project equity is raised through joint ventures, forward funding and investment platforms;
+
+-   when and how the state provides capital, particularly for smaller developers and for regeneration.
+
+## 2 Project type and capital requirement
+
+The total cost of a scheme can be a poor guide to the capital it needs. What matters is the peak funding requirement i.e., the largest cumulative cash shortfall before revenue catches up with spending. Several things can reduce it.
+
+-   Phasing. Where a scheme can be built and sold or let in stages, receipts from early phases help to pay for later ones. Revenue can then supply a significant proportion of the capital the scheme needs, and the developer\'s own capital is turned over repeatedly. A large single building, such as an apartment block or an office tower, cannot usually be sold or occupied until it is complete, so almost the whole cost must be funded before any revenue arrives.
+
+-   Flexibility. In a phased scheme the build rate can usually be matched to the rate of sales or lettings. If the market weakens, the developer can slow down and limit the capital at risk (see the chapter on booms, busts, bubbles and building cycles).
+
+-   Purchasers\' deposits. Buyers who commit before completion usually pay a deposit. In some countries these payments are released to the developer and help to fund construction. In the UK, they are conventionally held in an escrow or stakeholder account until completion, so they do not normally reduce the capital the developer has to raise. Their value here is mainly as evidence of demand, which can make it easier to borrow.
+
+-   Vendor financing. As is discussed in the chapter on *Understanding the Development Land Market*, the seller of the land can in effect act as a lender by accepting payment over time. The land notes used in the United States are the clearest example. The buyer pays part of the price upfront and the rest, with interest, on an agreed schedule, sometimes tied to the sale of individual plots. Deferred payment terms and options in the UK similarly reduce the capital needed at the start.
+
+These features help to explain why different kinds of developer use different kinds of finance. Firms whose schemes can be phased, such as housebuilders, can often operate with modest debt and rely largely on corporate finance (section 5). Developers of large single buildings depend more on project loans and forward funding (sections 6 to 9).
+
+## 3 Leverage: why developers borrow
+
+### 3.1 The leverage effect
+
+Leverage, also termed gearing, is the use of borrowed money alongside the investor\'s own. For any investment it tends to increase both expected return and risk. A one-period example shows why. Suppose you buy a house for £1 million and sell it a year later for £1.1 million, ignoring fees, holding costs and income.
+
+*Table 1. Leverage and the return on equity: buying a house for £1 million and selling it a year later for £1.1 million*
+
+  -----------------------------------------------------------------------------------------
+  Funding                      Your equity       Profit after interest   Return on equity
+  ---------------------------- ----------------- ----------------------- ------------------
+  No loan                      £1,000,000        £100,000                10%
+
+  £900,000 loan, no interest   £100,000          £100,000                100%
+
+  £900,000 loan at 5%          £100,000          £55,000                 55%
+
+  £900,000 loan at 10%         £100,000          £10,000                 10%
+
+  £900,000 loan at 15%         £100,000          -£35,000                -35%
+  -----------------------------------------------------------------------------------------
+
+The asset earns 10% in every row. What changes is how that return is divided between lender and owner. When debt costs less than the asset earns, borrowing raises the return on equity; when it costs the same, borrowing makes no difference; when it costs more, borrowing reduces the return and can turn a profitable project into a loss for the owner. The same arithmetic means that small changes in the sale price produce large changes in the return on a thin layer of equity. The more debt, the more volatile the equity return is likely to be.
+
+### 3.2 A simplified development example
+
+The same mechanism applies to a development project, where costs and revenues are spread over time. A simplified scheme runs for ten quarters. Land costs 25 at the start, other development costs total 50, and sales of 30 are received in each of the last three quarters. Total costs are 75, gross development value is 90 and cash profit is 15.
+
+*Table 2. Project cash flow with no loan*
+
+  ---------------------------------------------------------------------------------------------------------------------------------
+  **Quarter**                   **0**     **1**    **2**    **3**    **4**    **5**    **6**    **7**    **8**    **9**    **10**
+  ----------------------------- --------- -------- -------- -------- -------- -------- -------- -------- -------- -------- --------
+  **Land**                      -25       0        0        0        0        0        0        0        0        0        0
+
+  **Other development costs**   0         -5       -5       -5       -5       -5       -5       -5       -10      -5       0
+
+  **Revenues**                  0         0        0        0        0        0        0        0        30       30       30
+
+  **Project cash flow**         **-25**   **-5**   **-5**   **-5**   **-5**   **-5**   **-5**   **-5**   **20**   **25**   **30**
+  ---------------------------------------------------------------------------------------------------------------------------------
+
+With no loan, the developer funds every outflow. It invests 60 before the first revenue arrives and gets back 75.
+
+Now suppose a lender funds the six quarterly payments of 5 from quarter 2 to quarter 7, a loan of 30, which is half the equity the developer would otherwise have invested. The loan is repaid from the first sales. For simplicity, assume at first that no interest is charged.
+
+*Table 3. Developer\'s cash flow with a loan (no interest)*
+
+  --------------------------------------------------------------------------------------------------------------------------------
+  **Quarter**                  **0**     **1**    **2**    **3**    **4**    **5**    **6**    **7**    **8**    **9**    **10**
+  ---------------------------- --------- -------- -------- -------- -------- -------- -------- -------- -------- -------- --------
+  **Project cash flow**        **-25**   **-5**   **-5**   **-5**   **-5**   **-5**   **-5**   **-5**   **20**   **25**   **30**
+
+  **Loan drawdown**            0         0        5        5        5        5        5        5        0        0        0
+
+  **Loan repayment**           0         0        0        0        0        0        0        0        -20      -10      0
+
+  **Developer\'s cash flow**   **-25**   **-5**   **0**    **0**    **0**    **0**    **0**    **0**    **0**    **15**   **30**
+  --------------------------------------------------------------------------------------------------------------------------------
+
+The developer now invests 30 instead of 60. Because the lender is repaid first, the developer receives nothing until quarter 9.
+
+*Table 4. Returns to the developer\'s equity*
+
+  --------------------------------------------------------------------------------------------------------------
+                        **No loan**       **Loan, no interest**   **Loan, interest rolled up at 2% a quarter**
+  --------------------- ----------------- ----------------------- ----------------------------------------------
+  **Equity invested**   60                30                      30
+
+  **Cash profit**       15.0              15.0                    12.6
+
+  **Equity multiple**   1.25              1.50                    1.42
+
+  **IRR per annum**     13.8%             18.6%                   15.8%
+  --------------------------------------------------------------------------------------------------------------
+
+Three points follow.
+
+-   The same project yields a higher return on equity when part of the cost is borrowed, provided the cost of debt is below the project\'s own rate of return.
+
+-   Interest and fees take a share of the profit, so the gain from leverage is smaller than the no-interest case implies. In the third column the lender takes about 2.4 of the 15.
+
+-   The developer\'s capital is released for other projects. A firm with 60 of equity could, in principle, run two such schemes instead of one.
+
+The cost is risk. The lender\'s claim is fixed and comes first, so any shortfall in revenue or overrun in cost falls on a thinner layer of equity.
+
+### 3.3 Other reasons to borrow
+
+Developers typically borrow for one or more of five reasons.
+
+-   Necessity. The developer does not have enough money to fund the project alone.
+
+-   Diversification. A given amount of equity can be spread across several projects instead of being concentrated in one.
+
+-   Return enhancement. As the examples show, debt may raise the return on equity.
+
+-   Risk transfer. With limited-recourse debt, some of the potential loss passes to the lender (see the chapter on real estate development risk).
+
+-   Tax. Interest is usually deductible against taxable profits, subject to limits, so debt may provide a \'tax shield\'.
+
+Because most developers borrow, financial modelling of a scheme rarely stops at the project\'s own cash flow. Developers usually need to estimate their return after debt, compare how different funding structures affect return and risk, and show prospective funders that the project remains viable once finance costs are included.
+
+## 4 The capital stack
+
+The capital stack is the set of layered claims on a project\'s cash flows and assets. The layers differ mainly in their order of repayment. Those repaid first usually bear the least risk and accept the lowest return; those repaid last bear the most risk and expect the highest return.
+
+![The capital stack: senior debt, mezzanine debt and equity, ordered by priority of repayment](../images/ch5/image2.png){width="6.0in" height="2.9285706474190727in"}
+
+*Figure 1. The capital stack: three layers, ordered by priority of repayment*
+
+Read from the bottom, sale or refinancing proceeds repay the senior lender first, then any mezzanine lender, and only then the equity. Layer sizes are illustrative.
+
+-   Senior debt typically forms the largest layer. The senior lender usually holds a first legal charge over the site and the works, and advances funds in stages against certified construction costs. Interest and fees are commonly \'rolled up\' and repaid from sale or refinancing proceeds, because the project produces no income during construction. Pricing is usually a margin over a reference rate, plus fees (section 6.3).
+
+-   Mezzanine or junior debt sits between senior debt and equity. It is usually secured by a second charge or by a pledge over the shares of the project company, and its rights are typically constrained by an intercreditor agreement with the senior lender. It tends to carry a materially higher interest rate, and sometimes a share of profit, to reflect its exposed position.
+
+-   Stretched senior and whole loans combine the two in one facility from one lender at a blended price. They have become more common as non-bank lenders have grown (section 8), partly because a single lender may be quicker and simpler to deal with than two.
+
+-   Preferred equity ranks ahead of ordinary equity for a fixed return but, unlike debt, typically has no security over the asset.
+
+-   Equity is the residual claim. It may come from the developer\'s own resources, from co-investors or from a joint venture partner (section 9). Lenders usually require the equity to go in before their loan is drawn. Co-investors and funders, for their part, typically expect the developer to put in some of its own cash alongside theirs, often called \'hurt money\', so that the developer has something to lose.
+
+The proportions vary by project, sponsor and point in the cycle. As a rough guide only, senior project loans have typically covered around 60 to 75% of project cost, which is a lower share of the expected completed value, with stretched senior and mezzanine finance taking total debt higher. These limits usually tighten after a downturn and loosen in a boom.
+
+Leverage and price move together. Table 5 shows indicative terms for smaller UK residential schemes as described by a specialist lender in late 2019, with the change at each step measured against a senior loan from a large bank. Interest rates were much lower then than at the time of writing, so the levels will have changed; the differences between lender types are the point.
+
+*Table 5. Indicative loan terms for smaller UK residential schemes, by type of lender, late 2019*
+
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+                                        **Senior debt (large banks)**   **Senior debt (challenger banks)**   **Stretched senior**             **Alternative lenders**
+  ------------------------------------- ------------------------------- ------------------------------------ -------------------------------- ------------------------------------
+  **Loan to gross development value**   55%                             60%                                  70%                              70--75%
+
+  **Difference from large banks**                                       +5 points                            +15 points                       +15 to 20 points
+
+  **Loan to cost**                      65%                             80%                                  90%                              90%
+
+  **Difference from large banks**                                       +15 points                           +25 points                       +25 points
+
+  **Interest rate a year**              3--5.5%                         6--8.5%                              9--12%                           18--24%
+
+  **Difference from large banks**                                       about +300 basis points              about +600 to 650 basis points   about +1,500 to 1,850 basis points
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Source: Lockhart (2019); differences calculated from the ranges shown. One basis point is one hundredth of a percentage point.
+
+Two things stand out.
+
+-   The price of extra leverage rises steeply. Moving from a large bank to a challenger bank added about 5 points of loan to value for about 300 basis points. The last few points of leverage from alternative lenders can cost well over 1,000 basis points more.
+
+-   The type of loan matters as well as the type of lender. In mid-2025, margins on residential development loans in the Bayes survey averaged about 470 basis points, roughly double the margin on loans secured on prime let offices (Lux, 2025).
+
+The composition of the stack also shifts over the cycle. In one practitioner\'s illustration, a pre-crisis scheme in 2007 might have been funded with a senior loan of about 70% and equity of as little as 10%. By 2018 senior lenders were offering less, equity had to be around a quarter, and the blended cost of capital was several percentage points higher as a result (Goldsmith, 2019).
+
+## 5 Corporate finance: raising capital at company level
+
+Capital may be raised by the company or for the project, and as equity or as debt.
+
+*Table 6. Sources of capital, by level and type*
+
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+                          **Corporate**                                                         **Project**
+  ----------------------- --------------------------------------------------------------------- ---------------------------------------------------------------------------------------------------------------------------------
+  **Equity**              Retained earnings; share issues                                       The developer\'s own cash; joint venture partners; platforms (section 9)
+
+  **Debt**                Bank facilities; bonds; private placements; asset-backed securities   Loans from banks or non-bank lenders (sections 6 to 8); forward funding, which has features of both debt and equity (section 9)
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+The corporate column describes how any company can raise funds, and development companies are no exception. This chapter gives it less space than project finance because it is not specific to real estate and is covered thoroughly in corporate finance texts. That should not be mistaken for a judgement about its importance.
+
+The main sources of corporate equity are listed below.
+
+-   Retained earnings. For established firms this is usually the largest source: profits from completed schemes are reinvested in land and work in progress.
+
+-   Share issues. Listed companies can issue new shares through a rights issue or a placing. In February 2024, for example, the logistics developer and investor SEGRO raised about £900 million in a share placing, in part to fund its development pipeline (QuotedData, 2024).
+
+-   Owners\' capital. Private firms depend on their owners, who may be founders, families or private equity funds.
+
+The main sources of corporate debt are:
+
+-   Bank facilities. Larger firms typically borrow through revolving credit facilities provided by groups of banks.
+
+-   Bonds and private placements. These are sold to institutional investors and usually run for longer terms than bank facilities.
+
+-   Asset-backed securities (ABS). These are bonds secured on, and serviced by, a defined pool of assets, such as the rents from a portfolio of completed buildings, and not on the company as a whole. Securitising an income-producing estate lets its owner raise long-term debt against it, which can release capital for development. Lenders use the same technique. Pools of property loans are packaged into securities and sold to investors, which is one of the ways non-bank lenders fund themselves (Lockhart, 2019).
+
+With bank facilities and bonds, the lender looks to the strength of the firm as a going concern, meaning its balance sheet, cash flow and assets, and not to any one scheme. Covenants are usually set at company level, for example limits on gearing and minimum interest cover.
+
+The main users are:
+
+-   Larger housebuilders. They fund most of their activity from retained earnings and corporate facilities, which fits the phased nature of their schemes (section 2).
+
+-   Listed property companies and real estate investment trusts that develop, such as SEGRO, British Land and Landsec. They tend to fund development from the corporate balance sheet.
+
+Smaller developers are in a different position. Real estate investment trusts and property companies can raise money on the capital markets. Smaller developers cannot, and have to approach lenders and funders project by project (Goldsmith, 2019).
+
+Corporate finance has advantages and limits.
+
+-   It is usually cheaper and more flexible than project finance, and avoids negotiating each scheme separately.
+
+-   It requires scale, a track record and diversified income, so it is unavailable to most smaller developers. Access to corporate capital may therefore be one of the advantages of scale discussed in the chapter on the structure of the sector.
+
+-   It exposes the whole company to the failure of any one project, because there is no ring-fence of the kind a special purpose vehicle provides.
+
+-   Equity markets are not always open. When a company\'s shares trade below the value of its assets, issuing new shares is expensive for existing shareholders.
+
+In practice the two levels mix. Even a well-capitalised company faces choices. Derwent London, a listed developer and owner of London offices, was described in 2019 as having low gearing and enough undrawn facilities to build out the schemes it then had on site. To fund the pipeline beyond that, its options were to:
+
+-   sell existing assets;
+
+-   raise more corporate debt;
+
+-   borrow against individual projects;
+
+-   forward fund them; or
+
+-   bring in a joint venture partner (Goldsmith, 2019).
+
+## 6 Project loans: types, terms and how lenders try to limit risk
+
+A development loan is usually riskier for a lender than a loan against a completed, let building. There is typically no income to service the debt, and the collateral is a site and a part-finished structure that may be worth much less than the money spent on it if work stops. The lender\'s security is, in effect, only as good as the project\'s completion. Evidence from the United States suggests that construction loans have tended to default at more than twice the rate of other property loans in banking crises (Johnston Ross et al., 2021).
+
+Loan terms can be read as the outcome of a negotiation in which each side tries to shift risk to the other. Lenders generally try to maximise their security and control and to minimise potential losses. Developers generally try to minimise the cost of debt, limit the lender\'s recourse and keep control of the project.
+
+### 6.1 Security and recourse
+
+The lender usually seeks as much recourse as it can obtain. That may include:
+
+-   a charge over the project itself;
+
+-   charges over the borrowing company\'s other assets;
+
+-   personal guarantees from the directors, particularly for smaller borrowers;
+
+-   representation in the management of the project.
+
+The borrower usually seeks the opposite, involving limited or no recourse, with the lender\'s claim confined to the project. The standard device is the special purpose vehicle (SPV), a company that owns only the project, so that failure of the scheme should not bring down the parent (see the chapter on real estate development risk).
+
+Non-recourse lending is materially riskier for the lender, and this deserves emphasis. If the scheme fails, the lender can recover only what the site and the unfinished works will fetch. The borrower can in effect walk away, having lost no more than its equity. Its incentive to keep supporting a troubled project is therefore weakest at the point when the collateral is worth least. Lenders typically respond in three ways.
+
+-   Price. Non-recourse loans tend to carry higher margins. A study of large US banks found that loans with recourse were priced at least 20 basis points lower than comparable non-recourse loans (Loewenstein et al., 2021).
+
+-   Leverage. Lenders usually advance a smaller share of cost or value without recourse. In the same study, recourse loans had loan-to-value ratios around 3 points higher, which suggests that lenders treat a guarantee as a partial substitute for borrower equity.
+
+-   Partial recourse. Even on nominally non-recourse loans, lenders commonly ask the parent for narrower guarantees covering cost overruns, interest shortfalls or completion.
+
+### 6.2 Risk reduction in loan design
+
+*Table 7. How lenders try to reduce risk in loan design*
+
+  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Device**                                                              **What the lender is usually trying to achieve**
+  ----------------------------------------------------------------------- ------------------------------------------------------------------------------------------------------
+  Loan-to-cost (LTC) and loan-to-gross-development-value (LTGDV) limits   A cushion of equity that absorbs cost overruns or falls in value before the loan is impaired
+
+  Upfront equity from the developer                                       The developer\'s cash goes in first, so the developer loses first
+
+  Staged drawdown against a monitoring surveyor\'s certificates           Money is released only for work done, and costs to complete stay funded
+
+  Pre-let or pre-sale conditions                                          Part of the revenue risk is resolved before funds are committed
+
+  Covenants and penalties                                                 Early warning and the right to intervene, for example if costs or programme slip
+
+  Interest cover or debt service cover tests                              Mainly relevant once a building produces income, for instance on an investment loan after completion
+
+  Guarantees, bonds and insurance                                         Recovery from a third party if the contractor or borrower fails
+
+  Step-in rights                                                          The ability to take over and finish the project
+
+  Variable interest rates                                                 Interest rate risk passes to the borrower, who may then be required to hedge it
+
+  Due diligence                                                           Independent checks on valuation, costs, title, planning and the borrower\'s track record
+  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+On large loans, lenders also manage their own exposure by spreading it. A lead bank may syndicate the loan to other lenders, and pools of loans may be securitised and sold to investors.
+
+In deciding whether to lend at all, lenders typically focus on:
+
+-   the appraisal, and whether it rests on sensible assumptions about values, costs and timing;
+
+-   the borrower\'s track record on similar schemes in similar locations;
+
+-   the strength of the contractor and the professional team;
+
+-   the exit, meaning how readily the completed units can be sold or refinanced;
+
+-   the projected profit margin, which is the cushion that absorbs things going wrong before the loan is at risk (Lockhart, 2019).
+
+### 6.3 Types of loan, repayment and default
+
+Different loans tend to be used at different phases of a project.
+
+*Table 8. Typical loans at each phase of a project*
+
+  --------------------------------------------------------------------------------------------------------
+  **Phase**                           **Typical loan**
+  ----------------------------------- --------------------------------------------------------------------
+  Acquisition                         Land loan
+
+  Construction                        Construction loan
+
+  Leasing                             Bridging loan (relatively rare)
+
+  Holding                             Investment or mortgage loan, which refinances the development debt
+  --------------------------------------------------------------------------------------------------------
+
+Repayment may be structured in three broad ways.
+
+-   An amortising loan repays capital and interest in regular instalments.
+
+-   An interest-only loan pays interest periodically and repays the capital in a final \'balloon\'.
+
+-   A bullet loan pays nothing until maturity, when capital and accumulated interest fall due together. This is common in development, because there is usually no income during the build, but it is the riskiest structure for the lender. A loan of £8 million at 6% a year, rolled up for five years, would be repaid with a single payment of about £10.7 million, of which about £2.7 million is interest.
+
+UK project lending is usually \'equity first\' and not \'side by side\' (*pari passu*). The developer\'s money goes in before the lender\'s, and the lender is repaid before the developer takes any profit. Interest rates may be fixed or variable, sometimes with \'caps\' and \'collars\' that limit how far the rate can move.
+
+The headline interest margin tends to understate the cost of debt (Goldsmith, 2019). On top of interest, lenders may charge:
+
+-   an arrangement fee when the loan is agreed, usually a percentage of the whole facility and often deducted from the first drawdown, so that the borrower also pays interest on it;
+
+-   an exit fee on repayment, which may be calculated on the loan or on the gross development value, a choice that can make a large difference to the sum payable;
+
+-   a non-utilisation or commitment fee on funds that are committed but not yet drawn;
+
+-   a prepayment fee if the loan is repaid early, which compensates the lender for interest it expected to earn;
+
+-   an extension fee if the term has to be lengthened;
+
+-   the lender\'s valuation, legal and monitoring surveyor\'s costs;
+
+-   default interest at a higher rate if the borrower breaches the loan terms.
+
+Borrowers may also have to provide guarantees against cost overruns and letting voids, and those who use a broker will usually pay the broker\'s fee as well.
+
+Taken together, fees can be a surprisingly high proportion of the total cost of a development loan. Several are charged on the whole facility, or even on gross development value, whereas interest is charged only on the amount drawn. Development loans are usually drawn last, after the developer's equity and any mezzanine finance, and repaid first, so the loan is often outstanding for much less than the development period. The average balance on which interest accrues can be well below the facility, so fees account for a much larger proportion of loan costs than the ostensibly small percentages suggest. Comparisons between lenders therefore need to be made on an all-in basis.
+
+The cost of putting finance in place should not be underestimated either. The due diligence and legal work on a loan agreement, or on a joint venture or partnership agreement (section 9.1), can be as expensive as the equivalent work on buying the land. These costs are largely fixed, whatever the size of the scheme, so they weigh most heavily on small projects and small firms. Developers that finance each project separately incur them repeatedly (CMA, 2024).
+
+Default is typically triggered by:
+
+-   unpaid interest;
+
+-   unpaid principal at maturity;
+
+-   breach of a loan-to-value or loan-to-cost covenant; or
+
+-   some combination of these.
+
+In development the characteristic problem tends to arise at maturity. If the scheme is not finished, let or sold when the loan falls due, the borrower must refinance or extend on whatever terms are then available. If the lender enforces, the usual UK route is to appoint a receiver, which can generally be done quickly and without a court process. Practitioners cite this as one reason the UK is attractive to property lenders (Lockhart, 2019).
+
+### 6.4 Other loan terms
+
+Space does not allow the detail of loan agreements to be covered here, but several further terms are usually important in practice and are worth being aware of.
+
+-   *Conditions precedent*. These are requirements that must be met before the first drawdown, such as evidence of title, planning consent, insurance, a signed building contract and the lender\'s checks on the borrower. Delays in processing them can hold up the start of work.
+
+-   *Drawdown mechanics.* Funds are usually advanced monthly against work that the monitoring surveyor has certified as completed. The developer may have to pay the contractor before the advance arrives and require working capital to cover any gaps.
+
+-   *Cost-to-complete test*. Before each advance, the lender checks that the undrawn facility, together with any equity still to be contributed, is enough to finish the scheme. If it is not, drawdowns can stop until the developer fills the gap.
+
+-   *The security package*. Beyond a charge over the site, lenders usually take a debenture over the borrowing company, a charge over its shares, assignments of the building contract, any agreements for lease and the insurance proceeds, and collateral warranties from the contractor and consultants. Together these support the lender\'s step-in rights, so that the lender can, if necessary, complete the scheme instead of having to sell it partially completed.
+
+-   Longstop dates. A deadline for completing the scheme. Missing it is typically an event of default, or at least triggers extension fees.
+
+## 7 Who lends to development
+
+### 7.1 Banks and the retreat after 2008
+
+Until the global financial crisis, banks supplied most development debt in the UK. The stock of commercial real estate lending roughly doubled relative to GDP between 2003 and early 2009, and then fell back to about its 2004 level by the mid-2010s (Bank of England, 2025). Losses on development and land loans were heavy, as the chapter on booms, busts, bubbles and building cycles described.
+
+Two things appear to have kept banks cautious since. The first is experience, as development loans were among the worst-performing assets on bank balance sheets. The second is regulation. From around 2013, UK banks were required to use a \'slotting\' approach for property loans, which assigns each loan to a risk category with a fixed capital charge instead of relying on the bank\'s own models. Riskier loans, a group likely to include much speculative development, attract much higher charges, which makes them more expensive for a bank to hold (Shah and Delaney, 2013). The UK\'s implementation of the Basel 3.1 standards, due from January 2027 (PwC, 2026), continues in the same direction.
+
+Banks have not left the market. They tend to concentrate on lower-leverage loans, on schemes that are pre-let or pre-sold, and on established borrowers. In the Bayes survey of UK property lenders (formerly the Cass survey), banks still supplied more than half of residential development finance in the first half of 2025 (Lux, 2025). The larger housebuilders usually borrow from banks at corporate level and have tended to operate with little net debt since the crisis (section 5).
+
+### 7.2 The lender landscape today
+
+*Table 9. Lenders to development in the UK*
+
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Lender type**                    **Where its money comes from**                                                   **Typical role in development**                                                                         **Examples**
+  ---------------------------------- -------------------------------------------------------------------------------- ------------------------------------------------------------------------------------------------------- -------------------------------------------------
+  Clearing and international banks   Deposits and wholesale funding, subject to bank capital rules                    Lower-leverage senior loans; corporate facilities for large developers; lending to other lenders        Barclays, Lloyds, NatWest, HSBC
+
+  Challenger and specialist banks    Mainly retail and business deposits                                              Smaller residential schemes and SME developers                                                          OakNorth, Paragon, Shawbrook, United Trust Bank
+
+  Insurers and pension funds         Long-term liabilities such as annuities                                          Long-dated loans on completed, income-producing assets; forward funding (section 9)                     Legal & General, Aviva, M&G
+
+  Debt funds                         Commitments from institutional investors, often supplemented by bank borrowing   Speculative schemes, higher leverage, mezzanine and whole loans                                         Cheyne, ICG, LaSalle, Starwood, Maslow
+
+  Public lenders                     Government                                                                       Gaps left by the market, particularly SME housebuilders, infrastructure and regeneration (section 10)   Homes England and the National Housing Bank
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+The examples are illustrative and membership of each group changes over time. Smaller sources include platform and fintech lenders, family offices and overseas investors.
+
+The survey evidence suggests a division of labour (Lux, 2025; 2026).
+
+-   New lending by non-bank lenders grew faster than new lending by banks in 2025.
+
+-   Alternative lenders, including insurers, held a little under half of outstanding UK commercial real estate loans.
+
+-   Development loans made up roughly a fifth of outstanding debt.
+
+-   Debt funds supplied most of the finance for speculative and commercial schemes in the first half of 2025.
+
+-   Banks remained the larger source for residential development.
+
+### 7.3 Small and medium-sized developers
+
+Smaller developers are usually in a weaker position than large ones when raising capital. Several reasons are commonly given.
+
+-   No access to capital markets. Large housebuilders can raise equity and issue bonds; smaller firms rely on loans, usually project by project (CMA, 2024).
+
+-   Unattractive loan sizes. A small loan costs a lender almost as much to underwrite and monitor as a large one, which makes this business unattractive to large banks (Lockhart, 2019).
+
+-   Concentrated risk. A firm that depends on a few sites has lumpy, volatile cash flows, which lenders find harder to assess (CMA, 2024).
+
+-   Lower leverage. Smaller builders have typically been offered loans of around 60 to 65% of cost, and sometimes much less, compared with 70 to 80% before 2008 (CMA, 2024). More of their own equity is therefore tied up in each site, which limits the number of sites they can run at once.
+
+-   Higher all-in cost. Fees add materially to the headline interest rate (CMA, 2024), and personal guarantees are commonly required.
+
+-   Timing. Many lenders will not lend until planning permission is in place, so the costs and risks of the pre-planning stage fall on the developer\'s own equity.
+
+How far finance actually constrains smaller developers appears to vary over time. Surveys of small house builders by the Federation of Master Builders (FMB) have often, but not always, found finance to be a major problem.
+
+-   Reviewing the survey evidence, the Competition and Markets Authority concluded that finance was a barrier for a substantial minority of smaller housebuilders, typically between two and four in ten, and that it had been becoming less of an issue in the years up to 2023 (CMA, 2024).
+
+-   In the FMB\'s 2025 survey, the planning system, material costs and land availability were cited more often than finance as constraints. The finance-related complaints were mainly about interest rates and fees (FMB, 2025).
+
+-   In the same survey, government schemes run by Homes England were among the most commonly used sources of funding, alongside private investors, high street banks and brokers (FMB, 2025).
+
+The withdrawal of the large banks from this segment is often argued to have contributed to the decline of small and medium-sized builders discussed in the chapter on the structure of the sector. Governments have responded with a series of funding schemes, covered in section 10.
+
+## 8 Private credit and non-bank lenders
+
+### 8.1 Key terms
+
+-   Non-bank financial institutions (NBFIs) are, broadly, all financial institutions that are not banks, e.g., insurers, pension funds, investment funds, finance companies and others. The sector was often called \'shadow banking\', a label now used less because it implies something illicit. On the Financial Stability Board\'s measure, NBFIs held about half of global financial assets in 2024 and were growing roughly twice as fast as banks (FSB, 2025).
+
+-   Private credit is lending by non-banks that is negotiated directly with the borrower and usually held to maturity instead of being traded. Estimates put the global market at between \$1.5 trillion and \$2 trillion (FSB, 2026). Most of it consists of loans to companies, often those owned by private equity firms (Block et al., 2024).
+
+-   Real estate debt funds are the property branch of the same industry. They raise capital mainly from pension funds, insurers and similar investors, and lend it against property, including development.
+
+### 8.2 The causes of growth in non-bank lending
+
+Four drivers are usually identified, and they are likely to have reinforced one another.
+
+-   Bank regulation and retreat. Higher capital charges and post-crisis caution made riskier property loans less attractive for banks to hold (section 7.1).
+
+-   Investor demand. A long period of low interest rates after 2008 encouraged institutional investors to look for higher returns. Lending against property offered a yield premium with the protection of security over a real asset.
+
+-   Borrower demand. Non-bank lenders tend to compete on speed, flexibility and leverage more than on price (Cohen et al., 2024). Survey evidence suggests private debt funds typically lend at leverage levels that banks avoid (Block et al., 2024).
+
+-   Technology. Online platforms have lowered the cost of matching smaller borrowers with investors, though this remains a small part of the market.
+
+The result may be better described as segmentation than as displacement. Lenders that are funded and regulated differently tend to specialise in loans with different characteristics (Glancy et al., 2022). In UK development, banks appear to have kept the lower-risk business, and debt funds have taken much of the speculative and higher-leverage lending that banks used to do.
+
+### 8.3 Back leverage
+
+Many debt funds do not lend only their investors\' money. Back leverage is the practice of a debt fund borrowing from a third party, typically a bank, to part-finance the loans it makes (LaSalle, 2025). The fund borrows at a lower rate than it lends at, which raises the return to its investors. A 2026 survey of European lenders found that most debt funds were able to use back leverage and that a growing share used it on most of their loans (Knight Frank, 2026). Bank funding of non-bank lenders is not confined to debt funds. One UK specialist development lender reported in 2019 that more than half of its funding came through bank partnerships, with the rest from institutional investors and private clients (Lockhart, 2019).
+
+![Direct bank lending compared with lending through a debt fund that uses back leverage](../images/ch5/image3.png){width="5.999198381452318in" height="2.5902777777777777in"}
+
+*Figure 2. Direct bank lending compared with lending through a debt fund that uses back leverage*
+
+In the lower flow the bank lends to the fund, not to the developer. Its claim is on the fund\'s loan, which is in turn secured on the project.
+
+Two implications follow.
+
+-   The risk has not left the banking system. It has moved to a position that is usually better protected and carries a lower capital charge. Acharya et al. (2024) argue more generally that banks and non-banks finance each other, with non-banks especially dependent on banks, so their risks are intertwined.
+
+-   Leverage is layered. The developer borrows from the fund, and the fund borrows from the bank. Back leverage facilities may allow the bank to demand repayment if the underlying loan loses value, which could force a fund to act against a borrower sooner than it would otherwise choose.
+
+## 9 Raising project capital beyond loans: partners, forward funding and platforms
+
+Debt rarely covers the whole cost of a scheme, so someone has to supply the equity. Some developers do not have enough, and others prefer not to commit what they have. This section covers three ways of bringing other people\'s capital into a project or a programme of projects.
+
+### 9.1 Joint ventures and equity partners
+
+In a joint venture, one or more partners contribute equity alongside the developer and share in profit and loss. The partner may be:
+
+-   a landowner, which contributes the site in place of cash;
+
+-   an institutional investor, a sovereign wealth fund or a private equity real estate fund, which contributes most of the cash;
+
+-   another developer, sharing a scheme that is too large or too risky for one firm; or
+
+-   a public body, which may contribute land, funding or both.
+
+Where a financial partner supplies most of the equity, the arrangement usually has the following features.
+
+-   The scheme is held in a new company owned by the partners, which may then borrow in its own right.
+
+-   The developer invests a minority share alongside the partner. Co-investors typically insist on this \'hurt money\', so that the developer shares in any loss.
+
+-   The developer manages the project for a fee.
+
+-   The developer earns a disproportionate share of profit once the partner has received an agreed minimum return, often called a \'promote\'.
+
+The developer gives up part of the profit, and usually some control, in exchange for being able to carry out a scheme it could not fund alone.
+
+Partnerships are also costly to set up. As with loans (section 6.3), the due diligence and legal work on a partnership agreement can be as expensive as that on the land purchase.
+
+The agreement between the partners deals with much more than how profit is divided. In this context the developer is often called the general partner (GP) or operating partner, and the capital partner the limited partner (LP), terms borrowed from fund structures. Space does not allow the agreement to be covered in detail, but the following clauses are usually among the most important and most heavily negotiated.
+
+-   *Contributions in kind.* Where the developer contributes land instead of cash, the value placed on it determines how much of the developer\'s co-investment it counts for. It can be one of the most contested figures in the agreement.
+
+-   *The distribution waterfall.* The order in which the partners receive their capital back and their preferred return, and the hurdles at which the developer\'s promote increases (see the chapter on modelling debt and promote structures).
+
+-   *Fees to the GP (developer)*. A development management fee and sometimes acquisition, letting or disposal fees. Fees are paid whatever the outcome, whereas the promote depends on performance, so capital partners typically push for lower fees and a larger promote.
+
+-   *Reserved matters.* Decisions the developer cannot take without the partner\'s consent, such as changes to the budget or business plan, construction-related variations above a threshold, appointing the contractor, lettings outside agreed terms, sales, refinancing and contracts with businesses related to the developer.
+
+-   Cost overruns. Who must fund them, and what happens to a partner that cannot. A partner that fails to fund typically has its share diluted (i.e. reduced).
+
+-   Removal of the developer. The circumstances in which the partner can replace the developer as manager, and how narrowly \'cause\' is defined.
+
+-   Exit. The intended holding period, who can force a sale and when, and restrictions on selling a stake, including pre-emption, \'drag-along\' rights (allowing majority owners to require minority owners to sell) and \'tag-along\' rights (allowing minority owners to participate in a sale by the majority owner).
+
+-   Deadlock. How disagreements are resolved, for example by escalation to senior individuals, expert determination of valuation disputes, options for one partner to buy out the other or, more rarely, a \'shoot-out\' in which one partner names a price at which the other must either buy or sell.
+
+Practitioners often observe that joint ventures rarely break down over the profit split, which is agreed at the outset by willing parties. Disputes more commonly arise over cost overruns, the timing of a sale, fees and the value of contributed land, issues that may receive less attention when the agreement is negotiated.
+
+Two deals show how varied equity partnerships can be.
+
+-   Preferred equity. In 2024 Quintain, the developer of Wembley Park, which is owned by funds managed by Lone Star, raised £755 million of preferred equity in a deal led by the credit arm of Ares Management to fund further build-to-rent development (Lone Star Funds, 2024). Private credit investors (section 8) were here supplying capital that is not a loan.
+
+-   Releasing capital from existing assets. In January 2025 Grosvenor sold a 25% interest in a portfolio of Mayfair offices and shops valued at about £1.2 billion to Norway\'s sovereign wealth fund, keeping 75% and continuing to manage the portfolio (Norges Bank Investment Management, 2025). Grosvenor presented the deal as part of a strategy of realising capital to fund its development pipeline, which includes the South Molton scheme in the West End (Grosvenor, 2025). The arrangement suits both sides. The investor acquires a share of a mature, income-producing estate without taking development risk. The owner raises equity for regeneration without borrowing and without selling outright. This route is open mainly to owners of substantial standing portfolios.
+
+### 9.2 Forward funding
+
+Consider a developer that owns a site, or controls it through an option, and has obtained planning consent. It could:
+
+-   borrow from a lender and carry out the project;
+
+-   borrow from a lender, bring in a co-investor and carry out the project;
+
+-   sell the site to another developer, take the profit and move on to other land; or
+
+-   enter a forward funding agreement with an investor.
+
+A typical forward funding deal works as follows.
+
+-   The investor buys the site from the developer once consent is in place.
+
+-   The investor pays the costs of building out the scheme as they arise.
+
+-   The developer manages the development for a fee: procurement, construction, lettings and sales.
+
+-   On completion, the investor owns the finished building and the developer receives a share of the profit.
+
+Forward funding is a hybrid. The investor is an owner and not a lender, but it usually earns a fixed return on its money during the build, as a lender would.
+
+*Table 10. What the investor and the developer pay and receive under forward funding*
+
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+                          **Investor (funder)**                                                                                                                                         **Developer**
+  ----------------------- ------------------------------------------------------------------------------------------------------------------------------------------------------------- -----------------------------------------------------------------------------------------------------------
+  Pays                    The site price, before build-out; the development costs, during build-out; a development management fee; a performance-linked profit share after completion   Nothing, or some \'hurt money\'
+
+  Receives                The completed building; a fixed return on the money invested in site and costs; a share of the development profit                                             Payment for the site; a development management fee; a performance-linked share of profit after completion
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+For the developer, forward funding offers:
+
+-   an early exit from the investment in land;
+
+-   access to funding without borrowing;
+
+-   potentially very high returns on equity, because little or no capital is left in the scheme;
+
+-   limited exposure to losses after the land sale;
+
+-   continued exposure to the upside through the profit share.
+
+For the investor, it offers:
+
+-   access to a new building of the kind it wants to own, which may be hard to buy in the open market;
+
+-   access to development expertise it may not have;
+
+-   a return on its money during the build;
+
+-   a share in any development profit.
+
+The risks are usually divided along the following lines (Goldsmith, 2019).
+
+-   Yield. The funder is in effect buying an investment that does not yet exist, and typically looks for a somewhat higher yield (lower price) than it would accept on a completed, let building.
+
+-   Notional interest. The interest that accrues on the funder\'s outlay during the build is treated as a cost of the project when the profit is calculated.
+
+-   Construction risk. This is commonly passed down through a fixed-price building contract with damages for late delivery.
+
+-   Planning risk. This is usually avoided by making the agreement conditional on consent.
+
+-   Letting risk. This is harder to remove, so part of the developer\'s profit is often held back until leases are signed.
+
+Forward funding tends to be used where long-term investors want purpose-built assets, for example build-to-rent housing, student accommodation and logistics. Insurers and pension funds are typical funders.
+
+A forward sale should be distinguished from forward funding. The investor agrees to buy the building on completion at an agreed price but pays nothing during the build, so it is not a source of funding and the developer must still finance construction. Its relevance is indirect. An agreed exit usually makes that finance easier to obtain.
+
+### 9.3 Platforms
+
+A more recent model is the platform. Here a developer creates a collective vehicle, or a series of them, through which several investors commit equity to a programme of projects, and the vehicle then raises its own debt. The developer typically manages the vehicle, invests a minority share and earns fees and a share of performance. A platform differs from a joint venture mainly in scope and permanence. A joint venture usually funds one scheme, whereas a platform is intended to fund a pipeline and often to hold the completed assets.
+
+Two London-based firms illustrate the model.
+
+-   Delancey invests mainly through client funds and co-investment vehicles. Its build-to-rent business Get Living, which began with the former Olympic athletes\' village in east London, was recapitalised in 2018 through a new vehicle co-sponsored by a Delancey-advised fund and Oxford Properties, the property arm of a Canadian pension plan. Other shareholders at the time included the Dutch pension investor APG and Qatari Diar. By 2020 the vehicle had attracted a Swedish pension fund, Allianz and a UK local authority pension pool, taking equity commitments to about £1.2 billion for Get Living\'s development pipeline and acquisitions (Delancey, 2018; Oxford Properties, 2020). Delancey also acquired the Earls Court site in 2019 in a venture between a client fund and APG, working alongside Transport for London (Delancey, 2019).
+
+-   Quintain was a listed company until it was bought by Lone Star funds in 2015. It has since developed Wembley Park largely as a build-to-rent estate that it retains and operates, funded by its owner\'s equity, project and investment loans, and the preferred equity described above.
+
+Investors use platforms because:
+
+-   they gain exposure at scale to a sector and a pipeline;
+
+-   the manager\'s own money is invested alongside theirs;
+
+-   capital can be committed once and drawn down across many projects, which is more efficient than negotiating scheme by scheme.
+
+Developers use them because:
+
+-   they obtain committed, patient capital far larger than their own balance sheets;
+
+-   they earn recurring fee income;
+
+-   debt can be raised at the level of the vehicle, secured on a pool that includes completed, income-producing assets, which is usually cheaper than development loans on single schemes.
+
+The developer becomes, in effect, a manager of other people\'s capital. This connects to the rise of alternative asset managers discussed in the chapter on the structure of the sector.
+
+## 10 Government as a source of capital
+
+The state is a further source of both debt and equity. Governments intervene where market funding is constrained or where projects generate wider public benefits that private investors may not capture. In England the main channel is Homes England and, since April 2026, its subsidiary the National Housing Bank, although combined authorities and local councils also provide funding. Public capital tends to matter most in three situations.
+
+-   Gaps in the market. The clearest case is lending to small and medium-sized developers (section 7.3).
+
+-   Regeneration. On many brownfield and town-centre schemes the costs of land assembly, remediation and infrastructure exceed what the completed development is worth, so the scheme is not viable without public money.
+
+-   Unlocking sites. Large sites often need roads, transport links or utilities before any building can start. No single developer may be willing or able to fund these upfront, so public funding is used to \'unlock\' the site for private development.
+
+### 10.1 Forms of public funding
+
+Public bodies can provide capital in several forms (Homes England, 2026).
+
+-   Loans. These include development finance and longer-term infrastructure loans, repaid from the proceeds of the scheme.
+
+-   Guarantees. The state guarantees loans or bonds provided by private lenders and investors, which lowers their risk and is intended to draw in private capital.
+
+-   Equity. Public bodies invest alongside private partners in joint ventures and platforms (section 9), usually as a minority.
+
+-   Grant. This is used for brownfield remediation, site preparation, strategic infrastructure and affordable housing. Grant is not repaid, so it fills the gap between cost and value instead of financing it.
+
+-   Land. Public bodies assemble sites, or contribute land they already own as their share of a partnership.
+
+These are often combined. On a large, multi-phase regeneration scheme, Homes England may assemble land, provide grant and loans for infrastructure, and then lend for the development itself (Homes England, 2026). In December 2025, for example, it awarded a £23 million infrastructure grant to Transport for London for a transit link, as a step towards opening up brownfield land in east London intended for 25,000 to 30,000 homes (Homes England, 2025).
+
+Public funding is usually conditional. Applicants generally have to show that the scheme would not proceed as quickly, or at all, without it (Homes England, 2026).
+
+### 10.2 Funding for small and medium-sized developers
+
+UK governments have used a succession of instruments to improve the supply of finance to smaller developers (Brien and Ward, 2023; CMA, 2024).
+
+-   Home Building Fund, from 2016. Homes England lent directly to developers, mostly smaller firms, and funded infrastructure.
+
+-   ENABLE Build, from 2019. A guarantee programme intended to encourage banks and specialist lenders to lend more to smaller housebuilders.
+
+-   Housing Accelerator Fund, from 2021. Homes England provided capital to a specialist bank to lend to smaller builders at higher loan-to-value ratios than usual.
+
+-   Levelling Up Home Building Fund, from 2022. This replaced the Home Building Fund, with development finance for smaller builders and infrastructure funding.
+
+-   National Housing Bank, from 2026. It can deploy up to £16 billion through loans, equity and guarantees. Its products for smaller developers include loans aimed at the equity tied up in each site, revolving facilities across several sites, and alliances that channel its capital through private lenders (Capsticks, 2026; Homes England, 2026).
+
+Two observations may be made. The instruments have moved between direct lending, guarantees and funding private lenders, which suggests no settled view on the best approach. And the schemes have been replaced frequently, which may itself make them harder for small firms to use.
+
+## 11 Key points
+
+-   Development usually absorbs cash well before it generates any, so developers need to raise capital, both equity and debt.
+
+-   The capital that a scheme needs depends on its peak funding requirement. Phasing and vendor financing can reduce it. For residential development, purchasers\' deposits are conventionally held in escrow in the UK and do not normally fund construction.
+
+-   Leverage tends to raise the return on equity when debt costs less than the project earns, and to magnify losses when it does not. Higher debt generally means more volatile equity returns.
+
+-   The capital stack orders claims by priority. Senior debt is repaid first and earns least; equity is repaid last, earns most and absorbs losses first. Each additional step of leverage tends to cost disproportionately more.
+
+-   Developers, like any company, can raise equity and debt at corporate level, through retained earnings, share issues, bank facilities, bonds and asset-backed securities. This is usually the main source for the largest firms but is not available to most smaller developers.
+
+-   Lenders generally try to maximise security and control. Developers generally try to minimise cost and recourse. Non-recourse lending is riskier for the lender and will tend to be priced and structured accordingly.
+
+-   UK project lending is usually \'equity first\'. Fees can be a surprisingly high proportion of the cost of debt, so the headline interest margin may understate it. The due diligence and legal costs of loan and partnership agreements can be as expensive as those of buying the land.
+
+-   Since the global financial crisis, banks have tended to concentrate on lower-risk development lending. Debt funds and other non-bank lenders now appear to supply much of the speculative and higher-leverage finance, although banks remain exposed through back leverage.
+
+-   Smaller developers usually face lower leverage, higher costs and fewer sources of capital. Surveys often, but not always, find finance to be a major constraint for them.
+
+-   Project equity can be raised through joint ventures, in which co-investors usually expect the developer to commit \'hurt money\'. Forward funding lets a developer build with little or no capital of its own.
+
+-   Platforms allow some developers to raise equity and debt from institutional investors for a pipeline of projects, turning the developer partly into a manager of other people\'s capital.
+
+-   The state provides loans, guarantees, equity, grant and land, mainly to fill gaps in the market for smaller developers, to make regeneration viable and to unlock sites that need upfront infrastructure.
+
+## References
+
+Acharya, V.V., Cetorelli, N. and Tuckman, B. (2024) [Where do banks end and NBFIs begin?](https://www.nber.org/papers/w32316) NBER Working Paper 32316.
+
+Bank of England (2025) [Financial Stability Report, December 2025](https://www.bankofengland.co.uk/financial-stability-report/2025/december-2025). London: Bank of England.
+
+Block, J., Jang, Y.S., Kaplan, S.N. and Schulze, A. (2024) [A survey of private debt funds](https://www.nber.org/papers/w30868). *Review of Corporate Finance Studies*, 13(2), 335--383.
+
+Brien, P. and Ward, M. (2023) [Future of small and medium-sized housebuilders](https://researchbriefings.files.parliament.uk/documents/CDP-2023-0100/CDP-2023-0100.pdf). House of Commons Library Debate Pack CDP-0100, 5 May.
+
+Capsticks (2026) [The National Housing Bank: unlocking new finance for housing delivery](https://www.capsticks.com/insights/the-national-housing-bank-unlocking-new-finance-for-housing-delivery). 8 May.
+
+Cohen, C., Ferreira, C., Natalucci, F. and Sugimoto, N. (2024) [Fast-growing \$2 trillion private credit market warrants closer watch](https://www.imf.org/en/blogs/articles/2024/04/08/fast-growing-usd2-trillion-private-credit-market-warrants-closer-watch). IMF Blog, 8 April. Summarises Chapter 2 of the IMF *Global Financial Stability Report*, April 2024.
+
+Competition and Markets Authority (CMA) (2024) [Housebuilding market study: final report, Appendix I: Barriers to entry and expansion](https://assets.publishing.service.gov.uk/media/65d8916a6efa83001ddcc59d/_Appendix_I_Barriers_to_entry_and_expansion__.pdf). London: CMA.
+
+Delancey (2018) [Get Living opens DOOR to recapitalisation and targets 12,500 homes](https://delancey.com/get-living-opens-door-to-recapitalisation-and-targets-12500-homes/). News release, 18 July.
+
+Delancey (2019) [Delancey and APG joint venture complete £425 million acquisition of Earls Court](https://delancey.com/delancey-and-apg-joint-venture-complete-425-million-acquisition-of-earls-court/). News release, 2 December.
+
+Federation of Master Builders (FMB) (2025) [FMB Small House Builders\' Survey 2025](https://www.fmb.org.uk/resource/fmb-house-builders-survey-2025.html). 15 December.
+
+Financial Stability Board (2025) [Global Monitoring Report on Nonbank Financial Intermediation 2025](https://www.fsb.org/2025/12/fsb-reports-continued-growth-in-nonbank-financial-intermediation-in-2024-to-256-8-trillion/). Basel: FSB.
+
+Financial Stability Board (2026) [Report on Vulnerabilities in Private Credit](https://www.fsb.org/2026/05/report-on-vulnerabilities-in-private-credit/). Basel: FSB.
+
+Glancy, D., Krainer, J.R., Kurtzman, R.J. and Nichols, J.B. (2022) [Intermediary segmentation in the commercial real estate market](https://ideas.repec.org/a/wly/jmoncb/v54y2022i7p2029-2080.html). *Journal of Money, Credit and Banking*, 54(7), 2029--2080.
+
+Goldsmith, J. (2019) *Development finance*. Guest lecture, University of Reading, 18 March. Savills Strategic Investment Advisory.
+
+Grosvenor (2025) [Grosvenor announces strong financial, social and environmental performance](https://www.grosvenor.com/news-insights/grosvenor-announces-strong-financial,-social-and-environmental-performance). News release, 27 May.
+
+Homes England (2025) [Homes England awards £23 million infrastructure grant in latest step towards unlocking wide-scale regeneration and thousands of new homes in London](https://www.gov.uk/government/news/homes-england-awards-23-million-infrastructure-grant-in-latest-step-towards-unlocking-wide-scale-regeneration-and-thousands-of-new-homes-in-london). News release, 1 December.
+
+Homes England (2026) [Investment prospectus 2026](https://assets.publishing.service.gov.uk/media/69ccde98a2e82c1bd822d7cf/Homes_England_Investment_prospectus_2026.pdf). Homes England and National Housing Bank.
+
+Johnston Ross, E., Nichols, J.B. and Shibut, L. (2021) [Determinants of losses on construction loans: bad loans, bad banks, or bad markets?](https://www.fdic.gov/analysis/cfr/working-papers/2021/cfr-wp2021-07.pdf) FDIC Center for Financial Research Working Paper 2021-07.
+
+Knight Frank (2026) [Back leverage becomes a defining feature of European CRE credit](https://www.knightfrank.co.uk/newsroom/article/2026/3/back-leverage-becomes-a-defining-feature-of-european-cre-credit). News release on the *Behind the Stack 2.0* report, 9 March.
+
+LaSalle Investment Management (2025) [An introduction to back leverage in real estate debt funds](https://www.lasalle.com/research-and-insights/understanding-back-leverage/). 21 October.
+
+Lockhart, R. (2019) *Property development finance*. Guest lecture, University of Reading, November. LendInvest.
+
+Loewenstein, L., Glancy, D., Kurtzman, R. and Nichols, J. (2021) [Recourse as shadow equity: evidence from commercial real estate loans](https://www.clevelandfed.org/publications/working-paper/wp-2120-recourse-as-shadow-equity). Federal Reserve Bank of Cleveland Working Paper 21-20.
+
+Lone Star Funds (2024) [Ares Management and Lone Star partner on £755 million preferred equity investment to Wembley\'s Quintain](https://www.lonestarfunds.com/ares-management-and-lone-star-partner-on-755-million-preferred-equity-investment-to-wembleys-quintain/). News release, 30 July.
+
+Lux, N. (2025) *Bayes UK Commercial Real Estate Lending Report: Mid-Year 2025*. London: Bayes Business School. [News release](https://www.bayes.citystgeorges.ac.uk/news-and-events/news/2025/october/banks-and-development-financing-drove-uk-commercial-real-estate-lending-surge-in-first-half-of-2025), 22 October.
+
+Lux, N. (2026) *Bayes UK Commercial Real Estate Lending Report: Year-End 2025*. London: Bayes Business School. [News release](https://www.bayes.citystgeorges.ac.uk/news-and-events/news/2026/may/sluggish-investment-in-uk-commercial-real-estate-market-sparks-price-war-for-refinancing-loans), 11 May.
+
+Norges Bank Investment Management (2025) [Fund makes new investment in London](https://www.nbim.no/en/news-and-insights/the-press/press-releases/2025/fund-makes-new-investment-in-london/). Press release, 21 January.
+
+Oxford Properties (2020) [Oxford and Delancey secure further £410 million from Allianz and LPP, raising total of £1.2 billion for build-to-rent platform](https://www.oxfordproperties.com/news/oxford-and-delancey-secure-further-410-million-from-allianz-and-lpp-raising-total-of-12-billion-for-build-to-rent-platform). News release, 24 August.
+
+PwC (2026) [PRA publishes final Basel 3.1 rules](https://www.pwc.co.uk/industries/financial-services/understanding-regulatory-developments/pra-publishes-final-basel-3-1-rules.html). 23 January.
+
+QuotedData (2024) [SEGRO raises £907m in placing](https://quoteddata.com/2024/02/segro-raises-907m-placing/). 28 February.
+
+Shah, A. and Delaney, M. (2013) [The new \'slotting\' regulations: what are they and why should I care?](https://www.mondaq.com/uk/real-estate/241122/the-new-slotting-regulations-what-are-they-and-why-should-i-care) Mondaq, 24 May.
