@@ -30,6 +30,11 @@ By the end of this chapter you should have a better understanding of:
 
 This chapter assumes you are already comfortable with the basic financial maths used in real estate appraisal. That means compounding and discounting, converting annual rates to monthly or quarterly ones, capitalising income at a yield, net present value (NPV), internal rate of return (IRR), and profit measures such as profit on cost, profit on GDV and the equity multiple. These concepts are used throughout, often without explanation. If any of them are unfamiliar, you are likely to find much of the chapter hard going. It could be worth revising them before reading on.
 
+::: {.callout-tip}
+## Need a refresher?
+If you need to refresh or improve your knowledge of the key calculations and metrics underpinning real estate appraisal and financial modelling, you should find the first chapter of [Real Estate Investment Appraisal: A Primer](https://240764.github.io/REAppraisalPrimer/chapters/01-financial-calculations.html) helpful.
+:::
+
 ## 2. Key principles
 
 ### 2.1 The residual principle
