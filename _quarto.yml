@@ -23,6 +23,9 @@ book:
     - chapters/07-debt-and-promote.qmd
     - chapters/08-risk.qmd
 
+filters:
+  - wide-tables.lua
+
 # Chapters are numbered automatically; section numbers inside each
 # chapter (1., 1.1 ...) are written into the text, so Quarto leaves them alone.
 number-sections: true
@@ -51,6 +54,8 @@ format:
       text: |
         % Number chapters only; section numbers are already in the text
         \setcounter{secnumdepth}{0}
+        % Sideways pages for the widest cash-flow tables
+        \usepackage{pdflscape}
 
 lang: en-GB
 date-format: "D MMMM YYYY"
