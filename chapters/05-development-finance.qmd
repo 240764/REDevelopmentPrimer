@@ -80,6 +80,11 @@ The asset earns 10% in every row. What changes is how that return is divided bet
 
 ### 3.2 A simplified development example
 
+::: {.callout-tip}
+## Need a refresher?
+If you need to refresh or improve your knowledge of the key calculations and metrics underpinning real estate appraisal and financial modelling, you should find the first chapter of [Real Estate Investment Appraisal: A Primer](https://240764.github.io/REAppraisalPrimer/chapters/01-financial-calculations.html) helpful.
+:::
+
 The same mechanism applies to a development project, where costs and revenues are spread over time. A simplified scheme runs for ten quarters. Land costs 25 at the start, other development costs total 50, and sales of 30 are received in each of the last three quarters. Total costs are 75, gross development value is 90 and cash profit is 15.
 
 *Table 2. Project cash flow with no loan*
