@@ -36,7 +36,7 @@ The primer is organised around a small number of themes that, taken together, he
 
 -   the development land market: how development land is valued, supplied, assembled and traded, and why land availability is typically more salient in residential than in commercial development;
 -   the development process: what development and developers are, the different types of development organisation, and the main ways in which the development process has been modelled;
--   the structure of the development sector: the population of firms that develop, how concentrated and specialised they are, and how residential and commercial development are organised differently;
+-   the structure of the development sector: the population of firms that develop, how concentrated and specialised they are, and how, in the UK anyway, residential and commercial development are organised differently;
 -   risk: the nature and sources of development risk, and the ways in which it may be measured, priced, shared and managed;
 -   development cycles: why development activity tends to be volatile, and how lags, expectations and credit interact with market cycles;
 -   raising capital: the sources and forms of equity and debt for development, from corporate finance to project loans, joint ventures, forward funding and platforms;
