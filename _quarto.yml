@@ -12,6 +12,9 @@ book:
   repo-actions: [edit, issue]
   downloads: [pdf]
   search: true
+  # Link previews when pages are shared (LinkedIn, Teams, Slack etc.)
+  open-graph: true
+  twitter-card: true
   chapters:
     - index.qmd
     - chapters/01-development-process.qmd

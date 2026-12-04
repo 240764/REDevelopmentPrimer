@@ -1,3 +1,9 @@
+---
+# Shown in Google results and link previews
+description: "Risk in real estate development: identifying, measuring, pricing and managing revenue, construction, financing, planning and political risk."
+image: ../images/ch8/cover.png
+---
+
 # Risk in Real Estate Development
 
 ::: {.content-visible when-format="html"}

@@ -1,3 +1,9 @@
+---
+# Shown in Google results and link previews
+description: "Modelling senior and mezzanine debt and equity promote (waterfall) structures in development appraisals, with worked cash flow examples."
+image: ../images/ch7/cover.png
+---
+
 # Modelling Debt and Promote Structures in Development Appraisal
 
 ::: {.content-visible when-format="html"}

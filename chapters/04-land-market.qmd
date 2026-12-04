@@ -1,3 +1,9 @@
+---
+# Shown in Google results and link previews
+description: "How the development land market works: who owns land, how it changes hands, land promotion, option agreements, transparency and the land banking debate."
+image: ../images/ch4/cover.png
+---
+
 # The Development Land Market
 
 ::: {.content-visible when-format="html"}

@@ -1,3 +1,9 @@
+---
+# Shown in Google results and link previews
+description: "An introduction to development appraisal: the residual method, key inputs and outputs, site value, developer's profit and cash flow appraisal methods."
+image: ../images/ch6/cover.png
+---
+
 # An Introduction to Development Appraisal
 
 ::: {.content-visible when-format="html"}

@@ -1,3 +1,9 @@
+---
+# Shown in Google results and link previews
+description: "An open introduction to real estate development: the development process, land markets, cycles, development finance, appraisal, promote structures and risk."
+image: images/ch0/cover.png
+---
+
 # Introduction {.unnumbered}
 
 ::: {.content-visible when-format="html"}

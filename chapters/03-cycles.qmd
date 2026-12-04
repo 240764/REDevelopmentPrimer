@@ -1,3 +1,9 @@
+---
+# Shown in Google results and link previews
+description: "Why real estate development booms and busts: building cycles, bubbles, supply lags, expectations, credit and the role of the state."
+image: ../images/ch3/cover.png
+---
+
 # Booms, Busts, Bubbles and Building Cycles
 
 ::: {.content-visible when-format="html"}

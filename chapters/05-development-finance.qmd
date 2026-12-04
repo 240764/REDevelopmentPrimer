@@ -1,3 +1,9 @@
+---
+# Shown in Google results and link previews
+description: "How developers raise equity and debt: leverage, the capital stack, development loans, lenders, private credit, forward funding and joint ventures."
+image: ../images/ch5/cover.png
+---
+
 # Financing Real Estate Development: Raising Equity and Debt
 
 ::: {.content-visible when-format="html"}

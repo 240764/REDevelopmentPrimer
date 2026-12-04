@@ -1,3 +1,9 @@
+---
+# Shown in Google results and link previews
+description: "The structure of the real estate development industry: firm size, ownership and business models in UK housebuilding and office development."
+image: ../images/ch2/cover.png
+---
+
 # The Structure of the Real Estate Development Sector
 
 ::: {.content-visible when-format="html"}

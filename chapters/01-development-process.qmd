@@ -1,3 +1,9 @@
+---
+# Shown in Google results and link previews
+description: "What counts as real estate development, who counts as a developer, and the main models of the development process: equilibrium, event, agency and structure."
+image: ../images/ch1/cover.png
+---
+
 # Development, Developers and Models of the Development Process
 
 ::: {.content-visible when-format="html"}
