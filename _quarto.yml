@@ -7,7 +7,10 @@ project:
 
 book:
   title: "Real Estate Development: A Primer"
-  author: "Pat McAllister"
+  author:
+    - name: Pat McAllister
+      affiliations:
+        - name: "Department of Real Estate and Planning, University of Reading"
   date: "2026-12-03"
   publisher: "Department of Real Estate and Planning, University of Reading"
   site-url: https://240764.github.io/REDevelopmentPrimer/
@@ -15,6 +18,10 @@ book:
   repo-actions: [edit, issue]
   downloads: [pdf]
   search: true
+  # Shown at the foot of every page
+  page-footer:
+    left: "Pat McAllister · Department of Real Estate and Planning, University of Reading"
+    right: "Open textbook · [Development Primer](https://240764.github.io/REDevelopmentPrimer/) · [Appraisal Primer](https://240764.github.io/REAppraisalPrimer/)"
   # Link previews when pages are shared (LinkedIn, Teams, Slack etc.)
   open-graph: true
   twitter-card: true
@@ -47,6 +54,7 @@ format:
     toc-depth: 3
     smooth-scroll: true
     reference-location: margin
+    lightbox: auto        # click an image (e.g. a cover) to enlarge it
   pdf:
     pdf-engine: xelatex
     documentclass: scrreprt

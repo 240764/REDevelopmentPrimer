@@ -1,8 +1,8 @@
 /* Chapter cover image shown at the top of each chapter (web version only) */
 img.chapter-cover {
   display: block;
-  max-width: 340px;
-  width: 60%;
+  max-width: 480px;
+  width: 75%;
   margin: 0.5rem auto 2rem;
   box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
 }
@@ -49,3 +49,7 @@ td.neg {
 .quarto-dark td.neg {
   color: #ff8a80;
 }
+
+/* Make the author and affiliation stand out on the home page */
+.quarto-title-meta-heading { font-size: 0.8rem; letter-spacing: 0.05em; }
+.quarto-title-meta-contents { font-size: 1.05rem; }
