@@ -1,6 +1,9 @@
 project:
   type: book
   output-dir: _book
+  # Google Search Console verification (copied to the site as-is)
+  resources:
+    - googleb93a4b5631639b32.html
 
 book:
   title: "Real Estate Development: A Primer"
