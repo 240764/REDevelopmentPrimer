@@ -210,7 +210,7 @@ Finally, the boundaries between segments are not fixed. Breaking large sites int
 
 The route land takes from owner to builder depends mainly on whether it already has planning consent. Figure 1 sets out three idealised transaction chains. Actual transactions are often messier...
 
-![Idealised transaction chains · adapted from McAllister (2023a)](../images/ch4/image2.png){width="6.0in" height="3.767856517935258in"}
+![](../images/ch4/image2.png){width="6.0in" height="3.767856517935258in" fig-alt="Idealised transaction chains · adapted from McAllister (2023a)"}
 
 **Figure 1. Idealised transaction chains for immediate and strategic land**
 
@@ -506,7 +506,7 @@ Academic work in the 1980s framed land banks as serving both housebuilders\' \"p
 
 McAllister\'s (2023a, 2023b) submissions to the CMA analysed the annual reports of the seven largest listed housebuilders from 2007 to 2022.
 
-![McAllister (2023b), from housebuilders\' annual reports · Barratt, Bellway, Persimmon, Redrow, Taylor Wimpey, Vistry · 2007--2022](../images/ch4/image3.png){width="6.0in" height="3.0535706474190727in"}
+![](../images/ch4/image3.png){width="6.0in" height="3.0535706474190727in" fig-alt="McAllister (2023b), from housebuilders' annual reports · Barratt, Bellway, Persimmon, Redrow, Taylor Wimpey, Vistry · 2007--2022"}
 
 **Figure 2. Short-term land banks of large listed UK housebuilders, in years of supply, 2007--2022 (excluding Berkeley)**
 
@@ -556,7 +556,7 @@ US housebuilders do not distinguish between short-term and strategic land in the
 
 Over the past decade the largest US housebuilders have adopted \'land-light\' or \'asset-light\' strategies, shifting from owning to controlling their pipelines. D.R. Horton, the largest US housebuilder, has led the way.
 
-![McAllister (2023b), from D.R. Horton annual reports · fiscal years 2006--2022](../images/ch4/image4.png){width="6.0in" height="2.9821423884514435in"}
+![](../images/ch4/image4.png){width="6.0in" height="2.9821423884514435in" fig-alt="McAllister (2023b), from D.R. Horton annual reports · fiscal years 2006--2022"}
 
 **Figure 3. D.R. Horton\'s lots owned and controlled, in years of supply, 2006--2022**
 

@@ -171,7 +171,7 @@ Because most developers borrow, financial modelling of a scheme rarely stops at 
 
 The capital stack is the set of layered claims on a project\'s cash flows and assets. The layers differ mainly in their order of repayment. Those repaid first usually bear the least risk and accept the lowest return; those repaid last bear the most risk and expect the highest return.
 
-![The capital stack: senior debt, mezzanine debt and equity, ordered by priority of repayment](../images/ch5/image2.png){width="6.0in" height="2.9285706474190727in"}
+![](../images/ch5/image2.png){width="6.0in" height="2.9285706474190727in" fig-alt="The capital stack: senior debt, mezzanine debt and equity, ordered by priority of repayment"}
 
 *Figure 1. The capital stack: three layers, ordered by priority of repayment*
 
@@ -525,7 +525,7 @@ The result may be better described as segmentation than as displacement. Lenders
 
 Many debt funds do not lend only their investors\' money. Back leverage is the practice of a debt fund borrowing from a third party, typically a bank, to part-finance the loans it makes (LaSalle, 2025). The fund borrows at a lower rate than it lends at, which raises the return to its investors. A 2026 survey of European lenders found that most debt funds were able to use back leverage and that a growing share used it on most of their loans (Knight Frank, 2026). Bank funding of non-bank lenders is not confined to debt funds. One UK specialist development lender reported in 2019 that more than half of its funding came through bank partnerships, with the rest from institutional investors and private clients (Lockhart, 2019).
 
-![Direct bank lending compared with lending through a debt fund that uses back leverage](../images/ch5/image3.png){width="5.999198381452318in" height="2.5902777777777777in"}
+![](../images/ch5/image3.png){width="5.999198381452318in" height="2.5902777777777777in" fig-alt="Direct bank lending compared with lending through a debt fund that uses back leverage"}
 
 *Figure 2. Direct bank lending compared with lending through a debt fund that uses back leverage*
 
