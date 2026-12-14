@@ -65,11 +65,17 @@ format:
     colorlinks: true
     lang: en-GB
     include-in-header:
-      text: |
-        % Number chapters only; section numbers are already in the text
-        \setcounter{secnumdepth}{0}
-        % Sideways pages for the widest cash-flow tables
-        \usepackage{pdflscape}
+      - text: |
+          % Number chapters only; section numbers are already in the text
+          \setcounter{secnumdepth}{0}
+          % Sideways pages for the widest cash-flow tables
+          \usepackage{pdflscape}
+          % Book details used by the PDF cover and title page
+          \newcommand{\BookAuthors}{Pat McAllister}
+          \newcommand{\BookDate}{December 2026}
+          \newcommand{\BookURL}{https://240764.github.io/REDevelopmentPrimer/}
+          \newcommand{\BookAccent}{C8553D}
+      - file: titlepage.tex
 
 lang: en-GB
 date-format: "D MMMM YYYY"

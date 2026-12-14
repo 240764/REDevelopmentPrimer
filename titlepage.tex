@@ -1,0 +1,40 @@
+% ---- PDF cover, title page and colours ------------------------------------
+% Book details (\BookAuthors, \BookDate, \BookURL, \BookAccent) are set in
+% _quarto.yml; the cover image is images/book-cover.png.
+\usepackage{xcolor}
+\usepackage{eso-pic}   % places the cover image behind the first page
+\AtBeginDocument{\definecolor{accent}{HTML}{\BookAccent}}  % \BookAccent is defined in _quarto.yml
+\definecolor{ink}{HTML}{1F2A36}
+\definecolor{muted}{HTML}{4A5866}
+\usepackage{fontspec}
+\newfontfamily\primertitlefont{TeX Gyre Heros}
+\makeatletter\newcommand{\primertitle}{\@title}\makeatother
+
+% Headings in the covers' dark ink; part labels in the accent colour
+\addtokomafont{disposition}{\color{ink}}
+\renewcommand*{\partformat}{\color{accent}\partname~\thepart}
+% Links in the accent colour, not default blue
+\AtBeginDocument{\hypersetup{linkcolor=accent,urlcolor=accent,citecolor=accent}}
+
+\renewcommand{\maketitle}{%
+  % 1. Full-page cover
+  \begin{titlepage}
+    \AddToShipoutPictureBG*{\includegraphics[width=\paperwidth,height=\paperheight]{images/book-cover.png}}%
+    \null
+  \end{titlepage}
+  % 2. Title page
+  \begin{titlepage}
+    \primertitlefont\color{ink}\raggedright
+    \vspace*{30mm}
+    {\color{accent}\rule{22mm}{2.2mm}}\par\vspace{10mm}
+    {\fontsize{34}{39}\selectfont\bfseries \primertitle\par}
+    \vspace{14mm}
+    {\LARGE\BookAuthors\par}
+    \vspace{4mm}
+    {\color{muted}\small\addfontfeatures{LetterSpace=8}\MakeUppercase{Department of Real Estate and Planning\enspace·\enspace University of Reading}\par}
+    \vspace{2mm}
+    {\color{muted}\small\addfontfeatures{LetterSpace=8}\MakeUppercase{\BookDate}\par}
+    \vfill
+    {\color{muted}\small Open textbook\enspace·\enspace \url{\BookURL}\par}
+  \end{titlepage}
+}
