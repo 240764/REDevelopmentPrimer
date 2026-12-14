@@ -40,6 +40,9 @@ jobs:
       - name: Put PDF tools on PATH
         run: echo "$HOME/.TinyTeX/bin/x86_64-linux" >> "$GITHUB_PATH"
 
+      - name: Install fonts and packages used by the PDF title page
+        run: tlmgr install tex-gyre eso-pic fontawesome5 soul pdflscape || true
+
       - name: Render book
         run: quarto render
 
